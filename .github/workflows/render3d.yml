@@ -78,6 +78,7 @@ jobs:
         with: {pattern: frames-*, path: frames, merge-multiple: true}
       - name: Encode raw video
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           ls frames | wc -l
           J=jobs/${{ needs.plan.outputs.slug }}
           ffmpeg -loglevel error -y -framerate 24 -start_number 1 -i frames/f_%04d.png -c:v libx264 -crf 14 -pix_fmt yuv420p $J/raw.mp4
