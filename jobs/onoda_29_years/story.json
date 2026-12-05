@@ -1,0 +1,274 @@
+{
+ "title": "He Fought World War II for 29 Years (True Story)",
+ "slug": "onoda_29_years",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: survival / history (3D puzzle)",
+ "premise": "Hiroo Onoda, sent to Lubang (Philippines) in Dec 1944 with orders never to surrender, treated leaflets as an enemy trick, hid until Norio Suzuki found him in Feb 1974; he refused to leave until relieved by his old commander Major Yoshimi Taniguchi (9 March 1974).",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/onoda_29_years.py",
+ "reveals": "",
+ "puzzle": {
+  "date": "2026-12-05",
+  "question": "So what finally made him stop?",
+  "options": [
+   "A) He was caught by soldiers",
+   "B) His old boss gave the order",
+   "C) His food ran out"
+  ],
+  "answer": "B",
+  "answer_text": "His old commander, Major Yoshimi Taniguchi, travelled to the island and personally ordered him to stop on 9 March 1974."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+  "https://www.historyhit.com/hiroo-onoda-the-japanese-soldier-who-refused-to-surrender/",
+  "https://www.nippon.com/en/japan-topics/today03120/"
+ ],
+ "scenes": [
+  {
+   "say": "A soldier kept fighting World War Two for 29 years.",
+   "speak": "A soldier kept fighting World War Two for twenty-nine years.",
+   "shot": "hook",
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "who": "onoda",
+   "pose": "brave",
+   "loc": "jungle",
+   "texts": [
+    {
+     "text": "29 YEARS AT WAR",
+     "y": 0.11,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "say": "In 1944, Hiroo Onoda was sent to a jungle island.",
+   "speak": "In nineteen forty-four, Hiroo Onoda was sent to a jungle island.",
+   "shot": "island",
+   "who": "onoda",
+   "pose": "stand",
+   "loc": "jungle",
+   "texts": [
+    {
+     "text": "LUBANG ISLAND, 1944",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "His orders were simple: never surrender.",
+   "shot": "orders",
+   "who": "onoda",
+   "pose": "brave",
+   "loc": "jungle",
+   "sfx": "chime",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "NEVER SURRENDER",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "In 1945, World War Two ended.",
+   "speak": "In nineteen forty-five, World War Two ended.",
+   "shot": "sign",
+   "who": "onoda",
+   "pose": "think",
+   "loc": "jungle",
+   "sign": "1945",
+   "sfx": "chime",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "1945: WAR OVER",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Planes dropped leaflets telling soldiers to come out.",
+   "shot": "leaflets",
+   "who": "onoda",
+   "pose": "think",
+   "loc": "jungle",
+   "leaflets": true,
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "LEAFLETS FALL",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Onoda thought they were an enemy trick.",
+   "shot": "close",
+   "who": "onoda",
+   "pose": "no",
+   "loc": "jungle",
+   "leaflets": true,
+   "texts": [
+    {
+     "text": "A TRICK?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So he stayed hidden in the jungle.",
+   "shot": "hide",
+   "who": "onoda",
+   "pose": "scared",
+   "loc": "jungle",
+   "texts": [
+    {
+     "text": "STILL HIDING",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Even letters from his family did not convince him.",
+   "shot": "letters",
+   "who": "onoda",
+   "pose": "no",
+   "loc": "jungle",
+   "letters": true,
+   "texts": [
+    {
+     "text": "FAMILY LETTERS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Years turned into decades.",
+   "shot": "years",
+   "who": "onoda",
+   "pose": "stand",
+   "loc": "jungle",
+   "sfx": "sad",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "YEARS PASS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "In 1974, a Japanese traveler named Norio Suzuki found him.",
+   "speak": "In nineteen seventy-four, a Japanese traveler named Norio Suzuki found him.",
+   "shot": "meet",
+   "who": "both",
+   "pose": "shock",
+   "loc": "jungle",
+   "sfx": "pop",
+   "sfx_at": 0.5,
+   "texts": [
+    {
+     "text": "FEBRUARY 1974",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Suzuki asked him to come home.",
+   "shot": "talk",
+   "who": "both",
+   "pose": "wave",
+   "loc": "jungle",
+   "texts": [
+    {
+     "text": "COME HOME!",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "But Onoda refused to leave.",
+   "shot": "refuse",
+   "who": "both",
+   "pose": "no",
+   "loc": "jungle",
+   "sfx": "thud",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "NO.",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So what finally made him stop?",
+   "shot": "final",
+   "who": "onoda",
+   "pose": "think",
+   "loc": "jungle",
+   "texts": [
+    {
+     "text": "29 YEARS LATER...",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: he was caught. B: his old boss. C: food ran out. Answer tomorrow!",
+   "shot": "final2",
+   "who": "onoda",
+   "pose": "think",
+   "loc": "jungle",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHAT ENDED IT?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) He was caught",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) His old boss",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) Food ran out",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ]
+  }
+ ]
+}
