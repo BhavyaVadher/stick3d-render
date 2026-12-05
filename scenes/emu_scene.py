@@ -115,10 +115,10 @@ BG.inputs["Color"].default_value = (0.45, 0.68, 0.95, 1); BG.inputs["Strength"].
 bpy.ops.object.light_add(type="SUN", location=(0, 0, 50), rotation=(R(48), 0, R(-30))); sun = bpy.context.object
 sun.data.energy = 3.0; sun.data.color = (1, 0.95, 0.85)
 HILL = mat("hill", (0.55, 0.42, 0.3), 0.95)
-for k, (x, y, r) in enumerate([(-160, 230, 60), (-40, 260, 75), (90, 240, 55), (210, 270, 80), (-260, 250, 70)]):
+for k, (x, y, r) in enumerate([(-160, 230, 60), (-40, 260, 75), (90, 240, 55), (210, 270, 80), (-260, 250, 70), (-150, -240, 70), (-20, -270, 80), (120, -250, 60), (-280, -230, 65)]):
     sph(r, (x, y, -r * 0.55), HILL, scale=(1.6, 1, 0.6), seg=24)
 TRUNK, LEAF = mat("trunk", (0.85, 0.8, 0.72), 0.8), bumpy(mat("leaf", (0.35, 0.48, 0.3), 0.9), 3, 0.5)
-for (x, y, s_) in [(-26, 22, 1.3), (-36, 34, 1.6), (22, 28, 1.4), (38, 40, 1.8), (-8, 48, 1.5), (56, 18, 1.3), (-50, 10, 1.4), (70, 45, 1.7), (-70, 40, 1.6)]:
+for (x, y, s_) in [(-30, -82, 1.5), (-12, -90, 1.3), (6, -85, 1.6), (-46, -95, 1.4), (20, -98, 1.5), (-26, 22, 1.3), (-36, 34, 1.6), (22, 28, 1.4), (38, 40, 1.8), (-8, 48, 1.5), (56, 18, 1.3), (-50, 10, 1.4), (70, 45, 1.7), (-70, 40, 1.6)]:
     cyl(0.25 * s_, 5 * s_, (x, y, 2.5 * s_), TRUNK, v=10)
     for dx, dy, dz in ((0, 0, 5.2), (-1.2, 0.3, 4.4), (1.1, -0.2, 4.6)): sph(1.8 * s_, (x + dx * s_, y + dy, dz * s_), LEAF, scale=(1.2, 1, 0.75), seg=12)
 
@@ -317,7 +317,7 @@ POSES = {   # (L shoulder deg xyz, R shoulder deg xyz, neck deg xyz, mouth, brow
     "wave":   ((0, 10, 0), (0, -150, 0), (0, 0, 0), "smile", 0.03, 0),
     "brave":  ((0, 35, 0), (0, -35, 0), (-5, 0, 0), "smile", 0.03, 0),
     "no":     ((-25, 40, 0), (-25, -40, 0), (0, 0, 0), "flat", 0.0, -4),
-    "aim":    ((-60, 28, 0), (-60, -28, 0), (10, 0, 0), "flat", 0.0, 8),
+    "aim":    ((-72, 22, 0), (-72, -22, 0), (10, 0, 0), "flat", 0.0, 8),
     "scared": ((-150, 25, 0), (-150, -25, 0), (8, 0, 0), "o", 0.06, 14),
     "point":  ((0, 10, 0), (-95, -10, 0), (0, 0, 0), "o", 0.04, 0),
 }
@@ -339,16 +339,16 @@ face = lambda d: {"-y": 0.0, "+y": math.pi, "-x": R(-90), "+x": R(90)}[d]   # ro
 E1 = (-30, -25)
 SHOTS = {
     "battle_wide": ((8.5, -12.0, 3.8), (-0.8, -2.5, 1.3), (7.9, -11.3, 3.6), (-0.8, -1.9, 1.3)),
-    "gun_back":    ((1.0, -12.0, 3.3), (-1.0, 4, 1.2), (0.9, -11.2, 3.2), (-1.0, 5, 1.2)),
+    "gun_back":    ((3.0, -11.5, 3.4), (-1.0, 4, 1.2), (2.8, -10.7, 3.3), (-1.0, 5, 1.2)),
     "emu_close":   ((E1[0] + 0.9, E1[1] - 4.6, 2.6), (E1[0], E1[1], 2.0), (E1[0] + 0.7, E1[1] - 4.0, 2.5), (E1[0], E1[1], 2.05)),
     "farm":        ((-11.0, -6.0, 3.6), (-14.4, 4.0, 2.0), (-11.4, -5.1, 3.5), (-14.4, 4.0, 2.0)),
     "arrive":      ((-3, -7, 3.2), (5, 6, 1.3), (-2.5, -6.4, 3.0), (3, 6, 1.3)),
     "field_low":   ((3.0, -4.2, 1.9), (0, 6, 1.4), (2.4, -3.4, 1.9), (0, 6, 1.4)),
-    "talk":        ((-12.8, -3.9, 2.7), (-12.6, 2.2, 1.9), (-12.8, -3.3, 2.6), (-12.6, 2.2, 1.9)),
-    "line":        ((0, -16.6, 2.4), (0, -7.5, 1.5), (0, -15.8, 2.35), (0, -7.5, 1.5)),
-    "crates":      ((9.0, -11.5, 2.8), (5.6, -6.0, 1.1), (8.7, -10.8, 2.7), (5.6, -6.0, 1.1)),
-    "waterhole":   ((26.0, -11.0, 4.4), (WX - 1.0, 2.5, 1.0), (25.6, -10.2, 4.2), (WX - 1.0, 3.0, 1.0)),
-    "jam_close":   ((WX + 4.6, -0.6, 2.5), (WX - 0.3, -3.2, 1.4), (WX + 4.3, -0.8, 2.45), (WX - 0.3, -3.2, 1.4)),
+    "talk":        ((-13.4, -3.9, 2.7), (-12.8, 2.2, 1.9), (-13.4, -3.3, 2.6), (-12.8, 2.2, 1.9)),
+    "line":        ((0, -17.8, 2.5), (0, -7.5, 1.5), (0, -17.0, 2.45), (0, -7.5, 1.5)),
+    "crates":      ((9.8, -11.5, 2.8), (6.1, -6.0, 1.1), (9.5, -10.8, 2.7), (6.1, -6.0, 1.1)),
+    "waterhole":   ((30.0, -13.0, 5.0), (WX, 3.0, 1.0), (29.6, -12.2, 4.8), (WX, 3.5, 1.0)),
+    "jam_close":   ((WX + 5.4, -0.2, 2.6), (WX - 0.1, -2.9, 1.2), (WX + 5.1, -0.4, 2.55), (WX - 0.1, -2.9, 1.2)),
     "leave":       ((3.0, -1.0, 8.0), (-8, -20, 0.9), (2.6, -1.5, 7.9), (-14, -20, 0.9)),
     "talk_cmd":    ((E1[0] - 0.2, E1[1] - 4.8, 2.7), (E1[0] + 0.5, E1[1] + 0.5, 2.1), (E1[0] - 0.2, E1[1] - 4.3, 2.65), (E1[0] + 0.5, E1[1] + 0.5, 2.1)),
     "final":       ((E1[0], E1[1] - 7.4, 2.4), (E1[0], E1[1], 1.8), (E1[0], E1[1] - 6.7, 2.35), (E1[0], E1[1], 1.8)),
@@ -430,7 +430,7 @@ for i, s in enumerate(story["scenes"]):
         fa, fb = at(fire[0]), at(fire[1])
         if jamf: fb = jamf
         fl = flashA
-        for f in range(fa, fb, 4): show(fl, f, True); show(fl, f + 2, False)
+        for f in range(fa, fb, 4): show(fl, f, True); show(fl, f + 3, False)
         rnd2 = random.Random(i)
         cx, cy = (0, 7) if pm == "field" else (WX, WY + 4.5)
         for k, f in enumerate(range(fa + 1, fb, 5)):
@@ -458,7 +458,7 @@ for i, s in enumerate(story["scenes"]):
             continue
         hx, hy = HOME[j]
         if em == "field": emu_idle(e, f0, f1, (hx, hy, 0), HEAD[j], seed=j * 31 + i)
-        elif em == "watch": emu_idle(e, f0, f1, (hx * 0.8 - 2, -10.0 - (hy - 2.2) * 0.4, 0), R(-115) + HEAD[j] * 0.15, peck=False)
+        elif em == "watch": emu_idle(e, f0, f1, (hx * 1.0 - 2, -9.0 - (hy - 2.2) * 0.62, 0), R(-115) + HEAD[j] * 0.15, peck=False)
         elif em == "arrive":
             d0 = f0 + (j % 6) * 3
             emu_run(e, f0, d0, (hx + 30, hy, 0), (hx + 30, hy, 0)); emu_run(e, d0, f1, (hx + 30, hy, 0), (hx + 0.5, hy, 0), j)
@@ -483,7 +483,7 @@ for i, s in enumerate(story["scenes"]):
     want = {}
     if sm_ == "gun":
         gx, gy, _ = POSTS[pm]
-        want = {"gnr": ((gx, gy - 1.85, -0.85), face("+y"), "aim"), "cmdr": ((gx - 1.7, gy - 0.6, 0) if pm == "field" else HIDE, face("+y"), "point")}
+        want = {"gnr": ((gx, gy - 1.6, -0.85), face("+y"), "aim"), "cmdr": ((gx + 1.8, gy - 1.2, 0) if pm == "field" else HIDE, face("+y"), "point")}
     elif sm_ == "line":
         want = {"cmdr": ((-2.3, -7, 0), face("-y"), spose), "sgt": ((0, -7, 0), face("-y"), spose), "gnr": ((2.3, -7, 0), face("-y"), spose)}
     elif sm_ == "talk":
@@ -503,8 +503,8 @@ for i, s in enumerate(story["scenes"]):
             hd = 0.0 if tm != "leave" else math.pi
             off = (-1.9, 0.6, 0.7)
             if nm == "cmdr" and sm_ == "truck": place(p["root"], f0, HIDE); place(p["root"], f1, HIDE); continue
-            if nm == "cmdr": off = (-0.9, 0.55, 0.7)
-            if nm == "gnr" and sm_ == "truck_leave": off = (-2.1, -0.5, 0.7)
+            if nm == "cmdr": off = (-0.8, -0.6, 0.7)
+            if nm == "gnr" and sm_ == "truck_leave": off = (-2.2, 0.6, 0.7)
             rz = face("-y") if sm_ == "truck" else face("+y")
             ride(p, keys, off, hd, rz)
             pz = "aim" if sm_ == "truck" and s.get("truck") == "chase" else ("scared" if s.get("truck") == "bump" else "stand")
