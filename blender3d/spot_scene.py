@@ -145,6 +145,7 @@ for k, x in enumerate([-5.8, -2.9, 0.0, 2.9, 5.8]):
 
 # ---------------------------------------------------------------- busy foreground row (y ~ -6)
 FY = -6.2
+_before_fg = set(bpy.data.objects)
 # dog
 dog = empty("dog", (-4.5, FY + 0.3, 0)); dog.scale = (0.85,) * 3; dc = rnd.choice([(0.75, 0.5, 0.28), (0.95, 0.92, 0.85), (0.25, 0.2, 0.18)])
 sph(0.42, (0, 0, 0.75), col(dc, 0.8), dog, scale=(1.5, 0.9, 0.85), seg=16); sph(0.32, (-0.65, -0.05, 1.15), col(dc, 0.8), dog, seg=16)
@@ -194,8 +195,13 @@ for e in range(4):
     eg = sph(0.12, (-0.22 + e * 0.15, (e % 2) * 0.1 - 0.05, 0.42), col((0.98, 0.95, 0.88), 0.6), bas, scale=(1, 1, 1.25), seg=10)
     if e == 2: cand("one egg in the basket", "missing", hide_fn(eg))
 
+# variety per seed: mirror the foreground row (left <-> right) half the time
+if rnd.random() < 0.5:
+    for o in set(bpy.data.objects) - _before_fg:
+        if o.parent is None:
+            o.location.x = -o.location.x; o.rotation_euler.z = math.pi - o.rotation_euler.z
 # ---------------------------------------------------------------- camera (front, slightly high), render A, change, render B
-cam.location = (0, -16.0, 4.4); tgt.location = (0, 4.0, 2.1)
+_cx = rnd.uniform(-1.6, 1.6); cam.location = (_cx, -16.0, 4.4 + rnd.uniform(-0.3, 0.4)); tgt.location = (_cx * 0.4, 4.0, 2.1)
 cam.data.lens = 33
 import kit3d as _k; _k._fill.data.energy = 60
 pick = SPEC.get("pick")
