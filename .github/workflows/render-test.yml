@@ -1,0 +1,45 @@
+name: render speed test
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [cycles12, cycles8, eevee]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache Blender
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-5.3.0-linux-x64
+      - name: Download Blender
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          curl -sL https://download.blender.org/release/Blender5.3/blender-5.3.0-linux-x64.tar.xz | tar -xJ
+          mv blender-5.3.0-linux-x64 blender
+      - name: System libs
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 mesa-utils libgl1-mesa-dri > /dev/null
+      - name: Render 6 frames
+        run: |
+          nproc
+          mkdir -p out && cp jobs/emu_war/timing.json out/
+          case "${{ matrix.engine }}" in
+            cycles12) EXTRA="--rcyc CPU --samples 12"; PRE="" ;;
+            cycles8)  EXTRA="--rcyc CPU --samples 8";  PRE="" ;;
+            eevee)    EXTRA=""; PRE="xvfb-run -a -s '-screen 0 1920x1080x24'" ;;
+          esac
+          START=$(date +%s)
+          eval $PRE ./blender/blender -b -P scenes/emu_scene.py -- jobs/emu_war/story.json out --res 0.75 --range 400 405 $EXTRA > log.txt 2>&1 || true
+          END=$(date +%s)
+          tail -25 log.txt
+          N=$(ls out/frames 2>/dev/null | wc -l)
+          echo "RESULT ${{ matrix.engine }}: $N frames in $((END-START)) s (includes ~20-40 s scene build)" | tee -a $GITHUB_STEP_SUMMARY
+          grep -E "Time:|Saved" log.txt | tail -8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.engine }}
+          path: out/frames
+          retention-days: 3

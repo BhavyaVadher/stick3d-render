@@ -1,0 +1,333 @@
+{
+ "title": "Australia Sent Machine Guns to Fight Emus. The Emus Won (True Story)",
+ "slug": "emu_war",
+ "format_kind": "true_story_3d",
+ "lesson": "true story: animals / odd history (3D)",
+ "premise": "The 1932 Emu War in Western Australia: 3 soldiers, 2 Lewis guns, 10,000 rounds vs about 20,000 emus; birds scattered, gun jammed, truck too rough; army withdrew, returned, ended in December.",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "question": "So who won? Comment ARMY or EMUS.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Emu_War",
+  "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+  "https://www.britannica.com/topic/Emu-War"
+ ],
+ "scenes": [
+  {
+   "say": "In 1932, Australia sent soldiers with machine guns to fight emus.",
+   "speak": "In nineteen thirty-two, Australia sent soldiers with machine guns to fight emus.",
+   "shot": [
+    "battle_wide",
+    "gun_back"
+   ],
+   "emus": "scatter",
+   "soldiers": "gun",
+   "post": "field",
+   "fire": [
+    0.15,
+    0.95
+   ],
+   "sfx": "rattle",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "THE EMU WAR",
+     "y": 0.11,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "say": "And the emus won.",
+   "shot": "emu_close",
+   "emus": "field",
+   "hero": "close",
+   "soldiers": "away",
+   "texts": [
+    {
+     "text": "THE EMUS WON",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "After World War One, ex-soldiers farmed land in Western Australia.",
+   "speak": "After World War One, ex-soldiers farmed land in Western Australia.",
+   "shot": "farm",
+   "emus": "none",
+   "soldiers": "away",
+   "farmer": "house",
+   "fpose": "wave",
+   "texts": [
+    {
+     "text": "WESTERN AUSTRALIA",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Then about 20,000 emus arrived.",
+   "speak": "Then about twenty thousand emus arrived.",
+   "shot": "arrive",
+   "emus": "arrive",
+   "soldiers": "away",
+   "sfx": "whoa",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "20,000 EMUS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "They trampled the crops and broke the fences.",
+   "shot": "field_low",
+   "emus": "field",
+   "ruined": true,
+   "soldiers": "away",
+   "texts": [
+    {
+     "text": "CROPS RUINED",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The farmers asked the army for help.",
+   "shot": "talk",
+   "emus": "none",
+   "ruined": true,
+   "soldiers": "talk",
+   "farmer": "talk",
+   "fpose": "no",
+   "spose": "stand",
+   "texts": [
+    {
+     "text": "HELP!",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The army sent three soldiers and two machine guns...",
+   "speak": "The army sent three soldiers and two machine guns...",
+   "shot": "line",
+   "emus": "none",
+   "soldiers": "line",
+   "spose": "brave",
+   "crates": true,
+   "texts": [
+    {
+     "text": "3 SOLDIERS",
+     "y": 0.11,
+     "at": 0.05
+    },
+    {
+     "text": "2 MACHINE GUNS",
+     "y": 0.2,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "...and 10,000 bullets.",
+   "speak": "...and ten thousand bullets.",
+   "shot": "crates",
+   "emus": "none",
+   "soldiers": "line",
+   "spose": "stand",
+   "crates": true,
+   "sfx": "clink",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "10,000 BULLETS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "But the emus split into small groups and ran.",
+   "shot": "battle_wide",
+   "emus": "scatter",
+   "soldiers": "gun",
+   "post": "field",
+   "fire": [
+    0.05,
+    0.9
+   ],
+   "ruined": true,
+   "sfx": "whoosh",
+   "sfx_at": 0.15,
+   "texts": [
+    {
+     "text": "THEY SCATTERED",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "At a water hole, a machine gun jammed.",
+   "shot": [
+    "waterhole",
+    "jam_close"
+   ],
+   "emus": "drink",
+   "soldiers": "gun",
+   "post": "water",
+   "fire": [
+    0.1,
+    0.5
+   ],
+   "jam": true,
+   "sfx": "clink",
+   "sfx_at": 0.5,
+   "spose": "no",
+   "texts": [
+    {
+     "text": "JAMMED!",
+     "y": 0.11,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "So they put a gun on a truck.",
+   "shot": "truck_side",
+   "emus": "flee",
+   "soldiers": "truck",
+   "truck": "chase",
+   "texts": [
+    {
+     "text": "GUN ON A TRUCK",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The emus outran it, and the ride was too rough to shoot.",
+   "shot": [
+    "truck_chase",
+    "truck_bump"
+   ],
+   "emus": "flee",
+   "soldiers": "truck",
+   "truck": "bump",
+   "sfx": "thud",
+   "sfx_at": 0.55,
+   "texts": [
+    {
+     "text": "TOO BUMPY TO AIM",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "After about a week, the army pulled out.",
+   "shot": "leave",
+   "emus": "watch",
+   "ruined": true,
+   "soldiers": "truck_leave",
+   "truck": "leave",
+   "texts": [
+    {
+     "text": "ARMY PULLS OUT",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Then they came back and tried again for weeks.",
+   "shot": [
+    "gun_back",
+    "battle_wide"
+   ],
+   "emus": "scatter",
+   "soldiers": "gun",
+   "post": "field",
+   "fire": [
+    0.1,
+    0.95
+   ],
+   "ruined": true,
+   "sfx": "rattle",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "ROUND 2",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The commander said emus could face machine guns like tanks.",
+   "shot": "talk_cmd",
+   "emus": "none",
+   "hero": "behind",
+   "soldiers": "cmd",
+   "spose": "no",
+   "texts": [
+    {
+     "text": "LIKE TANKS!",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "In December, the soldiers went home. The emus stayed.",
+   "shot": "leave",
+   "emus": "watch",
+   "ruined": true,
+   "soldiers": "truck_leave",
+   "truck": "leave",
+   "sfx": "win",
+   "sfx_at": 0.6,
+   "texts": [
+    {
+     "text": "THE EMUS STAYED",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So who won? Comment ARMY or EMUS.",
+   "speak": "So who won? Comment army or emus.",
+   "shot": "final",
+   "emus": "none",
+   "hero": "final",
+   "soldiers": "final",
+   "spose": "no",
+   "texts": [
+    {
+     "text": "WHO WON?",
+     "y": 0.11,
+     "at": 0.05
+    },
+    {
+     "text": "ARMY or EMUS?",
+     "y": 0.2,
+     "at": 0.35
+    }
+   ]
+  }
+ ]
+}
