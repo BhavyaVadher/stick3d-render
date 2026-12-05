@@ -154,25 +154,30 @@ for lx in (-0.4, 0.4):
     for ly in (-0.22, 0.22): cyl(0.07, 0.55, (lx, ly, 0.28), col(dc, 0.8), dog, v=8)
 collar = torus(0.22, 0.04, (-0.5, -0.03, 0.95), col((0.85, 0.15, 0.2), 0.5), dog, rot=(0, R(70), 0))
 cand("the dog's collar colour", "colour", recolor_fn(collar, (0.2, 0.45, 0.85)))
-dtail = cyl(0.05, 0.5, (0.72, 0, 1.0), col(dc, 0.8), dog, rot=(0, R(-40), 0), v=8)
+dtail = cyl(0.05, 0.45, (0.68, 0, 1.0), col(dc, 0.8), dog, rot=(0, R(35), 0), v=8)
 cand("the dog's tail", "missing", hide_fn(dtail))
 # bicycle
-bike = empty("bike", (-1.7, FY - 0.3, 0)); bc = rnd.choice([(0.85, 0.2, 0.2), (0.2, 0.45, 0.85), (0.3, 0.65, 0.35)])
-for wx in (-0.75, 0.75): torus(0.42, 0.05, (wx, 0, 0.47), col((0.1, 0.1, 0.1), 0.5), bike, rot=(R(90), 0, 0))
-cyl(0.04, 1.5, (0, 0, 0.75), col(bc, 0.4), bike, rot=(0, R(90), 0), v=8); cyl(0.04, 0.7, (-0.35, 0, 0.75), col(bc, 0.4), bike, rot=(0, R(30), 0), v=8)
-cyl(0.035, 0.38, (-0.4, 0, 0.92), col(bc, 0.4), bike, v=8); seat = cube((0.3, 0.14, 0.08), (-0.4, 0, 1.1), col((0.15, 0.12, 0.1), 0.6), bike)
-cyl(0.03, 0.5, (0.6, 0, 1.0), col((0.6, 0.6, 0.62), 0.3, metal=0.6), bike, v=8); cyl(0.03, 0.5, (0.6, 0, 1.25), col((0.6, 0.6, 0.62), 0.3, metal=0.6), bike, rot=(R(90), 0, 0), v=8)
-bell = sph(0.06, (0.6, -0.2, 1.3), col((0.95, 0.8, 0.2), 0.3, metal=0.5), bike, seg=10)
+bike = empty("bike", (-1.5, FY - 0.9, 0)); bc = rnd.choice([(0.85, 0.2, 0.2), (0.2, 0.45, 0.85), (0.3, 0.65, 0.35)])
+def tube(p, q, r=0.035, m=None):
+    p, q = Vector(p), Vector(q); d = q - p; o = cyl(r, d.length, tuple((p + q) / 2), m or col(bc, 0.4), bike, v=8)
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler(); return o
+for wx in (-0.75, 0.75):
+    torus(0.42, 0.05, (wx, 0, 0.47), col((0.1, 0.1, 0.1), 0.5), bike, rot=(R(90), 0, 0)); sph(0.06, (wx, 0, 0.47), col((0.6, 0.6, 0.62), 0.3), bike, seg=8)
+S_, BB, HD = (-0.3, 0, 1.0), (0.0, 0, 0.5), (0.55, 0, 1.0)
+for p_, q_ in ((S_, BB), (BB, HD), (S_, HD), (BB, (-0.75, 0, 0.47)), (S_, (-0.75, 0, 0.47)), (HD, (0.75, 0, 0.47)), (HD, (0.55, 0, 1.22))): tube(p_, q_)
+tube((0.55, -0.32, 1.22), (0.55, 0.32, 1.22), 0.03, col((0.6, 0.6, 0.62), 0.3, metal=0.6))
+tube((-0.3, 0, 1.0), (-0.32, 0, 1.12)); seat = cube((0.34, 0.16, 0.08), (-0.34, 0, 1.15), col((0.15, 0.12, 0.1), 0.6), bike)
+bell = sph(0.06, (0.55, -0.22, 1.3), col((0.95, 0.8, 0.2), 0.3, metal=0.5), bike, seg=10)
 cand("the bell on the bicycle", "missing", hide_fn(bell))
 # crate of pumpkins/watermelons
-crx = 1.3
+crx = 1.55
 cube((1.6, 1.0, 0.55), (crx, FY, 0.28), col((0.7, 0.52, 0.3), 0.8))
 for i in range(3):
     pk = sph(0.3, (crx - 0.5 + i * 0.5, FY, 0.72), col((0.95, 0.5, 0.1), 0.7), scale=(1, 1, 0.8), seg=14)
     cyl(0.04, 0.14, (crx - 0.5 + i * 0.5, FY, 1.0), col((0.3, 0.45, 0.2), 0.8), v=6)
     if i == 2: cand("one pumpkin in the front crate", "colour", recolor_fn(pk, (0.35, 0.6, 0.25)))
 # ducks
-for k, dx in enumerate((3.0, 3.75, 4.5)):
+for k, dx in enumerate((3.25, 3.95, 4.65)):
     dk = empty("duck%d" % k, (dx, FY + 0.2 * k, 0))
     sph(0.28, (0, 0, 0.3), col((0.98, 0.95, 0.9), 0.7), dk, scale=(1.3, 1, 0.9), seg=14); sph(0.18, (-0.32, 0, 0.6), col((0.98, 0.95, 0.9), 0.7), dk, seg=14)
     bk = cone(0.08, 0.0, 0.18, (-0.52, 0, 0.58), col((0.98, 0.6, 0.1), 0.6), dk, rot=(0, R(-90), 0), v=8)
@@ -183,7 +188,7 @@ hy = empty("hydrant", (5.3, FY + 1.6, 0)); hc = (0.85, 0.2, 0.15)
 cyl(0.22, 0.8, (0, 0, 0.4), col(hc, 0.5), hy, v=14); sph(0.22, (0, 0, 0.82), col(hc, 0.5), hy, seg=12)
 cap = cyl(0.09, 0.14, (0.24, 0, 0.5), col(hc, 0.5), hy, rot=(0, R(90), 0), v=10)
 cand("the side cap on the fire hydrant", "missing", hide_fn(cap))
-bas = empty("basket", (-0.05, FY - 0.1, 0)); bas.scale = (0.8,) * 3
+bas = empty("basket", (0.25, FY - 0.1, 0)); bas.scale = (0.8,) * 3
 cyl(0.45, 0.35, (0, 0, 0.18), col((0.7, 0.5, 0.25), 0.9), bas, v=16); torus(0.45, 0.035, (0, 0, 0.62), col((0.6, 0.42, 0.2), 0.9), bas, rot=(R(90), 0, 0))
 for e in range(4):
     eg = sph(0.12, (-0.22 + e * 0.15, (e % 2) * 0.1 - 0.05, 0.42), col((0.98, 0.95, 0.88), 0.6), bas, scale=(1, 1, 1.25), seg=10)
