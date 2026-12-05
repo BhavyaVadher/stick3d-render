@@ -26,8 +26,9 @@ suzuki = person("suzuki", SHIRT_BLUE, PANTS_BROWN, hat="beanie", hat_col=(0.75, 
 plane = empty("plane", HIDE); gm = col((0.55, 0.58, 0.6), 0.5)
 cyl(0.5, 5.0, (0, 0, 0), gm, plane, rot=(0, R(90), 0)); cone(0.5, 0.0, 1.2, (3.1, 0, 0), gm, plane, rot=(0, R(90), 0))
 cube((1.3, 7.0, 0.15), (0.2, 0, 0), col((0.45, 0.5, 0.35), 0.6), plane); cube((0.8, 2.4, 0.12), (-2.3, 0, 0.2), gm, plane); cube((0.1, 0.12, 1.1), (-2.4, 0, 0.7), gm, plane)
-plane.scale = (1.0, 1.0, 1.0)
-paper = col((0.96, 0.95, 0.86), 0.8); env = col((0.95, 0.82, 0.55), 0.8)
+plane.scale = (0.8, 0.8, 0.8)
+hide_bush = sph(1.5, HIDE, bush_m, scale=(1.5, 1.0, 0.8), seg=12)
+paper = col((0.9, 0.88, 0.78), 0.8, 0.3); env = col((0.95, 0.82, 0.55), 0.8, 0.2)
 leaves = [cube((0.6, 0.42, 0.02), HIDE, paper) for _ in range(16)]
 for k, o in enumerate(leaves): o.name = "leaf%d" % k
 letters = [cube((0.6, 0.42, 0.03), HIDE, env) for _ in range(8)]
@@ -39,16 +40,17 @@ SHOTS = {
  "island":  ((-10, -26, 6.0), (0, 0, 1.0), (-8, -22, 5.6), (0, 0, 1.0)),
  "orders":  ((0, -6.5, 2.3), (0, 0, 0.9), (0, -5.6, 2.2), (0, 0, 0.9)),
  "sign":    ((0, -11.0, 2.3), (0, 0, 1.0), (0, -10.0, 2.3), (0, 0, 1.0)),
- "leaflets": ((0, -8.0, 2.0), (0, 3, 3.4), (0, -7.6, 2.0), (0, 3, 4.0)),
- "close":   ((1.2, -5.2, 2.0), (0, 0, 0.9), (0.7, -4.6, 2.0), (0, 0, 0.9)),
- "hide":    ((-4.5, -12.0, 1.8), (0, 0, 1.0), (-3.2, -11.0, 1.8), (0, 0, 1.0)),
+ "sky":     ((0, -8.0, 1.5), (0, 8, 6.6), (0, -7.6, 1.5), (0, 8, 7.0)),
+ "look_up": ((0, -6.4, 1.2), (0, 0, 1.1), (0, -5.6, 1.2), (0, 0, 1.1)),
+ "close":   ((1.2, -5.2, 2.0), (0, 0, 1.25), (0.7, -4.6, 2.0), (0, 0, 1.25)),
+ "hide":    ((-1.6, -8.6, 2.0), (0, 0, 1.8), (-1.0, -7.8, 2.0), (0, 0, 1.8)),
  "letters": ((-1.0, -7.4, 2.3), (-0.5, 0, 0.8), (-0.4, -6.6, 2.3), (-0.5, 0, 0.8)),
- "years":   ((0, -15.0, 3.0), (0, 0, 1.2), (0, -13.0, 2.8), (0.5, 0, 1.2)),
+ "years":   ((0, -11.5, 2.6), (0, 0, 1.4), (0, -10.5, 2.5), (0.3, 0, 1.4)),
  "meet":    ((0, -11.0, 2.5), (0, 0, 1.0), (0, -10.0, 2.4), (0, 0, 1.0)),
- "talk":    ((0.6, -11.0, 2.3), (0, 0, 1.0), (0.2, -10.0, 2.3), (0, 0, 1.0)),
- "refuse":  ((-0.8, -10.5, 2.3), (0, 0, 1.0), (-0.3, -9.6, 2.3), (0, 0, 1.0)),
- "final":   ((0, -6.8, 2.3), (0, 0, 0.9), (0, -5.8, 2.2), (0, 0, 0.9)),
- "final2":  ((0, -9.0, 2.5), (0, 0, 2.4), (0, -8.2, 2.5), (0, 0, 2.4)),
+ "talk":    ((2.1, -6.8, 2.2), (2.1, 0, 1.0), (2.1, -6.2, 2.2), (2.1, 0, 1.0)),
+ "refuse":  ((-2.1, -6.8, 2.2), (-2.1, 0, 1.0), (-2.1, -6.2, 2.2), (-2.1, 0, 1.0)),
+ "final":   ((0, -6.8, 2.3), (0, 0, 1.0), (0, -5.8, 2.2), (0, 0, 1.0)),
+ "final2":  ((0, -13.8, 2.9), (0, 0, 2.9), (0, -13.0, 2.9), (0, 0, 2.9)),
 }
 
 def park(o, loc=HIDE, rz=0.0):
@@ -56,35 +58,39 @@ def park(o, loc=HIDE, rz=0.0):
 
 for i, s in each_scene():
     shot(s["shot"], SHOTS)
-    who = s.get("who", "onoda"); pose = s.get("pose", "stand")
-    if s["shot"] == "years":
-        put_person(onoda, (-3.0, 0), "+x-y", pose, walk_to=(3.0, 1.0))
-    elif who == "both":
-        put_person(onoda, (-1.3, 0), "+x-y" if i != 11 else "-y", "shock" if i == 9 else ("stand" if i == 10 else pose))
-        if i == 9: put_person(suzuki, (1.3, -0.4), "-x-y", "wave", walk_to=None)
-        elif i == 10: put_person(suzuki, (1.3, -0.4), "-x-y", "wave")
-        else: put_person(suzuki, (1.3, -0.4), "-x-y", "sad")
-    elif s["shot"] == "leaflets":
-        put_person(onoda, (-1.6, 0), "-y", pose)
-    elif s["shot"] == "sign":
-        put_person(onoda, (-1.7, 0), "-y", pose)
-    else:
-        put_person(onoda, (0, 0), "-y", pose)
-    if who != "both": hide(suzuki)
-    # plane + leaflets
-    if s["shot"] == "leaflets":
-        move(plane, S.f0, S.f1, (-6.5, 8, 8.6), (6.5, 8, 8.6), 0.0)
+    who = s.get("who", "onoda"); pose = s.get("pose", "stand"); sh_ = s["shot"]
+    if sh_ == "years":
+        put_person(onoda, (-2.0, 0), "+x-y", pose, walk_to=(2.0, 0.8))
+    elif sh_ == "meet":
+        put_person(onoda, (-1.3, 0), "+x-y", "shock"); put_person(suzuki, (3.4, -0.4), "-x-y", "wave", walk_to=(1.3, -0.4))
+    elif sh_ == "talk":
+        put_person(onoda, (-1.3, 0), "+x-y", "stand"); put_person(suzuki, (1.3, -0.4), "-x-y", "wave")
+    elif sh_ == "refuse":
+        put_person(onoda, (-1.3, 0), "-y", "no"); put_person(suzuki, (1.3, -0.4), "-x-y", "sad")
+    elif sh_ == "sky": hide(onoda)
+    elif sh_ == "sign": put_person(onoda, (-1.4, 0), "-y", pose)
+    elif sh_ == "hide": put_person(onoda, (0, 0.5), "-y", pose)
+    else: put_person(onoda, (0, 0), "-y", pose)
+    if sh_ not in ("meet", "talk", "refuse"): hide(suzuki)
+    if sh_ == "hide": park(hide_bush, (0, -1.4, 0.3), 0.0)
+    else: park(hide_bush)
+    if sh_ == "sky": move(plane, S.f0, S.f1, (-5.5, 8, 8.2), (5.5, 8, 8.2), 0.0)
     else: park(plane)
-    fall = s["shot"] == "leaflets"; lying = bool(s.get("leaflets")) and not fall
+    mode = s.get("leaflets")
     for k, o in enumerate(leaves):
-        x = -2.6 + (k % 8) * 0.68 + (0.2 if k >= 8 else 0); y = -0.8 + (k // 8) * 1.4 + (k % 3) * 0.4
-        if fall:
-            z0 = 6 + (k * 0.9) % 7; showg(o, S.f0, True); move(o, S.f0, S.f1, (x, y, z0), (x + 0.4, y, 0.05), R(k * 40))
-        elif lying:
+        if mode == "sky":
+            x = -3.4 + (k % 8) * 0.9; y = 7.0 + (k // 8) * 1.0; z0 = 9.5 + (k * 0.7) % 4
+            showg(o, S.f0, True); move(o, S.f0, S.f1, (x, y, z0), (x + 0.5, y, z0 - 6.5), R(k * 40))
+        elif mode == "fall":
+            x = (1 if k % 2 else -1) * (0.95 + (k // 2) * 0.12); y = 0.8 + (k % 3) * 0.5; z0 = 4.0 + (k * 0.8) % 4
+            showg(o, S.f0, True); move(o, S.f0, S.f1, (x, y, z0), (x + 0.3, y, 0.05 + k * 0.004), R(k * 40))
+            o.rotation_euler = (R(35), R(20), R(k * 40)); key(o, S.f0, "rotation_euler"); o.rotation_euler = (R(35), R(20), R(k * 40 + 90)); key(o, S.f1, "rotation_euler")
+        elif mode is True:
+            x = -2.6 + (k % 8) * 0.68 + (0.2 if k >= 8 else 0); y = -0.8 + (k // 8) * 1.4 + (k % 3) * 0.4
             showg(o, S.f0, True); place(o, S.f0, (x, y - 0.6, 0.03 + k * 0.004), R(k * 37)); place(o, S.f1, (x, y - 0.6, 0.03 + k * 0.004), R(k * 37))
         else: showg(o, S.f0, False); park(o)
     for k, o in enumerate(letters):
-        x = -2.4 + k * 0.62; y = -1.2 + (k % 3) * 0.9
+        x = (1 if k % 2 else -1) * (1.2 + (k // 2) * 0.35) - 0.4; y = 0.6 + (k % 3) * 0.5
         if s.get("letters"):
             showg(o, S.f0, True); move(o, S.f0, S.f1, (x, y, 5 + (k * 1.1) % 5), (x + 0.3, y, 0.05), R(k * 50))
         else: showg(o, S.f0, False); park(o)

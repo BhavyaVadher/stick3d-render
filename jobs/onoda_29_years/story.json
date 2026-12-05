@@ -97,17 +97,34 @@
    ]
   },
   {
-   "say": "Planes dropped leaflets telling soldiers to come out.",
-   "shot": "leaflets",
-   "who": "onoda",
-   "pose": "think",
+   "say": "Planes dropped leaflets over the island.",
+   "shot": "sky",
+   "who": "none",
    "loc": "jungle",
-   "leaflets": true,
+   "leaflets": "sky",
    "sfx": "whoosh",
    "sfx_at": 0.1,
    "texts": [
     {
      "text": "LEAFLETS FALL",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ],
+   "pose": "stand"
+  },
+  {
+   "say": "They told soldiers to come out.",
+   "shot": "look_up",
+   "who": "onoda",
+   "pose": "think",
+   "loc": "jungle",
+   "leaflets": "fall",
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "COME OUT!",
      "y": 0.11,
      "at": 0.05
     }
