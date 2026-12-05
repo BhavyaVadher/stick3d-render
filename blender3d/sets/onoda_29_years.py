@@ -22,13 +22,14 @@ for x, y in ((-5.0, 3.5), (5.2, 4.0), (-7, 8), (7.5, 9), (0.5, 9.5)):   # low bu
 
 onoda = person("onoda", col((0.52, 0.5, 0.3), 0.8), PANTS_KHAKI, hat="slouch", hat_col=(0.5, 0.48, 0.28))
 suzuki = person("suzuki", SHIRT_BLUE, PANTS_BROWN, hat="beanie", hat_col=(0.75, 0.3, 0.25))
-# plane (faces +x)
-plane = empty("plane", HIDE); gm = col((0.55, 0.58, 0.6), 0.5)
-cyl(0.5, 5.0, (0, 0, 0), gm, plane, rot=(0, R(90), 0)); cone(0.5, 0.0, 1.2, (3.1, 0, 0), gm, plane, rot=(0, R(90), 0))
-cube((1.3, 7.0, 0.15), (0.2, 0, 0), col((0.45, 0.5, 0.35), 0.6), plane); cube((0.8, 2.4, 0.12), (-2.3, 0, 0.2), gm, plane); cube((0.1, 0.12, 1.1), (-2.4, 0, 0.7), gm, plane)
-plane.scale = (0.8, 0.8, 0.8)
+# plane (faces +x): propeller plane with round nose, canopy, big wings, tail
+plane = empty("plane", HIDE); gm = col((0.5, 0.55, 0.4), 0.5); wm = col((0.42, 0.48, 0.33), 0.6); dk = col((0.15, 0.15, 0.15), 0.5)
+sph(0.55, (0, 0, 0), gm, plane, scale=(4.2, 1, 1), seg=16); sph(0.4, (0.6, 0, 0.5), col((0.6, 0.8, 0.95), 0.1), plane, scale=(1.6, 0.8, 0.8), seg=12)
+cube((1.7, 8.0, 0.16), (0.3, 0, 0), wm, plane); cube((0.9, 2.8, 0.12), (-2.3, 0, 0.1), wm, plane); cube((0.9, 0.12, 1.2), (-2.4, 0, 0.7), wm, plane)
+cube((0.08, 0.2, 2.2), (2.35, 0, 0), dk, plane); cube((0.08, 2.2, 0.2), (2.35, 0, 0), dk, plane); sph(0.18, (2.3, 0, 0), dk, plane)
+plane.scale = (0.7, 0.7, 0.7)
 hide_bush = sph(1.5, HIDE, bush_m, scale=(1.5, 1.0, 0.8), seg=12)
-paper = col((0.9, 0.88, 0.78), 0.8, 0.3); env = col((0.95, 0.82, 0.55), 0.8, 0.2)
+paper = col((0.9, 0.84, 0.68), 0.8, 0.3); env = col((0.95, 0.82, 0.55), 0.8, 0.2)
 leaves = [cube((0.6, 0.42, 0.02), HIDE, paper) for _ in range(16)]
 for k, o in enumerate(leaves): o.name = "leaf%d" % k
 letters = [cube((0.6, 0.42, 0.03), HIDE, env) for _ in range(8)]
@@ -42,7 +43,7 @@ SHOTS = {
  "sign":    ((0, -11.0, 2.3), (0, 0, 1.0), (0, -10.0, 2.3), (0, 0, 1.0)),
  "sky":     ((0, -8.0, 1.5), (0, 8, 6.6), (0, -7.6, 1.5), (0, 8, 7.0)),
  "look_up": ((0, -6.4, 1.2), (0, 0, 1.1), (0, -5.6, 1.2), (0, 0, 1.1)),
- "close":   ((1.2, -5.2, 2.0), (0, 0, 1.25), (0.7, -4.6, 2.0), (0, 0, 1.25)),
+ "close":   ((1.2, -5.9, 2.0), (0, 0, 1.3), (0.7, -5.3, 2.0), (0, 0, 1.3)),
  "hide":    ((-1.6, -8.6, 2.0), (0, 0, 1.8), (-1.0, -7.8, 2.0), (0, 0, 1.8)),
  "letters": ((-1.0, -7.4, 2.3), (-0.5, 0, 0.8), (-0.4, -6.6, 2.3), (-0.5, 0, 0.8)),
  "years":   ((0, -11.5, 2.6), (0, 0, 1.4), (0, -10.5, 2.5), (0.3, 0, 1.4)),
@@ -79,8 +80,9 @@ for i, s in each_scene():
     mode = s.get("leaflets")
     for k, o in enumerate(leaves):
         if mode == "sky":
-            x = -3.4 + (k % 8) * 0.9; y = 7.0 + (k // 8) * 1.0; z0 = 9.5 + (k * 0.7) % 4
-            showg(o, S.f0, True); move(o, S.f0, S.f1, (x, y, z0), (x + 0.5, y, z0 - 6.5), R(k * 40))
+            tk = 0.06 + 0.8 * k / len(leaves); fk = S.at(tk); px = -5.5 + 11 * tk
+            showg(o, S.f0, False); place(o, S.f0, (px - 0.9, 8.0, 8.0), R(k * 40)); place(o, fk, (px - 0.9, 8.0, 8.0), R(k * 40))
+            showg(o, fk, True); place(o, S.f1, (px - 0.4, 8.0 + (k % 3) * 0.4, 2.0), R(k * 40 + 120))
         elif mode == "fall":
             x = (1 if k % 2 else -1) * (0.95 + (k // 2) * 0.12); y = 0.8 + (k % 3) * 0.5; z0 = 4.0 + (k * 0.8) % 4
             showg(o, S.f0, True); move(o, S.f0, S.f1, (x, y, z0), (x + 0.3, y, 0.05 + k * 0.004), R(k * 40))
