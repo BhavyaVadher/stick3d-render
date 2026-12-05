@@ -1,0 +1,2 @@
+SPOT DONE the "FRUITS" sign is spelled "FURITS"
+SPOT OK [{"area": 515, "box": [683, 364, 711, 385]}]
