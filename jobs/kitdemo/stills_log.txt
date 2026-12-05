@@ -1,0 +1,6 @@
+BLENDER DONE 144 frames
+00:14.631  render           | Saved: 'work/stills/s02_50.png'
+BLENDER DONE 144 frames
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:18)
+
+Blender quit
