@@ -1,5 +1,9 @@
 name: render 3D Short
-# Push a branch job-<slug> containing jobs/<slug>/{story.json,timing.json,scene.txt} (scene.txt = scenes/<set>.py).
+# Push a branch job-<slug> containing jobs/<slug>/{story.json,timing.json,scene.txt} (scene.txt = path of the set script,
+# e.g. blender3d/sets/<slug>.py next to blender3d/kit3d.py) and jobs/<slug>/mode.txt:
+#   stills -> one runner renders the frames listed in jobs/<slug>/stills.txt (lines "SCENE,FRACTION") at --res 0.4 and commits
+#             jobs/<slug>/stills/*.png + stills_log.txt back ("[stills]" commit, ~3 min)
+#   full   -> (default)
 # 20 runners render frame chunks (Cycles CPU, 8 samples + denoise, or Eevee via xvfb if jobs/<slug>/engine.txt says eevee),
 # then the join job encodes jobs/<slug>/raw.mp4 (silent, 1080x1920 at --res 0.75 = 810x1440) and commits it to the same branch.
 on:
@@ -15,17 +19,19 @@ concurrency:
   cancel-in-progress: false
 jobs:
   plan:
-    if: ${{ !contains(github.event.head_commit.message, '[raw]') }}
+    if: ${{ !contains(github.event.head_commit.message, '[raw]') && !contains(github.event.head_commit.message, '[stills]') }}
     runs-on: ubuntu-latest
     outputs:
       slug: ${{ steps.p.outputs.slug }}
       chunks: ${{ steps.p.outputs.chunks }}
+      mode: ${{ steps.p.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
       - id: p
         run: |
           SLUG="${{ inputs.slug }}"; [ -z "$SLUG" ] && SLUG="${GITHUB_REF_NAME#job-}"
           echo "slug=$SLUG" >> $GITHUB_OUTPUT
+          echo "mode=$(cat jobs/$SLUG/mode.txt 2>/dev/null | tr -d '[:space:]' || true)" >> $GITHUB_OUTPUT
           python3 - "$SLUG" >> $GITHUB_OUTPUT <<'PY'
           import json, sys
           t = json.load(open(f"jobs/{sys.argv[1]}/timing.json"))
@@ -34,8 +40,34 @@ jobs:
           ch = [[a, min(total, a + size - 1)] for a in range(1, total + 1, size)]
           print("chunks=" + json.dumps(ch))
           PY
+  stills:
+    needs: plan
+    if: ${{ needs.plan.outputs.mode == 'stills' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache Blender
+        id: cache
+        uses: actions/cache@v4
+        with: {path: blender, key: blender-5.3.0-linux-x64}
+      - name: Download Blender
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: curl -sL https://download.blender.org/release/Blender5.3/blender-5.3.0-linux-x64.tar.xz | tar -xJ && mv blender-5.3.0-linux-x64 blender
+      - name: Render stills
+        run: |
+          J=jobs/${{ needs.plan.outputs.slug }}; mkdir -p work && cp $J/timing.json work/
+          [ -d $J/tex ] && cp -r $J/tex work/
+          SCENE=$(cat $J/scene.txt); ARGS=""
+          while read -r L; do L=$(echo "$L" | tr -d '[:space:]'); [ -n "$L" ] && ARGS="$ARGS --still $L"; done < $J/stills.txt
+          ./blender/blender -b -P $SCENE -- $J/story.json work --res 0.4 $ARGS --rcyc CPU --samples 8 > log.txt 2>&1 || true
+          grep -E "Error|error:|Traceback|line [0-9]+|DONE" log.txt | grep -v Warning | tail -25 > $J/stills_log.txt || true
+          tail -5 log.txt >> $J/stills_log.txt
+          rm -rf $J/stills; mkdir -p $J/stills; cp work/stills/*.png $J/stills/ 2>/dev/null || true
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add -A $J/stills $J/stills_log.txt && git commit -m "[stills] ${{ needs.plan.outputs.slug }}" && git push origin HEAD:${GITHUB_REF_NAME}
   render:
     needs: plan
+    if: ${{ needs.plan.outputs.mode != 'stills' }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: true
@@ -71,6 +103,7 @@ jobs:
           retention-days: 2
   join:
     needs: [plan, render]
+    if: ${{ needs.plan.outputs.mode != 'stills' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
