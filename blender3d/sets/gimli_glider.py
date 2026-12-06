@@ -85,16 +85,21 @@ lab_need = sign("sg3", "NEEDED", HIDE, w=3.0, h=1.0, post=False); lab_have = sig
 
 # ---- cockpit (high in the sky at CP)
 CP = (-300, 0, 60)
-cube((7.4, 1.2, 1.5), (CP[0], CP[1] - 1.5, CP[2] + 0.75), col((0.25, 0.27, 0.32), 0.6))
-for dx in (-2.6, -1.4, 0.0, 1.4, 2.6):
-    cube((0.8, 0.08, 0.5), (CP[0] + dx, CP[1] - 2.12, CP[2] + 0.8), col((0.08, 0.3, 0.35), 0.3, emit=0.8))
-    for _k, _c in enumerate(((1, 0.8, 0.2), (0.3, 1, 0.4), (1, 0.3, 0.3))): cube((0.1, 0.05, 0.1), (CP[0] + dx - 0.25 + _k * 0.25, CP[1] - 2.18, CP[2] + 0.8), col(_c, 0.3, emit=2.0))
-cube((9.6, 14, 0.3), (CP[0], CP[1] - 4, CP[2] - 0.15), col((0.3, 0.3, 0.34), 0.9))
-for dx in (-3.6, 3.6): cube((0.35, 0.5, 5.2), (CP[0] + dx, CP[1] + 2.6, CP[2] + 2.6), col((0.2, 0.22, 0.27), 0.6))
-for dx in (-4.5, 4.5): cube((0.5, 9, 5.8), (CP[0] + dx, CP[1] - 1.5, CP[2] + 2.9), col((0.8, 0.8, 0.84), 0.7))
-cube((9.6, 9, 0.7), (CP[0], CP[1] - 1.5, CP[2] + 5.7), col((0.8, 0.8, 0.84), 0.7))
-lights = [sph(0.14, (CP[0] + dx, CP[1] - 1.7, CP[2] + 1.65), col((1.0, 0.1, 0.05), 0.3, emit=6.0), seg=12) for dx in (-0.35, 0.35)]
-cube((20, 6, 0.3), (CP[0], CP[1] + 12, CP[2] - 2.6), cl)   # cloud deck behind the cockpit (hides the far ground)
+# cockpit seen through the windshield: glare shield in front, pilots facing us, bulkhead behind
+GREY = col((0.8, 0.8, 0.84), 0.7); DK = col((0.2, 0.22, 0.27), 0.6)
+cube((9.6, 0.8, 3.2), (CP[0], CP[1] - 2.0, CP[2] - 0.1), col((0.3, 0.32, 0.38), 0.6))                       # glare shield / nose cowl
+cube((9.6, 8, 0.3), (CP[0], CP[1] + 1.0, CP[2] - 0.15), col((0.3, 0.3, 0.34), 0.9))                         # floor
+for dx in (-3.8, 3.8): cube((0.4, 0.5, 5.4), (CP[0] + dx, CP[1] - 2.6, CP[2] + 2.8), DK)                  # windshield pillars (in front of the pilots)
+cube((9.6, 0.5, 0.5), (CP[0], CP[1] - 2.6, CP[2] + 5.5), DK)                                              # windshield top beam
+for dx in (-4.6, 4.6): cube((0.5, 9, 5.8), (CP[0] + dx, CP[1] + 0.5, CP[2] + 2.9), GREY)                # side walls
+cube((9.6, 9, 0.7), (CP[0], CP[1] + 0.5, CP[2] + 5.7), GREY)                                              # ceiling
+cube((9.6, 0.4, 5.8), (CP[0], CP[1] + 3.4, CP[2] + 2.9), GREY)                                            # bulkhead behind the pilots
+cube((2.2, 0.1, 4.2), (CP[0] + 3.0, CP[1] + 3.15, CP[2] + 2.1), col((0.55, 0.57, 0.62), 0.7))              # cabin door
+for dx in (-2.8, -1.4, 0.0, 1.4):
+    cube((1.0, 0.08, 0.7), (CP[0] + dx, CP[1] + 3.15, CP[2] + 4.5), col((0.08, 0.3, 0.35), 0.3, emit=0.8))
+    for _k, _c in enumerate(((1, 0.8, 0.2), (0.3, 1, 0.4), (1, 0.3, 0.3))): cube((0.12, 0.05, 0.12), (CP[0] + dx - 0.3 + _k * 0.3, CP[1] + 3.1, CP[2] + 4.5), col(_c, 0.3, emit=2.0))
+lights = [sph(0.14, (CP[0] + dx, CP[1] - 2.0, CP[2] + 1.65), col((1.0, 0.1, 0.05), 0.3, emit=6.0), seg=12) for dx in (-0.35, 0.35)]
+pass
 
 SHOTS = {
  "sky_hook":  ((700, -6, 30), (700, 30, 36), (700, -6, 30), (700, 30, 37)),
@@ -116,8 +121,8 @@ SHOTS = {
 
 def park(o, loc=HIDE, rz=0.0): place(o, S.f0, loc, rz); place(o, S.f1, loc, rz)
 def letter(ch, x, color):
-    t = text(ch, (x, -4, 1), 17, col(color, 0.5, 0.25), rot=(R(62), 0, 0)); return t
-LET = {"A": letter("A", 372, (0.9, 0.1, 0.1)), "B": letter("B", 389, (0.1, 0.35, 0.9)), "C": letter("C", 420, (0.55, 0.2, 0.85))}
+    t = text(ch, (x, -4, 1), 17, col(color, 0.5, 0.25), rot=(R(62), 0, 0)); t.visible_shadow = False; return t
+LET = {"A": letter("A", 372, (0.9, 0.1, 0.1)), "B": letter("B", 389, (0.1, 0.35, 0.9)), "C": letter("C", 417, (0.55, 0.2, 0.85))}
 for t in LET.values(): show(t, 1, False)
 
 FLY = {   # shot -> (start pos, end pos, rz, gear?, puffs?)
@@ -170,6 +175,6 @@ for i, s in each_scene():
     for k, t in LET.items(): showg(t, S.f0, sh == "aerial3")
     showg(wpg, S.f0, sh == "sky_far"); place(wpg, S.f0, (0, 0, 0)); place(wpg, S.f1, (0, 0, 0))
     showg(GRP["cl_apron"], S.f0, sh in ("apron_wide", "taxi", "queue", "plane_nose", "signs", "bars"))
-    showg(GRP["cl_cock"], S.f0, sh in ("cock_two", "capt_close"))
+    showg(GRP["cl_cock"], S.f0, False)
     showg(GRP["cl_sky"], S.f0, sh in ("sky_hook", "sky_low", "sky_back", "sky_far"))
 finish(linear=("plane", "capt", "fo", "worker", "pax", "truck"))
