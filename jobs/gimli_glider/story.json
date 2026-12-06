@@ -1,0 +1,250 @@
+{
+ "title": "A Jet Ran Out of Fuel at 41,000 Feet Over Canada (True Story)",
+ "slug": "gimli_glider",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: aviation / lucky escape (3D puzzle)",
+ "premise": "Air Canada Flight 143, 23 July 1983: a new Boeing 767 left Montreal for Edmonton with about half its needed fuel after a pounds/kilograms mix-up, lost both engines at 41,000 ft, and glided down with 69 people aboard.",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/gimli_glider.py",
+ "reveals": "onoda_29_years",
+ "puzzle": {
+  "date": "2026-12-06",
+  "question": "So where did the pilots land?",
+  "options": [
+   "A) On a highway",
+   "B) At a racetrack",
+   "C) In a farm field"
+  ],
+  "answer": "B",
+  "answer_text": "They glided the Boeing 767 down to a former air force base in Gimli, Manitoba that had become a racetrack, and nobody was seriously hurt."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gimli_Glider",
+  "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039",
+  "https://www.faa.gov/lessonslearned/transportairplane/accidents/CGAUN",
+  "https://www.aopa.org/news-and-media/all-news/2000/july/pilot/the-gimli-glider"
+ ],
+ "scenes": [
+  {
+   "say": "A passenger jet ran out of fuel at 41,000 feet.",
+   "speak": "A passenger jet ran out of fuel at forty-one thousand feet.",
+   "shot": "sky_hook",
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "NO FUEL AT 41,000 FT",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "YESTERDAY: B) His old commander",
+     "y": 0.2,
+     "at": 0.0,
+     "to": 1.0
+    }
+   ]
+  },
+  {
+   "say": "It was July 23, 1983, on an Air Canada flight.",
+   "speak": "It was July twenty-third, nineteen eighty-three, on an Air Canada flight.",
+   "shot": "apron_wide",
+   "texts": [
+    {
+     "text": "JULY 23, 1983",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "It was flying from Montreal to Edmonton.",
+   "shot": "taxi",
+   "texts": [
+    {
+     "text": "MONTREAL TO EDMONTON",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "69 people were on board.",
+   "speak": "Sixty-nine people were on board.",
+   "shot": "queue",
+   "sfx": "pop",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "69 PEOPLE ON BOARD",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The plane was a brand-new Boeing 767.",
+   "shot": "plane_nose",
+   "texts": [
+    {
+     "text": "BRAND-NEW 767",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "But the fuel was worked out in the wrong units.",
+   "shot": "signs",
+   "pose": "think",
+   "sfx": "boing",
+   "sfx_at": 0.5,
+   "texts": [
+    {
+     "text": "POUNDS vs KILOGRAMS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So it took off with only about half the fuel it needed.",
+   "shot": "bars",
+   "pose": "no",
+   "texts": [
+    {
+     "text": "ABOUT HALF THE FUEL",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Halfway there, the pilots got a nasty surprise.",
+   "shot": "cock_two",
+   "pose": "scared",
+   "sfx": "chime",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "HALFWAY THERE",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Then both engines stopped.",
+   "shot": "sky_low",
+   "sfx": "thud",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "BOTH ENGINES OFF",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Now the jet was a giant glider.",
+   "shot": "sky_back",
+   "texts": [
+    {
+     "text": "NO ENGINES",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Luckily, Captain Robert Pearson was an experienced glider pilot.",
+   "shot": "capt_close",
+   "pose": "brave",
+   "texts": [
+    {
+     "text": "GLIDER PILOT",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "But Winnipeg's airport was too far away.",
+   "shot": "sky_far",
+   "sfx": "sad",
+   "sfx_at": 0.5,
+   "texts": [
+    {
+     "text": "TOO FAR",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "They were sinking toward the ground.",
+   "shot": "aerial1",
+   "texts": [
+    {
+     "text": "SINKING...",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So where did the pilots land?",
+   "shot": "aerial2",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHERE DID THEY LAND?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: a highway. B: a racetrack. C: a farm field. Answer tomorrow!",
+   "speak": "A: a highway. B: a racetrack. C: a farm field. Answer tomorrow!",
+   "shot": "aerial3",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHERE DID THEY LAND?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) A highway",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) A racetrack",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) A farm field",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ]
+  }
+ ]
+}
