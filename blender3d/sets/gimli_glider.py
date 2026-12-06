@@ -17,15 +17,16 @@ cube((4, 4, 14), (22, 44, 7), col((0.7, 0.7, 0.72), 0.8)); cube((5, 5, 2.5), (22
 # ---- clouds over the apron and over the cockpit
 cl = col((0.97, 0.97, 1.0), 1.0)
 for k in range(40):
-    cx = rnd.choice([rnd.uniform(-170, 170), rnd.uniform(-380, -220), rnd.uniform(540, 630), rnd.uniform(770, 860), rnd.uniform(660, 740)]); cy = rnd.uniform(70, 260); cz = rnd.uniform(30, 90)
-    if cx > 500: cy = rnd.uniform(110, 300); cz = rnd.uniform(75, 125) if 650 < cx < 750 else rnd.uniform(40, 100)
+    cx = rnd.choice([rnd.uniform(-170, 170), rnd.uniform(-380, -220), rnd.uniform(520, 640), rnd.uniform(760, 880)]); cy = rnd.uniform(70, 260); cz = rnd.uniform(30, 90)
+    if cx > 500: cy = rnd.uniform(110, 300); cz = rnd.uniform(60, 110)
     r_ = rnd.uniform(9, 16)
     for d in range(3): sph(r_ * (1 - d * 0.18), (cx + d * r_ * 0.9, cy + rnd.uniform(-2, 2), cz + rnd.uniform(-1, 2)), cl, scale=(1.5, 1, 0.55), seg=14)
-# Winnipeg: a far skyline of plain boxes
-for k, (x, h) in enumerate(((-70, 70), (-50, 105), (-30, 60), (-10, 90), (10, 66), (30, 110), (50, 75), (70, 58))):
-    cube((17, 17, h), (700 + x, 520, h / 2), col((0.5 + 0.06 * (k % 3), 0.55 + 0.03 * (k % 2), 0.68 - 0.04 * (k % 3)), 0.8))
-    cube((17.4, 17.4, 3), (700 + x, 520, h + 1.5), col((0.3, 0.32, 0.4), 0.8))
-
+# Winnipeg: a far-away airport (only shown in the 'too far' scene)
+wpg = empty("wpg", (0, 0, 0))
+cube((60, 12, 11), (700, 262, 5.5), col((0.8, 0.8, 0.84), 0.8), wpg); cube((60.4, 12.2, 1.2), (700, 262, 11.6), col((0.3, 0.38, 0.55), 0.7), wpg)
+for k in range(-8, 9): cube((2.2, 0.1, 2.0), (700 + k * 3.2, 255.9, 6), col((0.5, 0.75, 0.9), 0.2), wpg)
+cube((5, 5, 26), (742, 262, 13), col((0.7, 0.7, 0.72), 0.8), wpg); cube((7, 7, 3.5), (742, 262, 27.5), col((0.5, 0.75, 0.9), 0.2), wpg)
+sign("sgw", "WINNIPEG", (700, 248, 12), w=46, h=10, post=False, parent=wpg)
 # ---- landing site (x ~ 396): highway, racetrack, farm field
 asph, grass = col((0.2, 0.2, 0.22), 0.9), col((0.3, 0.55, 0.22), 0.95)
 cube((8, 230, 0.08), (366, 60, 0.04), asph)
@@ -60,7 +61,12 @@ for sgn in (-1, 1):
     cube((3.4, 8.6, 0.2), (-1.4, sgn * 4.6, -0.5), belly, plane, rot=(0, 0, R(sgn * 20)))
     cyl(0.72, 2.8, (0.6, sgn * 3.6, -1.5), belly, plane, rot=(0, R(90), 0), v=16); cyl(0.55, 0.06, (1.98, sgn * 3.6, -1.5), dark, plane, rot=(0, R(90), 0), v=16)
     cube((1.6, 3.2, 0.14), (-6.6, sgn * 1.8, 0.7), belly, plane, rot=(0, 0, R(sgn * 18)))
-cube((3.0, 0.18, 1.5), (-6.0, 0, 1.6), col((0.45, 0.06, 0.08), 0.6), plane); cube((1.7, 0.18, 1.3), (-6.5, 0, 2.7), col((0.45, 0.06, 0.08), 0.6), plane)
+_bm = bmesh.new(); _pts = ((-4.6, 0.7), (-7.8, 0.7), (-7.8, 4.0), (-6.4, 4.0))
+_v = [[_bm.verts.new((x, y, z)) for x, z in _pts] for y in (-0.09, 0.09)]
+_bm.faces.new(_v[0]); _bm.faces.new(_v[1][::-1])
+for _i in range(4): _bm.faces.new((_v[0][_i], _v[0][(_i + 1) % 4], _v[1][(_i + 1) % 4], _v[1][_i]))
+_fin = mesh_obj("fin", _bm, col((0.5, 0.07, 0.1), 0.6)); _fin.parent = plane
+for _p in _fin.data.polygons: _p.use_smooth = False
 gear = empty("gear", (0, 0, 0), plane)
 for gx, gy in ((3.5, 0), (-1.0, -1.2), (-1.0, 1.2)):
     cyl(0.12, 1.4, (gx, gy, -1.7), dark, gear, v=8); cyl(0.5, 0.35, (gx, gy, -2.4), col((0.05, 0.05, 0.06), 0.8), gear, rot=(R(90), 0, 0), v=14)
@@ -87,7 +93,7 @@ lights = [sph(0.13, (CP[0] + dx, CP[1] - 1.5, CP[2] + 1.1), col((1.0, 0.1, 0.05)
 cube((20, 6, 0.3), (CP[0], CP[1] + 12, CP[2] - 2.6), cl)   # cloud deck behind the cockpit (hides the far ground)
 
 SHOTS = {
- "sky_hook":  ((700, -6, 24), (700, 36, 40), (700, -6, 24), (700, 36, 41)),
+ "sky_hook":  ((700, -6, 24), (700, 30, 38), (700, -6, 24), (700, 30, 39)),
  "apron_wide": ((0, -20, 6.5), (0, 16, 2.6), (0, -17, 6.0), (0, 16, 2.6)),
  "taxi":      ((0, -20, 5.5), (0, 14, 2.6), (2, -19, 5.2), (2, 14, 2.6)),
  "queue":     ((-0.3, -14.5, 3.0), (0, 0, 0.4), (-0.3, -13.5, 3.0), (0, 0, 0.4)),
@@ -106,12 +112,12 @@ SHOTS = {
 
 def park(o, loc=HIDE, rz=0.0): place(o, S.f0, loc, rz); place(o, S.f1, loc, rz)
 def letter(ch, x, color):
-    t = text(ch, (x, 66, 2), 13, col(color, 0.5), rot=(R(90), 0, 0)); return t
+    t = text(ch, (x, 10, 1), 17, col(color, 0.5, 0.25), rot=(R(62), 0, 0)); return t
 LET = {"A": letter("A", 366, (0.95, 0.2, 0.2)), "B": letter("B", 389, (0.2, 0.55, 0.95)), "C": letter("C", 420, (0.95, 0.75, 0.1))}
 for t in LET.values(): show(t, 1, False)
 
 FLY = {   # shot -> (start pos, end pos, rz, gear?, puffs?)
- "sky_hook": ((697, 36, 40), (703, 36, 41), 0.0, False, False),
+ "sky_hook": ((697.5, 30, 38), (702.5, 30, 39), 0.0, False, False),
  "sky_low":  ((698, 40, 38), (702, 38, 37), R(-30), False, True),
  "sky_back": ((700, 38, 38), (700, 70, 42), R(90), False, False),
  "sky_far":  ((692, 75, 52), (708, 75, 50), R(5), False, False),
@@ -158,4 +164,5 @@ for i, s in each_scene():
         for f in range(S.f0, S.f1 + 1, 6):
             show(l, f, sh in ("cock_two", "capt_close") and ((f - S.f0) // 6) % 2 == (k if sh == "cock_two" else 0))
     for k, t in LET.items(): showg(t, S.f0, sh == "aerial3")
+    showg(wpg, S.f0, sh == "sky_far")
 finish(linear=("plane", "capt", "fo", "worker", "pax", "truck"))
