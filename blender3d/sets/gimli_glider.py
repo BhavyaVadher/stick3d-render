@@ -154,13 +154,13 @@ for i, s in each_scene():
         else: hide(p)
     if sh in ("cock_two", "capt_close"):
         put_person(capt, (CP[0] - 1.6, CP[1]), "-y", pose, z=CP[2]); 
-        if sh == "cock_two": put_person(fo, (CP[0] + 1.8, CP[1]), "-y", "scared", z=CP[2])
+        if sh == "cock_two": put_person(fo, (CP[0] + 1.5, CP[1]), "-y", "scared", z=CP[2])
         else: hide(fo)
     else: hide(capt, fo)
     # props
     if sh == "apron_wide": park(truck, (-14, 6, 0), 0.0)
     else: park(truck)
-    if sh == "signs": park(sign_lb, (-2.8, 1.5, 0)); park(sign_kg, (2.9, 1.5, 0))
+    if sh == "signs": park(sign_lb, (-2.8, 1.5, 0)); park(sign_kg, (3.2, 1.5, 0))
     else: park(sign_lb); park(sign_kg)
     if sh == "bars":
         park(bar_full, (-2.6, 1.5, 3.0)); park(bar_empty, (2.6, 1.6, 3.0))
