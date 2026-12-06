@@ -17,8 +17,8 @@ cube((4, 4, 14), (22, 44, 7), col((0.7, 0.7, 0.72), 0.8)); cube((5, 5, 2.5), (22
 # ---- clouds over the apron and over the cockpit
 cl = col((0.97, 0.97, 1.0), 1.0)
 for k in range(40):
-    cx = rnd.choice([rnd.uniform(-170, 170), rnd.uniform(-380, -220), rnd.uniform(560, 840), rnd.uniform(560, 840)]); cy = rnd.uniform(70, 260); cz = rnd.uniform(30, 90)
-    if cx > 500: cy = rnd.uniform(110, 300)
+    cx = rnd.choice([rnd.uniform(-170, 170), rnd.uniform(-380, -220), rnd.uniform(540, 630), rnd.uniform(770, 860), rnd.uniform(660, 740)]); cy = rnd.uniform(70, 260); cz = rnd.uniform(30, 90)
+    if cx > 500: cy = rnd.uniform(110, 300); cz = rnd.uniform(75, 125) if 650 < cx < 750 else rnd.uniform(40, 100)
     r_ = rnd.uniform(9, 16)
     for d in range(3): sph(r_ * (1 - d * 0.18), (cx + d * r_ * 0.9, cy + rnd.uniform(-2, 2), cz + rnd.uniform(-1, 2)), cl, scale=(1.5, 1, 0.55), seg=14)
 # Winnipeg: a far skyline of plain boxes
@@ -34,10 +34,10 @@ cyl(15, 0.08, (389, 40, 0.05), asph, v=48); cyl(10, 0.1, (389, 40, 0.07), grass,
 cube((1.2, 5.6, 0.02), (389, 26.2, 0.1), col((0.95, 0.95, 0.95), 0.8))                    # start line across the track
 for dx in (-1.5, 1.5): cube((2.2, 1.0, 0.5), (389 + dx * 3.6, 53.5, 0.35), col((0.8, 0.2, 0.2) if dx < 0 else (0.2, 0.4, 0.8), 0.5))
 for dx, w in ((-6, 3), (-3.5, 3), (3.5, 3), (6, 3)): cube((w, 1.6, 0.9), (389 + dx * 1.4, 21.3, 0.5), col((0.6, 0.55, 0.45), 0.8))   # small grandstand blocks
-for k in range(30):
-    px, py = rnd.uniform(330, 470), rnd.uniform(-20, 150)
-    if 355 < px < 440 and 20 < py < 62: continue
-    cube((rnd.uniform(14, 30), rnd.uniform(14, 30), 0.03), (px, py, 0.03), col(rnd.choice([(0.34, 0.5, 0.17), (0.5, 0.52, 0.2), (0.62, 0.5, 0.18), (0.25, 0.42, 0.14)]), 0.95))
+for gx in range(330, 480, 25):
+    for gy in range(-25, 160, 25):
+        if 345 < gx + 12 and gx - 12 < 445 and 15 < gy + 12 and gy - 12 < 68: continue
+        cube((23, 23, 0.1), (gx, gy, 0.05), col(rnd.choice([(0.22, 0.4, 0.12), (0.3, 0.44, 0.14), (0.45, 0.42, 0.16), (0.2, 0.36, 0.1)]), 0.95))
 cube((26, 36, 0.06), (419, 40, 0.04), col((0.86, 0.7, 0.22), 0.95))
 for k in range(-5, 6): cube((0.8, 36, 0.02), (419 + k * 2.2, 40, 0.09), col((0.78, 0.6, 0.15), 0.95))
 
@@ -60,7 +60,7 @@ for sgn in (-1, 1):
     cube((3.4, 8.6, 0.2), (-1.4, sgn * 4.6, -0.5), belly, plane, rot=(0, 0, R(sgn * 20)))
     cyl(0.72, 2.8, (0.6, sgn * 3.6, -1.5), belly, plane, rot=(0, R(90), 0), v=16); cyl(0.55, 0.06, (1.98, sgn * 3.6, -1.5), dark, plane, rot=(0, R(90), 0), v=16)
     cube((1.6, 3.2, 0.14), (-6.6, sgn * 1.8, 0.7), belly, plane, rot=(0, 0, R(sgn * 18)))
-cube((2.4, 0.18, 2.6), (-6.4, 0, 2.0), col((0.5, 0.08, 0.1), 0.6), plane, rot=(0, R(-12), 0))
+cube((3.0, 0.18, 1.5), (-6.0, 0, 1.6), col((0.45, 0.06, 0.08), 0.6), plane); cube((1.7, 0.18, 1.3), (-6.5, 0, 2.7), col((0.45, 0.06, 0.08), 0.6), plane)
 gear = empty("gear", (0, 0, 0), plane)
 for gx, gy in ((3.5, 0), (-1.0, -1.2), (-1.0, 1.2)):
     cyl(0.12, 1.4, (gx, gy, -1.7), dark, gear, v=8); cyl(0.5, 0.35, (gx, gy, -2.4), col((0.05, 0.05, 0.06), 0.8), gear, rot=(R(90), 0, 0), v=14)
@@ -79,24 +79,26 @@ lab_need = sign("sg3", "NEEDED", HIDE, w=3.0, h=1.0, post=False); lab_have = sig
 CP = (-300, 0, 60)
 cube((7.4, 1.2, 0.95), (CP[0], CP[1] - 1.5, CP[2] + 0.5), col((0.25, 0.27, 0.32), 0.6))
 for dx in (-2.6, -1.4, 0.0, 1.4, 2.6): cube((0.7, 0.1, 0.35), (CP[0] + dx, CP[1] - 2.12, CP[2] + 0.8), col((0.55, 0.6, 0.7), 0.4))
+cube((9.6, 14, 0.3), (CP[0], CP[1] - 4, CP[2] - 0.15), col((0.3, 0.3, 0.34), 0.9))
 for dx in (-3.6, 3.6): cube((0.35, 0.5, 5.2), (CP[0] + dx, CP[1] + 2.6, CP[2] + 2.6), col((0.2, 0.22, 0.27), 0.6))
-cube((7.6, 0.5, 0.4), (CP[0], CP[1] + 2.6, CP[2] + 5.4), col((0.2, 0.22, 0.27), 0.6))
-lights = [sph(0.2, (CP[0] + dx, CP[1] - 2.15, CP[2] + 1.05), col((1.0, 0.1, 0.05), 0.3, emit=6.0), seg=12) for dx in (-2.0, 2.0)]
+for dx in (-4.5, 4.5): cube((0.5, 9, 5.8), (CP[0] + dx, CP[1] - 1.5, CP[2] + 2.9), col((0.8, 0.8, 0.84), 0.7))
+cube((9.6, 9, 0.7), (CP[0], CP[1] - 1.5, CP[2] + 5.7), col((0.8, 0.8, 0.84), 0.7))
+lights = [sph(0.13, (CP[0] + dx, CP[1] - 1.5, CP[2] + 1.1), col((1.0, 0.1, 0.05), 0.3, emit=6.0), seg=12) for dx in (-3.0, 3.0)]
 cube((20, 6, 0.3), (CP[0], CP[1] + 12, CP[2] - 2.6), cl)   # cloud deck behind the cockpit (hides the far ground)
 
 SHOTS = {
- "sky_hook":  ((700, 0, 30), (700, 45, 35), (700, 0, 30), (700, 45, 36)),
+ "sky_hook":  ((700, -6, 24), (700, 36, 40), (700, -6, 24), (700, 36, 41)),
  "apron_wide": ((0, -20, 6.5), (0, 16, 2.6), (0, -17, 6.0), (0, 16, 2.6)),
  "taxi":      ((0, -20, 5.5), (0, 14, 2.6), (2, -19, 5.2), (2, 14, 2.6)),
- "queue":     ((-0.6, -12, 4.2), (0, 0, 3.4), (-0.3, -11, 4.0), (0, 0, 3.4)),
+ "queue":     ((-0.3, -14.5, 3.0), (0, 0, 0.4), (-0.3, -13.5, 3.0), (0, 0, 0.4)),
  "plane_nose": ((10, -11, 3.6), (0, 17, 2.6), (8, -9, 3.6), (0, 17, 2.6)),
  "signs":     ((0, -13, 3.0), (0, 0, 0.2), (0, -12, 3.0), (0, 0, 0.2)),
  "bars":      ((0, -14, 4.0), (0, 0, 3.0), (0, -13, 4.0), (0, 0, 3.0)),
  "cock_two":  ((CP[0] + 1.0, CP[1] - 7.5, CP[2] + 2.3), (CP[0], CP[1], CP[2] + 1.9), (CP[0] + 0.5, CP[1] - 6.6, CP[2] + 2.3), (CP[0], CP[1], CP[2] + 1.9)),
- "sky_low":   ((690, 0, 30), (700, 45, 33), (692, 0, 30), (701, 45, 33)),
- "sky_back":  ((700, 0, 36), (700, 45, 38), (700, 0, 36), (700, 60, 38)),
+ "sky_low":   ((688, -6, 24), (700, 40, 38), (690, -6, 24), (701, 40, 38)),
+ "sky_back":  ((700, 0, 26), (700, 50, 40), (700, 0, 26), (700, 60, 42)),
  "capt_close": ((CP[0] - 1.6, CP[1] - 5.6, CP[2] + 2.2), (CP[0] - 1.6, CP[1], CP[2] + 1.6), (CP[0] - 1.6, CP[1] - 4.8, CP[2] + 2.2), (CP[0] - 1.6, CP[1], CP[2] + 1.6)),
- "sky_far":   ((700, 0, 33), (700, 100, 40), (700, 0, 33), (700, 100, 41)),
+ "sky_far":   ((700, 0, 34), (700, 100, 52), (700, 0, 34), (700, 100, 53)),
  "aerial1":   ((396, -80, 50), (396, 62, 0), (396, -76, 48), (396, 62, 0)),
  "aerial2":   ((396, -76, 48), (396, 62, 0), (396, -68, 44), (396, 60, 0)),
  "aerial3":   ((396, -84, 52), (396, 58, 0), (396, -80, 50), (396, 58, 0)),
@@ -109,12 +111,12 @@ LET = {"A": letter("A", 366, (0.95, 0.2, 0.2)), "B": letter("B", 389, (0.2, 0.55
 for t in LET.values(): show(t, 1, False)
 
 FLY = {   # shot -> (start pos, end pos, rz, gear?, puffs?)
- "sky_hook": ((696, 45, 34), (704, 45, 35), 0.0, False, False),
- "sky_low":  ((698, 45, 33), (704, 43, 32), R(-22), False, True),
- "sky_back": ((700, 35, 38), (700, 70, 40), R(90), False, False),
- "sky_far":  ((690, 70, 40), (712, 70, 37), R(5), False, False),
- "aerial1":  ((396, -22, 42), (396, 0, 36), R(90), False, False),
- "aerial2":  ((396, 0, 36), (396, 24, 28), R(90), False, False),
+ "sky_hook": ((697, 36, 40), (703, 36, 41), 0.0, False, False),
+ "sky_low":  ((698, 40, 38), (702, 38, 37), R(-30), False, True),
+ "sky_back": ((700, 38, 38), (700, 70, 42), R(90), False, False),
+ "sky_far":  ((692, 75, 52), (708, 75, 50), R(5), False, False),
+ "aerial1":  ((396, -45, 44), (396, -28, 40), R(90), False, False),
+ "aerial2":  ((396, -28, 40), (396, -10, 33), R(90), False, False),
 }
 PARK = {"apron_wide": ((0, 16, 2.6), 0.0), "queue": ((0, 24, 2.6), 0.0), "plane_nose": ((0, 17, 2.6), R(-38)), "signs": ((0, 30, 2.6), 0.0), "bars": ((0, 30, 2.6), 0.0)}
 
@@ -129,15 +131,15 @@ for i, s in each_scene():
         park(plane, *PARK[sh]); showg(gear, S.f0, True); showg(puffs, S.f0, False)
     else: park(plane)
     # people
-    if sh == "apron_wide": put_person(worker, (-6, -2), "-y", "wave")
+    if sh == "apron_wide": put_person(worker, (-4.0, -2), "-y", "wave")
     elif sh == "signs": put_person(worker, (0, -1.0), "-y", pose)
     else: hide(worker)
     for k, p in enumerate(pax):
-        if sh == "queue" and k < 4: put_person(p, (-3.6 + k * 2.4, 2.5), "-y", "wave" if k % 2 else "stand", walk_to=(-3.6 + k * 2.4, -1.0))
+        if sh == "queue" and k < 4: put_person(p, (-3.0 + k * 2.0, 2.5), "-y", "wave" if k % 2 else "stand", walk_to=(-3.0 + k * 2.0, -1.0))
         else: hide(p)
     if sh in ("cock_two", "capt_close"):
         put_person(capt, (CP[0] - 1.6, CP[1]), "-y", pose, z=CP[2]); 
-        if sh == "cock_two": put_person(fo, (CP[0] + 1.8, CP[1]), "-y", "shock", z=CP[2])
+        if sh == "cock_two": put_person(fo, (CP[0] + 1.8, CP[1]), "-y", "scared", z=CP[2])
         else: hide(fo)
     else: hide(capt, fo)
     # props
