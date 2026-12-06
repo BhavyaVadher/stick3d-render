@@ -16,9 +16,10 @@ cube((4, 4, 14), (22, 44, 7), col((0.7, 0.7, 0.72), 0.8)); cube((5, 5, 2.5), (22
 
 # ---- clouds over the apron and over the cockpit
 cl = col((0.97, 0.97, 1.0), 1.0)
-for k in range(26):
+for k in range(40):
     cx = rnd.choice([rnd.uniform(-170, 170), rnd.uniform(-380, -220), rnd.uniform(560, 840), rnd.uniform(560, 840)]); cy = rnd.uniform(70, 260); cz = rnd.uniform(30, 90)
-    if cx > 500 and cy < 100: cy += 60; r_ = rnd.uniform(9, 16)
+    if cx > 500: cy = rnd.uniform(110, 300)
+    r_ = rnd.uniform(9, 16)
     for d in range(3): sph(r_ * (1 - d * 0.18), (cx + d * r_ * 0.9, cy + rnd.uniform(-2, 2), cz + rnd.uniform(-1, 2)), cl, scale=(1.5, 1, 0.55), seg=14)
 # Winnipeg: a far skyline of plain boxes
 for k, (x, h) in enumerate(((-70, 70), (-50, 105), (-30, 60), (-10, 90), (10, 66), (30, 110), (50, 75), (70, 58))):
