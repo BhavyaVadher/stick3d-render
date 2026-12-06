@@ -54,7 +54,7 @@ pax = [person("pax%d" % k, c, p, hair=h, bun=b, dress=d) for k, (c, p, h, b, d) 
     (col((0.6, 0.3, 0.6), 0.8), PANTS_DARK, (0.15, 0.1, 0.1), True, True)))]
 
 # ---- the jet (faces +x). parts as children of "plane"
-plane = empty("plane", HIDE); body = col((0.96, 0.96, 0.98), 0.4, emit=0.25); belly = col((0.88, 0.89, 0.92), 0.5, emit=0.3); dark = col((0.12, 0.14, 0.2), 0.3)
+plane = empty("plane", HIDE); body = col((0.95, 0.95, 0.97), 0.4, emit=0.7); belly = col((0.86, 0.87, 0.9), 0.5, emit=0.9); dark = col((0.12, 0.14, 0.2), 0.3)
 sph(1.15, (0, 0, 0), body, plane, scale=(7.4, 1, 1), seg=24)
 cube((13.4, 2.34, 0.14), (0, 0, 0.1), col((0.75, 0.15, 0.15), 0.6), plane)
 for k in range(10): cube((0.45, 0.05, 0.35), (-4 + k * 0.85, -1.16, 0.55), dark, plane); cube((0.45, 0.05, 0.35), (-4 + k * 0.85, 1.16, 0.55), dark, plane)
@@ -79,7 +79,7 @@ for sgn in (-1, 1):
 # ---- other props
 truck = car("truck", (0.9, 0.5, 0.1)); cyl(0.9, 3.0, (-0.3, 0, 2.4), col((0.8, 0.8, 0.82), 0.4), truck, rot=(0, R(90), 0), v=16)
 sign_lb = sign("sg1", "POUNDS", HIDE, w=3.0, h=1.1); sign_kg = sign("sg2", "KILOGRAMS", HIDE, w=3.9, h=1.1)
-bar_full = cube((2.2, 1.4, 6.0), HIDE, col((0.2, 0.45, 0.85), 0.5)); bar_half = cube((2.2, 1.6, 3.0), HIDE, col((0.2, 0.45, 0.85), 0.5))
+bar_full = cube((2.2, 1.4, 6.0), HIDE, col((0.2, 0.45, 0.85), 0.5)); bar_half = cube((2.1, 1.35, 3.0), HIDE, col((0.2, 0.45, 0.85), 0.5))
 bar_empty = cube((2.2, 1.4, 6.0), HIDE, col((0.8, 0.82, 0.86), 0.7))
 lab_need = sign("sg3", "NEEDED", HIDE, w=3.0, h=1.0, post=False); lab_have = sign("sg4", "LOADED", HIDE, w=3.0, h=1.0, post=False)
 
@@ -157,14 +157,14 @@ for i, s in each_scene():
     else: park(sign_lb); park(sign_kg)
     if sh == "bars":
         park(bar_full, (-2.6, 1.5, 3.0)); park(bar_empty, (2.6, 1.6, 3.0))
-        place(bar_half, S.f0, (2.6, 1.4, 0.08)); bar_half.scale = (2.2, 1.4, 0.1); key(bar_half, S.f0, 'scale'); place(bar_half, S.at(0.5), (2.6, 1.4, 1.5)); bar_half.scale = (2.2, 1.4, 3.0); key(bar_half, S.at(0.5), 'scale'); place(bar_half, S.f1, (2.6, 1.4, 1.5))
+        place(bar_half, S.f0, (2.6, 1.6, 0.08)); bar_half.scale = (2.1, 1.35, 0.1); key(bar_half, S.f0, 'scale'); place(bar_half, S.at(0.5), (2.6, 1.6, 1.5)); bar_half.scale = (2.1, 1.35, 3.0); key(bar_half, S.at(0.5), 'scale'); place(bar_half, S.f1, (2.6, 1.6, 1.5))
         park(lab_need, (-2.6, 1.5, 7.2)); park(lab_have, (2.6, 1.5, 7.2))
     else:
         for o in (bar_full, bar_half, bar_empty, lab_need, lab_have): park(o)
-        bar_half.scale = (2.2, 1.4, 3.0); key(bar_half, S.f0, 'scale')
+        bar_half.scale = (2.1, 1.35, 3.0); key(bar_half, S.f0, 'scale')
     for k, l in enumerate(lights):
         for f in range(S.f0, S.f1 + 1, 6):
-            show(l, f, sh in ("cock_two", "capt_close") and ((f - S.f0) // 6) % 2 == (k if sh == "cock_two" else 0))
+            show(l, f, (sh == "cock_two" and ((f - S.f0) // 6) % 2 == k) or (sh == "capt_close" and k == 0 and ((f - S.f0) // 6) % 2 == 0))
     for k, t in LET.items(): showg(t, S.f0, sh == "aerial3")
     showg(wpg, S.f0, sh == "sky_far"); place(wpg, S.f0, (0, -80, 0)); place(wpg, S.f1, (0, -80, 0))
     showg(GRP["cl_apron"], S.f0, sh in ("apron_wide", "taxi", "queue", "plane_nose", "signs", "bars"))
