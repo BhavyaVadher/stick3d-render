@@ -1,0 +1,292 @@
+{
+ "title": "A Con Man Sold the Eiffel Tower. Twice. (True Story)",
+ "slug": "lustig_eiffel_tower",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: con man / history (3D puzzle)",
+ "premise": "Paris 1925: Victor Lustig posed as a government official, told scrap dealers the Eiffel Tower was being torn down, took money from dealer Andre Poisson and left the country; Poisson was too embarrassed to go to the police.",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "sources": [
+  "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/",
+  "https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower",
+  "https://www.mentalfloss.com/crime/smooth-operator-how-victor-lustig-sold-eiffel-tower"
+ ],
+ "set": "blender3d/sets/lustig_eiffel_tower.py",
+ "reveals": "gimli_glider",
+ "puzzle": {
+  "date": "2026-12-07",
+  "question": "So what did Poisson do?",
+  "options": [
+   "A) He called the police",
+   "B) He stayed silent",
+   "C) He chased Lustig"
+  ],
+  "answer": "B",
+  "answer_text": "Poisson was too embarrassed to go to the police, so Lustig got away with it."
+ },
+ "scenes": [
+  {
+   "say": "A con man \"sold\" the Eiffel Tower. Twice.",
+   "speak": "A con man sold the Eiffel Tower. Twice.",
+   "shot": "tower_hook",
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "who": [],
+   "texts": [
+    {
+     "text": "HE \"SOLD\" THE EIFFEL TOWER",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "YESTERDAY: B) A racetrack",
+     "y": 0.2,
+     "at": 0.0,
+     "to": 1.0
+    }
+   ]
+  },
+  {
+   "say": "It was Paris, in 1925.",
+   "speak": "It was Paris, in nineteen twenty-five.",
+   "shot": "tower_wide",
+   "who": [],
+   "texts": [
+    {
+     "text": "PARIS, 1925",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The tower was rusty and costly to look after.",
+   "shot": "tower_low",
+   "who": [],
+   "texts": [
+    {
+     "text": "RUSTY AND COSTLY",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A man named Victor Lustig read about it.",
+   "shot": "lustig_close",
+   "who": [
+    "lus"
+   ],
+   "pose": "think",
+   "texts": [
+    {
+     "text": "VICTOR LUSTIG",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "He pretended to be a government official.",
+   "shot": "lustig_med",
+   "who": [
+    "lus"
+   ],
+   "pose": "brave",
+   "sfx": "chime",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "FAKE OFFICIAL",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "He told scrap dealers the tower was being torn down.",
+   "shot": "dealers",
+   "who": [
+    "lus",
+    "d1",
+    "d2",
+    "poi"
+   ],
+   "pose": "point",
+   "texts": [
+    {
+     "text": "TORN DOWN FOR SCRAP",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "He chose one dealer: Andre Poisson.",
+   "speak": "He chose one dealer: André Poisson.",
+   "shot": "two",
+   "who": [
+    "lus",
+    "poi"
+   ],
+   "pose": "point",
+   "texts": [
+    {
+     "text": "ANDRE POISSON",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Poisson believed him, and paid.",
+   "shot": "pay",
+   "who": [
+    "lus",
+    "poi"
+   ],
+   "pose": "hold",
+   "sfx": "pop",
+   "sfx_at": 0.4,
+   "texts": [
+    {
+     "text": "POISSON PAID",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Lustig took the money and left the country.",
+   "shot": "road",
+   "who": [],
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "LUSTIG LEAVES",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Soon, Poisson found out it was a trick.",
+   "shot": "poisson_close",
+   "who": [
+    "poi"
+   ],
+   "pose": "shock",
+   "sfx": "thud",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "IT WAS A TRICK",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The tower was still standing there.",
+   "shot": "tower_still",
+   "who": [],
+   "texts": [
+    {
+     "text": "STILL STANDING",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Lustig was long gone.",
+   "shot": "away",
+   "who": [],
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "LUSTIG WAS GONE",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Now Poisson had a choice to make.",
+   "shot": "poisson_med",
+   "who": [
+    "poi"
+   ],
+   "pose": "think",
+   "texts": [
+    {
+     "text": "A CHOICE",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So what did Poisson do?",
+   "shot": "poisson_q",
+   "who": [
+    "poi"
+   ],
+   "pose": "think",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHAT DID HE DO?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: he called the police. B: he stayed silent. C: he chased Lustig. Answer tomorrow!",
+   "shot": "options",
+   "who": [
+    "poi"
+   ],
+   "pose": "think",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHAT DID HE DO?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) Called police",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) Stayed silent",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) Chased Lustig",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ],
+   "speak": "A: he called the police. B: he stayed silent. C: he chased Lustig. Answer tomorrow!"
+  }
+ ]
+}
