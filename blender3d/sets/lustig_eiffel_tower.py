@@ -51,12 +51,15 @@ d2 = person("d2", SHIRT_BLUE, PANTS_KHAKI, hat="beanie", hat_col=(0.55, 0.2, 0.2
 CAST = {"lus": lus, "poi": poi, "d1": d1, "d2": d2}
 
 van = car("getaway", (0.12, 0.12, 0.16))
-bag = cube((1.1, 0.5, 0.8), HIDE, col((0.25, 0.55, 0.3), 0.7)); bag.name = "bag"; bagt = text("$", (0, -0.28, -0.05), 0.55, col((0.95, 0.95, 0.9), 0.5), parent=bag)
+for _sy in (-0.96, 0.96): cube((1.5, 0.05, 0.55), (-0.3, _sy, 1.8), col((0.6, 0.8, 0.95), 0.1), van)
+bag = empty("bag", HIDE); _sack = col((0.62, 0.45, 0.25), 0.9)
+sph(0.5, (0, 0, 0.5), _sack, bag, scale=(1, 0.8, 0.95), seg=16); cone(0.3, 0.12, 0.35, (0, 0, 1.15), _sack, bag, v=12); sph(0.14, (0, 0, 1.38), _sack, bag, scale=(1.6, 1, 0.6), seg=10)
+text("$", (0, -0.38, 0.28), 0.6, col((0.95, 0.85, 0.3), 0.5), parent=bag)
 
 SHOTS = {
- "tower_hook":   ((0, 8, 10), (0, 60, 17), (0, 16, 12), (0, 60, 19)),
- "tower_wide":   ((-4, 6, 9), (0, 60, 17), (1, 13, 10), (0, 60, 18)),
- "tower_low":    ((10, 12, 5), (0, 60, 19), (6, 18, 6), (0, 60, 21)),
+ "tower_hook":   ((0, -14, 9), (0, 60, 12), (0, -4, 10), (0, 60, 13)),
+ "tower_wide":   ((-34, -6, 6), (-6, 50, 12), (-30, -2, 6), (-4, 50, 12)),
+ "tower_low":    ((10, -6, 5), (0, 60, 13), (6, 2, 6), (0, 60, 14)),
  "lustig_close": ((-1.2, -6.6, 2.8), (0, 0, 0.7), (-0.4, -5.6, 2.8), (0, 0, 0.8)),
  "lustig_med":   ((2.6, -9.5, 3.4), (0, 0, 0.7), (1.4, -8.5, 3.3), (0, 0, 0.8)),
  "dealers":      ((0, -15, 4.0), (0, 0, 0.5), (0, -13.4, 3.8), (0, 0, 0.6)),
@@ -64,7 +67,7 @@ SHOTS = {
  "pay":          ((-2.5, -7.0, 3.0), (0, 0, 0.7), (-1.2, -6.2, 2.9), (0, 0, 0.7)),
  "road":         ((-3, -17, 3.2), (3, -4, 1.4), (4, -17, 3.2), (6, -4, 1.4)),
  "poisson_close": ((1.3, -6.0, 2.9), (0, 0, 0.7), (0.5, -5.2, 2.9), (0, 0, 0.8)),
- "tower_still":  ((7, 8, 3), (0, 60, 21), (4, 15, 4), (0, 60, 22)),
+ "tower_still":  ((12, -16, 5), (0, 60, 11), (7, -8, 6), (0, 60, 12)),
  "away":         ((0, -10, 4.0), (0, 10, 1.6), (0, -9, 4.0), (0, 16, 1.6)),
  "poisson_med":  ((-3.0, -9.0, 3.5), (0, 0, 0.5), (-2.0, -8.0, 3.4), (0, 0, 0.6)),
  "poisson_q":    ((0, -6.8, 3.0), (0, 0, 0.7), (0, -5.6, 3.0), (0, 0, 0.8)),
@@ -81,6 +84,7 @@ POS = {   # shot -> {who: (x, y, facing)}
 
 for i, s in each_scene():
     sh = s["shot"]; pose = s.get("pose", "stand"); shot(sh, SHOTS)
+    lens(18 if sh == "tower_wide" else 26)
     pl = POS.get(sh, {})
     for nm, p in CAST.items():
         if nm in pl:
@@ -91,9 +95,9 @@ for i, s in each_scene():
             put_person(p, (x, y), f, ps)
         else: hide(p)
     # props
-    if sh == "pay": move(bag, S.f0, S.f1, (1.0, -0.9, 1.6), (-1.0, -0.9, 1.6))
+    if sh == "pay": move(bag, S.f0, S.f1, (0.7, -0.9, 0.9), (-0.7, -0.9, 0.9))
     else: place(bag, S.f0, HIDE); place(bag, S.f1, HIDE)
-    if sh == "road": move(van, S.f0, S.f1, (-5, -5.2, 0), (12, -5.2, 0))
+    if sh == "road": move(van, S.f0, S.f1, (-0.5, -5.2, 0), (9.5, -5.2, 0))
     elif sh == "away": move(van, S.f0, S.f1, (0, -2, 0), (0, 36, 0), R(90))
     else: place(van, S.f0, HIDE); place(van, S.f1, HIDE)
 finish(linear=("getaway", "lus", "poi", "d1", "d2", "bag"))
