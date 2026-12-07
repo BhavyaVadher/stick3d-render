@@ -39,8 +39,6 @@ bar((TX - 6.2, TY - 6.2, 0.8), (TX + 6.2, TY - 6.2, 0.8), 0.3, iron)
 house(-17, 24, w=11, d=6, h=5.5, wall=(0.93, 0.88, 0.78), roof=(0.4, 0.42, 0.5), name="hotel")
 sign("hotelsign", "HOTEL", (-17, 20.8, 4.2), w=4.2, h=1.1, post=False)
 house(18, 28, w=9, d=6, h=6, wall=(0.88, 0.82, 0.7), roof=(0.45, 0.35, 0.35), name="h2")
-house(32, 30, w=8, d=6, h=5, wall=(0.9, 0.86, 0.8), roof=(0.4, 0.42, 0.5), name="h3")
-house(-34, 30, w=8, d=6, h=5, wall=(0.85, 0.8, 0.72), roof=(0.45, 0.35, 0.35), name="h4")
 trees([(27, 14, 1.4), (-40, 12, 1.5), (42, 16, 1.4), (-12, 40, 1.4), (14, 42, 1.4)])
 
 # ---- cast
@@ -71,7 +69,7 @@ SHOTS = {
  "away":         ((0, -10, 4.0), (0, 10, 1.6), (0, -9, 4.0), (0, 16, 1.6)),
  "poisson_med":  ((-3.0, -9.0, 3.5), (0, 0, 0.5), (-2.0, -8.0, 3.4), (0, 0, 0.6)),
  "poisson_q":    ((0, -6.8, 3.0), (0, 0, 0.7), (0, -5.6, 3.0), (0, 0, 0.8)),
- "options":      ((0, -7.6, 3.2), (0, 0, 0.7), (0, -6.6, 3.2), (0, 0, 0.8)),
+ "options":      ((0, -13.5, 3.2), (0, 0, 3.7), (0, -12.5, 3.2), (0, 0, 3.8)),
 }
 POS = {   # shot -> {who: (x, y, facing)}
  "lustig_close": {"lus": (0, 0, "-y")},
@@ -95,9 +93,9 @@ for i, s in each_scene():
             put_person(p, (x, y), f, ps)
         else: hide(p)
     # props
-    if sh == "pay": move(bag, S.f0, S.f1, (0.7, -0.9, 0.9), (-0.7, -0.9, 0.9))
+    if sh == "pay": move(bag, S.f0, S.f1, (0.2, -0.9, 0.9), (-0.7, -0.9, 0.9))
     else: place(bag, S.f0, HIDE); place(bag, S.f1, HIDE)
-    if sh == "road": move(van, S.f0, S.f1, (-0.5, -5.2, 0), (9.5, -5.2, 0))
+    if sh == "road": move(van, S.f0, S.f1, (-0.5, -5.2, 0), (8.0, -5.2, 0))
     elif sh == "away": move(van, S.f0, S.f1, (0, -2, 0), (0, 36, 0), R(90))
     else: place(van, S.f0, HIDE); place(van, S.f1, HIDE)
 finish(linear=("getaway", "lus", "poi", "d1", "d2", "bag"))
