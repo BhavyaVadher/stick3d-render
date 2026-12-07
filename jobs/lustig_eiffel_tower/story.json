@@ -52,8 +52,8 @@
    ]
   },
   {
-   "say": "It was Paris, in 1925.",
-   "speak": "It was Paris, in nineteen twenty-five.",
+   "say": "The story goes: Paris, in 1925.",
+   "speak": "The story goes: Paris, in nineteen twenty-five.",
    "shot": "tower_wide",
    "who": [],
    "texts": [
@@ -65,16 +65,17 @@
    ]
   },
   {
-   "say": "The tower was rusty and costly to look after.",
+   "say": "The tower was costly to look after.",
    "shot": "tower_low",
    "who": [],
    "texts": [
     {
-     "text": "RUSTY AND COSTLY",
+     "text": "COSTLY TO MAINTAIN",
      "y": 0.11,
      "at": 0.05
     }
-   ]
+   ],
+   "speak": "The tower was costly to look after."
   },
   {
    "say": "A man named Victor Lustig read about it.",
