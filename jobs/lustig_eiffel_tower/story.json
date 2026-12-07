@@ -1,5 +1,5 @@
 {
- "title": "A Con Man Sold the Eiffel Tower. Twice. (True Story)",
+ "title": "A Con Man Tried to Sell the Eiffel Tower. Twice. (True Story)",
  "slug": "lustig_eiffel_tower",
  "format_kind": "true_story_3d_puzzle",
  "lesson": "true story: con man / history (3D puzzle)",
@@ -27,19 +27,19 @@
    "C) He chased Lustig"
   ],
   "answer": "B",
-  "answer_text": "Poisson was too embarrassed to go to the police, so Lustig got away with it."
+  "answer_text": "Poisson was too embarrassed to go to the police, so Lustig got away with that first sale."
  },
  "scenes": [
   {
-   "say": "A con man \"sold\" the Eiffel Tower. Twice.",
-   "speak": "A con man sold the Eiffel Tower. Twice.",
+   "say": "A con man tried to sell the Eiffel Tower. Twice.",
+   "speak": "A con man tried to sell the Eiffel Tower. Twice.",
    "shot": "tower_hook",
    "sfx": "whoosh",
    "sfx_at": 0.1,
    "who": [],
    "texts": [
     {
-     "text": "HE \"SOLD\" THE EIFFEL TOWER",
+     "text": "SELLING THE EIFFEL TOWER",
      "y": 0.11,
      "at": 0.0
     },
