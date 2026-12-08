@@ -56,24 +56,24 @@ def ship(name):
         for k in range(2): cube((3.2 - k * 0.8, 0.1, 2.9), (mx, -0.1, 2.9 + k * 3.0), sail, r)
     return r
 ships = [ship("ship%d" % k) for k in range(5)]
-qm = text("?", (-2.0, 12, 4.5), 9, col((1.0, 0.85, 0.15), 0.4, emit=1.2)); qm.visible_shadow = False; show(qm, 1, False)
+qm = text("?", (0.0, 9, 2.0), 6.5, col((1.0, 0.85, 0.15), 0.4, emit=1.2)); qm.visible_shadow = False; show(qm, 1, False)
 
 SHOTS = {
- "pig_close":   ((3.4, -0.6, 1.9), (2.0, 4.4, 1.3), (2.9, 0.3, 1.9), (1.8, 4.4, 1.3)),
- "island_wide": ((-3, -24, 8), (0, 8, 2.5), (1, -21, 7.5), (0, 8, 2.5)),
- "claim":       ((0, -9.5, 3.3), (0, 0, 1.0), (0, -8.8, 3.3), (0, 0, 1.0)),
+ "pig_close":   ((3.8, -2.2, 2.2), (2.1, 4.5, 0.9), (3.5, -1.5, 2.2), (2.1, 4.5, 0.9)),
+ "island_wide": ((-1, -15, 5.2), (1, 6, 0.6), (1, -13, 4.8), (1, 6, 0.6)),
+ "claim":       ((0, -12.5, 3.4), (0, 0, 0.6), (0, -11.5, 3.4), (0, 0, 0.6)),
  "farmer_close": ((0.0, -5.6, 3.0), (0, 0, 1.9), (0.3, -4.8, 3.0), (0, 0, 1.9)),
  "pig_potato":  ((0.4, -9.2, 3.4), (0, 2, 1.1), (0.4, -8.2, 3.4), (0, 2, 1.1)),
  "shot_pig":    ((-0.3, -5.2, 3.0), (0, 0, 1.9), (0.2, -4.6, 3.0), (0, 0, 1.9)),
  "arrest":      ((0, -9.2, 3.3), (0, 0, 1.0), (0, -8.4, 3.3), (0, 0, 1.0)),
- "soldiers":    ((0, -13.5, 3.8), (0, 0, 1.1), (0, -12.5, 3.8), (0, 0, 1.1)),
+ "soldiers":    ((0, -11.5, 3.4), (0, 0, 0.5), (0, -10.5, 3.4), (0, 0, 0.5)),
  "ships1":      ((0, 70, 4.5), (0, 135, -9), (0, 74, 4.5), (0, 135, -9)),
  "standoff":    ((0, 70, 5.0), (0, 135, -10), (0, 73, 5.0), (0, 135, -10)),
- "admiral":     ((0, 82.5, 3.0), (0, 90, 1.5), (0, 83.5, 3.0), (0, 90, 1.5)),
+ "admiral":     ((0, 82.5, 2.7), (0, 90, 0.1), (0, 83.5, 2.7), (0, 90, 0.1)),
  "camps":       ((0, -14, 4.6), (0, 0, 1.2), (0, -13, 4.6), (0, 0, 1.2)),
  "share":       ((0, -8.2, 3.2), (0, 0, 1.2), (0, -7.4, 3.2), (0, 0, 1.2)),
- "question":    ((0, -20, 7.0), (0, 10, 2.2), (0, -18, 6.5), (0, 10, 2.2)),
- "options":     ((0, -24, 10.0), (0, 10, 0.5), (0, -22, 9.5), (0, 10, 0.5)),
+ "question":    ((0, -16, 6.0), (0, 10, -4.0), (0, -14.5, 5.8), (0, 10, -4.0)),
+ "options":     ((0, -16, 7.0), (0, 10, -7.0), (0, -14.5, 6.8), (0, 10, -7.0)),
 }
 def park(o, loc=HIDE, rz=0.0): place(o, S.f0, loc, rz); place(o, S.f1, loc, rz)
 
@@ -81,11 +81,11 @@ for i, s in each_scene():
     sh = s["shot"]; pose = s.get("pose", "stand"); shot(sh, SHOTS)
     P = {}   # person -> (xy, facing, pose, walk_to, z)
     pg = None; sg = (None, None); tn = (None, None); sp = None
-    if sh == "pig_close":   pg = ((1.2, 4.6), (3.0, 4.4), R(-35))
+    if sh == "pig_close":   pg = ((1.9, 4.6), (2.3, 4.5), R(-35))
     if sh == "island_wide":
-        pg = ((-1.0, 5.2), (1.5, 4.9), R(30)); P[cutlar["name"]] = ((6.5, 0.5), "-x-y", "wave", None)
+        pg = ((-1.0, 5.2), (1.5, 4.9), R(30)); P[cutlar["name"]] = ((4.5, 1.0), "-x-y", "wave", None)
     if sh == "claim":
-        sg = ((-3.0, 2.0), (3.0, 2.0)); P[us[0]["name"]] = ((-1.3, -1.0), "+x-y", "point", None); P[br[0]["name"]] = ((1.3, -1.0), "-x-y", "point", None)
+        sg = ((-3.3, 2.5), (3.0, 2.5)); P[us[0]["name"]] = ((-1.3, -1.0), "+x-y", "point", None); P[br[0]["name"]] = ((1.3, -1.0), "-x-y", "point", None)
     if sh == "farmer_close": P[cutlar["name"]] = ((0, 0), "-y", pose, None)
     if sh == "pig_potato":
         P[cutlar["name"]] = ((-2.3, 0), "+x-y", "shock", None); pg = ((1.8, 4.2), (2.3, 4.3), R(-25))
@@ -103,8 +103,8 @@ for i, s in each_scene():
         P[br[0]["name"]] = ((1.4, -0.5), "-y", "stand", None); P[br[1]["name"]] = ((4.0, -0.5), "-y", "wave", None)
     if sh == "share":
         tn = ((-5.2, 5.0), (5.2, 5.0)); P[us[0]["name"]] = ((-1.4, 0), "+x-y", "wave", None); P[br[0]["name"]] = ((1.4, 0), "-x-y", "wave", None)
-    if sh == "question": P[cutlar["name"]] = ((-3.2, 2.0), "-y", "think", None); P[br[0]["name"]] = ((3.2, 2.0), "-y", "think", None)
-    if sh == "options": P[us[0]["name"]] = ((-3.2, 2.0), "-y", "think", None); P[br[0]["name"]] = ((3.2, 2.0), "-y", "think", None)
+    if sh == "question": P[cutlar["name"]] = ((-3.4, 1.0), "-y", "think", None); P[br[0]["name"]] = ((3.4, 1.0), "-y", "think", None)
+    if sh == "options": P[us[0]["name"]] = ((-3.4, 1.0), "-y", "think", None); P[br[0]["name"]] = ((3.4, 1.0), "-y", "think", None)
     for p in ALL:
         if p["name"] in P:
             xy, f, ps, w = P[p["name"]]; put_person(p, xy, f, ps, walk_to=w)
