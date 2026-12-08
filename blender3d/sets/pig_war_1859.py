@@ -42,7 +42,7 @@ for sx in (-0.4, 0.4):
 torus(0.14, 0.04, (0, 1.05, 1.2), pd, pig, rot=(0, R(90), 0))                # curly tail
 
 # ---- signs, tents, ships, "?"
-sg_us = sign("sg_us", "USA", HIDE, w=2.4, h=1.0); sg_br = sign("sg_br", "BRITAIN", HIDE, w=3.2, h=1.0)
+sg_us = sign("sg_us", "USA", HIDE, w=2.4, h=1.0); sg_br = sign("sg_br", "BRITAIN", HIDE, w=2.8, h=1.0)
 def tent(name, c):
     r = empty(name, HIDE); cone(2.6, 0.0, 3.4, (0, 0, 1.7), col(c, 0.9), r, v=16); cube((1.0, 0.06, 1.7), (0, -2.55, 0.85), col((0.15, 0.12, 0.1), 0.9), r)
     return r
@@ -56,12 +56,12 @@ def ship(name):
         for k in range(2): cube((3.2 - k * 0.8, 0.1, 2.9), (mx, -0.1, 2.9 + k * 3.0), sail, r)
     return r
 ships = [ship("ship%d" % k) for k in range(5)]
-qm = text("?", (0.0, 9, 2.0), 6.5, col((1.0, 0.85, 0.15), 0.4, emit=1.2)); qm.visible_shadow = False; show(qm, 1, False)
+qm = text("?", (0.0, 9, 1.4), 4.6, col((1.0, 0.85, 0.15), 0.4, emit=1.2)); qm.visible_shadow = False; show(qm, 1, False)
 
 SHOTS = {
  "pig_close":   ((3.8, -2.2, 2.2), (2.1, 4.5, 0.9), (3.5, -1.5, 2.2), (2.1, 4.5, 0.9)),
  "island_wide": ((-1, -15, 5.2), (1, 6, 0.6), (1, -13, 4.8), (1, 6, 0.6)),
- "claim":       ((0, -12.5, 3.4), (0, 0, 0.6), (0, -11.5, 3.4), (0, 0, 0.6)),
+ "claim":       ((0, -14.8, 3.6), (0, 0, 0.6), (0, -13.8, 3.6), (0, 0, 0.6)),
  "farmer_close": ((0.0, -5.6, 3.0), (0, 0, 1.9), (0.3, -4.8, 3.0), (0, 0, 1.9)),
  "pig_potato":  ((0.4, -9.2, 3.4), (0, 2, 1.1), (0.4, -8.2, 3.4), (0, 2, 1.1)),
  "shot_pig":    ((-0.3, -5.2, 3.0), (0, 0, 1.9), (0.2, -4.6, 3.0), (0, 0, 1.9)),
@@ -72,8 +72,8 @@ SHOTS = {
  "admiral":     ((0, 82.5, 2.7), (0, 90, 0.1), (0, 83.5, 2.7), (0, 90, 0.1)),
  "camps":       ((0, -14, 4.6), (0, 0, 1.2), (0, -13, 4.6), (0, 0, 1.2)),
  "share":       ((0, -8.2, 3.2), (0, 0, 1.2), (0, -7.4, 3.2), (0, 0, 1.2)),
- "question":    ((0, -16, 6.0), (0, 10, -4.0), (0, -14.5, 5.8), (0, 10, -4.0)),
- "options":     ((0, -16, 7.0), (0, 10, -7.0), (0, -14.5, 6.8), (0, 10, -7.0)),
+ "question":    ((0, -16, 4.2), (0, 10, 4.5), (0, -14.5, 4.2), (0, 10, 4.5)),
+ "options":     ((0, -16, 4.2), (0, 10, 4.5), (0, -14.5, 4.2), (0, 10, 4.5)),
 }
 def park(o, loc=HIDE, rz=0.0): place(o, S.f0, loc, rz); place(o, S.f1, loc, rz)
 
@@ -85,7 +85,7 @@ for i, s in each_scene():
     if sh == "island_wide":
         pg = ((-1.0, 5.2), (1.5, 4.9), R(30)); P[cutlar["name"]] = ((4.5, 1.0), "-x-y", "wave", None)
     if sh == "claim":
-        sg = ((-3.3, 2.5), (3.0, 2.5)); P[us[0]["name"]] = ((-1.3, -1.0), "+x-y", "point", None); P[br[0]["name"]] = ((1.3, -1.0), "-x-y", "point", None)
+        sg = ((-3.6, 2.5), (3.7, 2.5)); P[us[0]["name"]] = ((-1.3, -1.0), "+x-y", "point", None); P[br[0]["name"]] = ((1.3, -1.0), "-x-y", "point", None)
     if sh == "farmer_close": P[cutlar["name"]] = ((0, 0), "-y", pose, None)
     if sh == "pig_potato":
         P[cutlar["name"]] = ((-2.3, 0), "+x-y", "shock", None); pg = ((1.8, 4.2), (2.3, 4.3), R(-25))
