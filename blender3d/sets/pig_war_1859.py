@@ -83,31 +83,31 @@ for i, s in each_scene():
     pg = None; sg = (None, None); tn = (None, None); sp = None
     if sh == "pig_close":   pg = ((1.2, 4.6), (3.0, 4.4), R(-35))
     if sh == "island_wide":
-        pg = ((-1.0, 5.2), (1.5, 4.9), R(30)); P[cutlar] = ((6.5, 0.5), "-x-y", "wave", None)
+        pg = ((-1.0, 5.2), (1.5, 4.9), R(30)); P[cutlar["name"]] = ((6.5, 0.5), "-x-y", "wave", None)
     if sh == "claim":
-        sg = ((-3.0, 2.0), (3.0, 2.0)); P[us[0]] = ((-1.3, -1.0), "+x-y", "point", None); P[br[0]] = ((1.3, -1.0), "-x-y", "point", None)
-    if sh == "farmer_close": P[cutlar] = ((0, 0), "-y", pose, None)
+        sg = ((-3.0, 2.0), (3.0, 2.0)); P[us[0]["name"]] = ((-1.3, -1.0), "+x-y", "point", None); P[br[0]["name"]] = ((1.3, -1.0), "-x-y", "point", None)
+    if sh == "farmer_close": P[cutlar["name"]] = ((0, 0), "-y", pose, None)
     if sh == "pig_potato":
-        P[cutlar] = ((-2.3, 0), "+x-y", "shock", None); pg = ((1.8, 4.2), (2.3, 4.3), R(-25))
-    if sh == "shot_pig": P[cutlar] = ((0, 0), "-y", "angry", None)
-    if sh == "arrest": P[cutlar] = ((-1.8, 0), "+x-y", "scared", None); P[offic] = ((1.8, 0), "-x-y", "angry", None)
+        P[cutlar["name"]] = ((-2.3, 0), "+x-y", "shock", None); pg = ((1.8, 4.2), (2.3, 4.3), R(-25))
+    if sh == "shot_pig": P[cutlar["name"]] = ((0, 0), "-y", "angry", None)
+    if sh == "arrest": P[cutlar["name"]] = ((-1.8, 0), "+x-y", "scared", None); P[offic["name"]] = ((1.8, 0), "-x-y", "angry", None)
     if sh == "soldiers":
-        for k in range(3): P[us[k]] = ((-2.8 + k * 2.8, 5.0), "-y", "brave", (-2.8 + k * 2.8, 0.5))
+        for k in range(3): P[us[k]["name"]] = ((-2.8 + k * 2.8, 5.0), "-y", "brave", (-2.8 + k * 2.8, 0.5))
     if sh == "ships1": sp = [(-13.0, 134), (0, 140), (13.0, 134)]
     if sh == "standoff":
         sp = [(-21, 138), (-10.5, 132), (0, 140), (10.5, 132), (21, 138)]
-        for k in range(3): P[us[k]] = ((-2.8 + k * 2.8, 82.0), "+y", "brave", None)
-    if sh == "admiral": P[adm] = ((0, 88.5), "-y", "no", None)
+        for k in range(3): P[us[k]["name"]] = ((-2.8 + k * 2.8, 82.0), "+y", "brave", None)
+    if sh == "admiral": P[adm["name"]] = ((0, 88.5), "-y", "no", None)
     if sh == "camps":
-        tn = ((-4.4, 4.5), (4.4, 4.5)); P[us[0]] = ((-4.0, -0.5), "-y", "wave", None); P[us[1]] = ((-1.4, -0.5), "-y", "stand", None)
-        P[br[0]] = ((1.4, -0.5), "-y", "stand", None); P[br[1]] = ((4.0, -0.5), "-y", "wave", None)
+        tn = ((-4.4, 4.5), (4.4, 4.5)); P[us[0]["name"]] = ((-4.0, -0.5), "-y", "wave", None); P[us[1]["name"]] = ((-1.4, -0.5), "-y", "stand", None)
+        P[br[0]["name"]] = ((1.4, -0.5), "-y", "stand", None); P[br[1]["name"]] = ((4.0, -0.5), "-y", "wave", None)
     if sh == "share":
-        tn = ((-5.2, 5.0), (5.2, 5.0)); P[us[0]] = ((-1.4, 0), "+x-y", "wave", None); P[br[0]] = ((1.4, 0), "-x-y", "wave", None)
-    if sh == "question": P[cutlar] = ((-3.2, 2.0), "-y", "think", None); P[br[0]] = ((3.2, 2.0), "-y", "think", None)
-    if sh == "options": P[us[0]] = ((-3.2, 2.0), "-y", "think", None); P[br[0]] = ((3.2, 2.0), "-y", "think", None)
+        tn = ((-5.2, 5.0), (5.2, 5.0)); P[us[0]["name"]] = ((-1.4, 0), "+x-y", "wave", None); P[br[0]["name"]] = ((1.4, 0), "-x-y", "wave", None)
+    if sh == "question": P[cutlar["name"]] = ((-3.2, 2.0), "-y", "think", None); P[br[0]["name"]] = ((3.2, 2.0), "-y", "think", None)
+    if sh == "options": P[us[0]["name"]] = ((-3.2, 2.0), "-y", "think", None); P[br[0]["name"]] = ((3.2, 2.0), "-y", "think", None)
     for p in ALL:
-        if p in P:
-            xy, f, ps, w = P[p]; put_person(p, xy, f, ps, walk_to=w)
+        if p["name"] in P:
+            xy, f, ps, w = P[p["name"]]; put_person(p, xy, f, ps, walk_to=w)
         else: hide(p)
     # pig
     if pg:
