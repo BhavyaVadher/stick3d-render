@@ -1,2 +1,2 @@
-SPOT DONE the "CAFE" sign is spelled "CFAE"
-SPOT OK [{"area": 105, "box": [315, 358, 328, 371]}]
+SPOT DONE the "KIDS" sign is spelled "KDIS"
+SPOT OK [{"area": 431, "box": [97, 352, 120, 374]}]
