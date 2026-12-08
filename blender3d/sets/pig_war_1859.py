@@ -24,7 +24,7 @@ for ry in (4.2, 5.6, 7.0, 8.4):
 # ---- cast
 cutlar = person("cutlar", col((0.65, 0.45, 0.25), 0.8), PANTS_BROWN, hat="straw", moustache=True)
 offic = person("offic", SHIRT_RED, BLACK, hat="top", hat_col=(0.08, 0.08, 0.1))
-adm = person("adm", col((0.95, 0.95, 0.97), 0.8), NAVY, hat="cap", hat_col=(0.12, 0.17, 0.33), moustache=True)
+adm = person("adm", col((0.12, 0.17, 0.33), 0.8), col((0.95, 0.95, 0.97), 0.8), hat="cap", hat_col=(0.95, 0.95, 0.97), moustache=True)
 us = [person("us%d" % k, SHIRT_BLUE, PANTS_DARK, hat="cap", hat_col=(0.13, 0.18, 0.4)) for k in range(4)]
 br = [person("br%d" % k, SHIRT_RED, PANTS_DARK, hat="helmet", hat_col=(0.93, 0.9, 0.82)) for k in range(4)]
 ALL = [cutlar, offic, adm] + us + br
@@ -67,7 +67,7 @@ SHOTS = {
  "shot_pig":    ((-0.3, -5.2, 3.0), (0, 0, 1.9), (0.2, -4.6, 3.0), (0, 0, 1.9)),
  "arrest":      ((0, -9.2, 3.3), (0, 0, 1.0), (0, -8.4, 3.3), (0, 0, 1.0)),
  "soldiers":    ((0, -11.5, 3.4), (0, 0, 0.5), (0, -10.5, 3.4), (0, 0, 0.5)),
- "ships1":      ((0, 70, 4.5), (0, 135, -9), (0, 74, 4.5), (0, 135, -9)),
+ "ships1":      ((0, 80, 4.5), (0, 135, -8), (0, 84, 4.5), (0, 135, -8)),
  "standoff":    ((0, 70, 5.0), (0, 135, -10), (0, 73, 5.0), (0, 135, -10)),
  "admiral":     ((0, 82.5, 2.7), (0, 90, 0.1), (0, 83.5, 2.7), (0, 90, 0.1)),
  "camps":       ((0, -14, 4.6), (0, 0, 1.2), (0, -13, 4.6), (0, 0, 1.2)),
@@ -92,17 +92,17 @@ for i, s in each_scene():
     if sh == "shot_pig": P[cutlar["name"]] = ((0, 0), "-y", "angry", None)
     if sh == "arrest": P[cutlar["name"]] = ((-1.8, 0), "+x-y", "scared", None); P[offic["name"]] = ((1.8, 0), "-x-y", "angry", None)
     if sh == "soldiers":
-        for k in range(3): P[us[k]["name"]] = ((-2.8 + k * 2.8, 5.0), "-y", "brave", (-2.8 + k * 2.8, 0.5))
+        for k in range(3): P[us[k]["name"]] = ((-2.8 + k * 2.8, 2.2), "-y", "brave", (-2.8 + k * 2.8, -1.8))
     if sh == "ships1": sp = [(-13.0, 134), (0, 140), (13.0, 134)]
     if sh == "standoff":
-        sp = [(-21, 138), (-10.5, 132), (0, 140), (10.5, 132), (21, 138)]
+        sp = [(-19, 138), (-9.5, 132), (0, 140), (9.5, 132), (19, 138)]
         for k in range(3): P[us[k]["name"]] = ((-2.8 + k * 2.8, 82.0), "+y", "brave", None)
     if sh == "admiral": P[adm["name"]] = ((0, 88.5), "-y", "no", None)
     if sh == "camps":
-        tn = ((-4.4, 4.5), (4.4, 4.5)); P[us[0]["name"]] = ((-4.0, -0.5), "-y", "wave", None); P[us[1]["name"]] = ((-1.4, -0.5), "-y", "stand", None)
+        tn = ((-3.9, 4.5), (3.9, 4.5)); P[us[0]["name"]] = ((-4.0, -0.5), "-y", "wave", None); P[us[1]["name"]] = ((-1.4, -0.5), "-y", "stand", None)
         P[br[0]["name"]] = ((1.4, -0.5), "-y", "stand", None); P[br[1]["name"]] = ((4.0, -0.5), "-y", "wave", None)
     if sh == "share":
-        tn = ((-5.2, 5.0), (5.2, 5.0)); P[us[0]["name"]] = ((-1.4, 0), "+x-y", "wave", None); P[br[0]["name"]] = ((1.4, 0), "-x-y", "wave", None)
+        tn = (None, None); P[us[0]["name"]] = ((-1.4, 0), "+x-y", "wave", None); P[br[0]["name"]] = ((1.4, 0), "-x-y", "wave", None)
     if sh == "question": P[cutlar["name"]] = ((-3.4, 1.0), "-y", "think", None); P[br[0]["name"]] = ((3.4, 1.0), "-y", "think", None)
     if sh == "options": P[us[0]["name"]] = ((-3.4, 1.0), "-y", "think", None); P[br[0]["name"]] = ((3.4, 1.0), "-y", "think", None)
     for p in ALL:
