@@ -1,0 +1,267 @@
+{
+ "title": "A Pig Almost Started a War Between America and Britain (True Story)",
+ "slug": "pig_war_1859",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: odd history / border dispute (3D puzzle)",
+ "premise": "The 1859 Pig War on San Juan Island: an American settler shot a Hudson's Bay Company pig, troops and warships faced off, both sides agreed to ~100 soldiers each, and German Emperor Wilhelm I arbitrated in 1872 (islands to the US).",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/pig_war_1859.py",
+ "reveals": "gimli_glider",
+ "puzzle": {
+  "date": "2026-12-08",
+  "question": "So who finally settled the dispute?",
+  "options": [
+   "A) The Pope",
+   "B) The German Emperor",
+   "C) The Queen"
+  ],
+  "answer": "B",
+  "answer_text": "Germany's Emperor Wilhelm I acted as the judge, and in October 1872 he ruled that the San Juan Islands belong to the United States."
+ },
+ "sources": [
+  "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+  "https://www.historylink.org/File/5724",
+  "https://www.thecanadianencyclopedia.ca/en/article/pig-war",
+  "https://en.wikipedia.org/wiki/Pig_War_(1859)"
+ ],
+ "scenes": [
+  {
+   "say": "A pig almost started a war between America and Britain.",
+   "shot": "pig_close",
+   "sfx": "boing",
+   "sfx_at": 0.1,
+   "pose": "stand",
+   "texts": [
+    {
+     "text": "A PIG NEARLY STARTED A WAR",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "YESTERDAY: B) A racetrack",
+     "y": 0.2,
+     "at": 0.0,
+     "to": 1.0
+    }
+   ]
+  },
+  {
+   "say": "It happened on San Juan Island in 1859.",
+   "speak": "It happened on San Juan Island in eighteen fifty-nine.",
+   "shot": "island_wide",
+   "texts": [
+    {
+     "text": "SAN JUAN ISLAND, 1859",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Both America and Britain claimed that island.",
+   "shot": "claim",
+   "pose": "point",
+   "texts": [
+    {
+     "text": "BOTH CLAIMED IT",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "An American farmer, Lyman Cutlar, grew potatoes there.",
+   "shot": "farmer_close",
+   "pose": "wave",
+   "texts": [
+    {
+     "text": "LYMAN CUTLAR",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "One day, a British company's pig dug into his potatoes.",
+   "shot": "pig_potato",
+   "sfx": "pop",
+   "sfx_at": 0.4,
+   "pose": "shock",
+   "texts": [
+    {
+     "text": "A BRITISH PIG!",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "On June 15, 1859, he shot the pig.",
+   "speak": "On June fifteenth, eighteen fifty-nine, he shot the pig.",
+   "shot": "shot_pig",
+   "sfx": "thud",
+   "sfx_at": 0.35,
+   "pose": "angry",
+   "texts": [
+    {
+     "text": "JUNE 15, 1859",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "British officials threatened to arrest him.",
+   "shot": "arrest",
+   "pose": "angry",
+   "sfx": "chime",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "ARREST HIM!",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So the Americans sent in a company of soldiers.",
+   "speak": "So the Americans sent in a company of soldiers.",
+   "shot": "soldiers",
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "US SOLDIERS LAND",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Britain answered with warships.",
+   "shot": "ships1",
+   "sfx": "whoosh",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "BRITISH WARSHIPS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "At the peak, about 460 American soldiers faced five British warships.",
+   "speak": "At the peak, about four hundred and sixty American soldiers faced five British warships.",
+   "shot": "standoff",
+   "pose": "brave",
+   "texts": [
+    {
+     "text": "460 US SOLDIERS",
+     "y": 0.11,
+     "at": 0.05
+    },
+    {
+     "text": "vs 5 BRITISH SHIPS",
+     "y": 0.2,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "But the British admiral refused to fight over a pig.",
+   "shot": "admiral",
+   "pose": "no",
+   "sfx": "chime",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "NO WAR OVER A PIG",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So both sides agreed to share the island, with small camps.",
+   "speak": "So both sides agreed to share the island, with small camps.",
+   "shot": "camps",
+   "pose": "wave",
+   "texts": [
+    {
+     "text": "SHARED ISLAND",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "That lasted about twelve years.",
+   "shot": "share",
+   "pose": "wave",
+   "texts": [
+    {
+     "text": "12 YEARS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ],
+   "speak": "That lasted about twelve years."
+  },
+  {
+   "say": "So who finally settled the dispute?",
+   "shot": "question",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "pose": "think",
+   "texts": [
+    {
+     "text": "WHO SETTLED IT?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: the Pope. B: the German Emperor. C: the Queen. Answer tomorrow!",
+   "shot": "options",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "pose": "think",
+   "texts": [
+    {
+     "text": "WHO SETTLED IT?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) The Pope",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) German Emperor",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) The Queen",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ]
+  }
+ ]
+}
