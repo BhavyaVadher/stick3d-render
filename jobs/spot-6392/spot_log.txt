@@ -1,0 +1,2 @@
+SPOT DONE the "ICE CREAM" sign is spelled "ICE RCEAM"
+SPOT OK [{"area": 539, "box": [88, 341, 117, 363]}]
