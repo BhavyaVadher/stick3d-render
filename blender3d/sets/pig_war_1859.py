@@ -93,7 +93,7 @@ for i, s in each_scene():
     if sh == "arrest": P[cutlar["name"]] = ((-1.8, 0), "+x-y", "scared", None); P[offic["name"]] = ((1.8, 0), "-x-y", "angry", None)
     if sh == "soldiers":
         for k in range(3): P[us[k]["name"]] = ((-2.8 + k * 2.8, 2.2), "-y", "brave", (-2.8 + k * 2.8, -1.8))
-    if sh == "ships1": sp = [(-13.0, 134), (0, 140), (13.0, 134)]
+    if sh == "ships1": sp = [(-10.5, 134), (0, 140), (10.5, 134)]
     if sh == "standoff":
         sp = [(-19, 138), (-9.5, 132), (0, 140), (9.5, 132), (19, 138)]
         for k in range(3): P[us[k]["name"]] = ((-2.8 + k * 2.8, 82.0), "+y", "brave", None)
