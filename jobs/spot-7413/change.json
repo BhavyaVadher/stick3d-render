@@ -1,7 +1,7 @@
 {
- "label": "one lemon on the fruit stall",
- "kind": "colour",
- "pick": 37,
+ "label": "the \"SURF\" sign is spelled \"SRUF\"",
+ "kind": "text",
+ "pick": 13,
  "n_candidates": 76,
  "all": [
   "one bird in the sky",
