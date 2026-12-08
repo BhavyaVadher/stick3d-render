@@ -56,7 +56,7 @@ def ship(name):
         for k in range(2): cube((3.2 - k * 0.8, 0.1, 2.9), (mx, -0.1, 2.9 + k * 3.0), sail, r)
     return r
 ships = [ship("ship%d" % k) for k in range(5)]
-qm = text("?", (0.0, 9, 1.4), 4.6, col((1.0, 0.85, 0.15), 0.4, emit=1.2)); qm.visible_shadow = False; show(qm, 1, False)
+qm = text("?", (0.0, 9, 1.4), 4.6, col((0.95, 0.4, 0.05), 0.4, emit=0.8)); qm.visible_shadow = False; show(qm, 1, False)
 
 SHOTS = {
  "pig_close":   ((3.8, -2.2, 2.2), (2.1, 4.5, 0.9), (3.5, -1.5, 2.2), (2.1, 4.5, 0.9)),
