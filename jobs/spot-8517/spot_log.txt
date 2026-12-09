@@ -1,0 +1,2 @@
+SPOT DONE one lemon on the fruit stall
+SPOT OK [{"area": 640, "box": [132, 441, 165, 465]}]
