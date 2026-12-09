@@ -1,0 +1,252 @@
+{
+ "title": "The Polish Army Had a Bear in It, and He Became a Corporal (True Story)",
+ "slug": "wojtek_bear",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: animals / WWII (3D puzzle)",
+ "premise": "Wojtek the bear: adopted as a cub in Iran by soldiers of the Polish 22nd Artillery Supply Company, went to Italy with them, promoted to corporal, unit badge showed a bear; after the unit was demobilized in 1947 he lived at Edinburgh Zoo until 1963.",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/wojtek_bear.py",
+ "reveals": "pig_war_1859",
+ "puzzle": {
+  "date": "2026-12-09",
+  "question": "So where did Wojtek go next?",
+  "options": [
+   "A) A circus in Warsaw",
+   "B) Back to the wild in Iran",
+   "C) Edinburgh Zoo in Scotland"
+  ],
+  "answer": "C",
+  "answer_text": "After his unit was demobilized in 1947, Wojtek moved to Edinburgh Zoo in Scotland, where he lived until he died in 1963."
+ },
+ "sources": [
+  "https://www.britannica.com/animal/Wojtek-the-Bear",
+  "https://www.scotsman.com/news/smarter-than-the-average-big-bear-2463300",
+  "https://www.iwm.org.uk/collections/item/object/17221",
+  "https://en.wikipedia.org/wiki/Wojtek_(bear)"
+ ],
+ "scenes": [
+  {
+   "say": "This bear served in an army in World War Two.",
+   "speak": "This bear served in an army in World War Two.",
+   "shot": "hook",
+   "loc": "camp",
+   "sfx": "boing",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "A BEAR IN THE ARMY",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "YESTERDAY: B) German Emperor",
+     "y": 0.2,
+     "at": 0.0,
+     "to": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Polish soldiers got him as a cub in Iran.",
+   "shot": "iran",
+   "loc": "iran",
+   "texts": [
+    {
+     "text": "IRAN",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "They named him Wojtek.",
+   "speak": "They named him Voytek.",
+   "shot": "name",
+   "loc": "iran",
+   "sfx": "pop",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "WOJTEK",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "He joined the 22nd Artillery Supply Company.",
+   "speak": "He joined the twenty-second Artillery Supply Company.",
+   "shot": "unit",
+   "loc": "camp",
+   "texts": [
+    {
+     "text": "22nd ARTILLERY SUPPLY CO.",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The soldiers looked after him.",
+   "shot": "care",
+   "loc": "camp",
+   "texts": [
+    {
+     "text": "LOOKED AFTER",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "His unit later went to Italy.",
+   "shot": "march",
+   "loc": "italy",
+   "texts": [
+    {
+     "text": "TO ITALY",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Stories say he carried crates of shells.",
+   "shot": "carry",
+   "loc": "italy",
+   "sfx": "thud",
+   "sfx_at": 0.5,
+   "texts": [
+    {
+     "text": "SAID TO CARRY SHELLS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "He was even promoted to corporal.",
+   "shot": "corporal",
+   "loc": "italy",
+   "sfx": "win",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "CORPORAL WOJTEK",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "He grew into a huge brown bear.",
+   "shot": "huge",
+   "loc": "italy",
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "A HUGE BROWN BEAR",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "His picture went on the unit's badge.",
+   "shot": "badge",
+   "loc": "italy",
+   "texts": [
+    {
+     "text": "A BEAR ON THE BADGE",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Then the war ended.",
+   "shot": "end",
+   "loc": "italy",
+   "sfx": "win",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "THE WAR ENDS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "In 1947, the unit was demobilized.",
+   "speak": "In nineteen forty-seven, the unit was demobilized.",
+   "shot": "disband",
+   "loc": "camp",
+   "sfx": "sad",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "1947: UNIT DEMOBILIZED",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So where did Wojtek go next?",
+   "speak": "So where did Voytek go next?",
+   "shot": "question",
+   "loc": "camp",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHERE DID HE GO?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: a Warsaw circus. B: the wild in Iran. C: Edinburgh Zoo. Answer tomorrow!",
+   "shot": "options",
+   "loc": "camp",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHERE DID HE GO?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) Warsaw circus",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) Wild in Iran",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) Edinburgh Zoo",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ]
+  }
+ ]
+}
