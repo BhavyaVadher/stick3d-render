@@ -1,0 +1,2 @@
+SPOT DONE the "FARM" sign is spelled "FRAM"
+SPOT OK [{"area": 493, "box": [882, 344, 910, 366]}]
