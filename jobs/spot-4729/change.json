@@ -1,7 +1,7 @@
 {
- "label": "one bird in the sky",
- "kind": "missing",
- "pick": 4,
+ "label": "the \"SOUP\" sign is spelled \"SUOP\"",
+ "kind": "text",
+ "pick": 7,
  "n_candidates": 76,
  "all": [
   "one bird in the sky",
