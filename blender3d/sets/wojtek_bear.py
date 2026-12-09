@@ -103,7 +103,7 @@ def park(o, loc=HIDE, rz=0.0): place(o, S.f0, loc, rz); place(o, S.f1, loc, rz)
 for i, s in each_scene():
     sh, lc = s["shot"], s["loc"]; shot(sh, SHOTS)
     show(sand, S.f0, lc != "italy"); show(grass, S.f0, lc == "italy")
-    showg(mtn, S.f0, lc == "iran"); showg(itl, S.f0, lc == "italy"); showg(camp, S.f0, lc != "iran"); showg(flag, S.f0, lc != "iran" and sh not in ("question", "options", "badge"))
+    showg(mtn, S.f0, lc == "iran"); showg(itl, S.f0, lc == "italy"); showg(camp, S.f0, lc != "iran"); showg(flag, S.f0, lc != "iran" and sh in ("unit", "care", "march"))
     P = {}; bz = None; truck_move = False
     if sh == "hook": bz = dict(xy=(0, 0), helmet=True)
     if sh == "iran":
