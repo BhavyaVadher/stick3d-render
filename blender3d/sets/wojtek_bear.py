@@ -28,8 +28,9 @@ camp = empty("camp", (0, 0, 0))
 def tent(x, y):
     cone(2.8, 0.0, 3.6, (x, y, 1.8), col((0.78, 0.72, 0.52), 0.9), camp, v=16); cube((1.0, 0.06, 1.8), (x, y - 2.7, 0.9), col((0.15, 0.12, 0.1), 0.9), camp)
 for tx, ty in ((-11, 12), (11, 13), (-4, 22), (6, 24)): tent(tx, ty)
-cyl(0.07, 5.5, (7.5, 16, 2.75), col((0.4, 0.3, 0.2), 0.8), camp, v=8)
-cube((1.8, 0.05, 0.6), (8.4, 16, 5.0), col((0.96, 0.96, 0.96), 0.7), camp); cube((1.8, 0.05, 0.6), (8.4, 16, 4.4), col((0.8, 0.12, 0.2), 0.7), camp)
+flag = empty("flag", (0, 0, 0))
+cyl(0.07, 5.5, (0, 18, 2.75), col((0.4, 0.3, 0.2), 0.8), flag, v=8)
+cube((1.8, 0.05, 0.6), (0.9, 18, 5.0), col((0.96, 0.96, 0.96), 0.7), flag); cube((1.8, 0.05, 0.6), (0.9, 18, 4.4), col((0.8, 0.12, 0.2), 0.7), flag)
 wood = col((0.55, 0.38, 0.2), 0.8)
 for cx_, cy_, cz_ in ((-8.5, 6, 0.5), (-7.2, 6, 0.5), (-7.85, 6, 1.5)): cube((1.2, 1.2, 1.0), (cx_, cy_, cz_), wood, camp)
 truck = car("truck", (0.3, 0.38, 0.25))
@@ -46,20 +47,20 @@ sph(0.95, (0, 0, 1.25), brown, bear, scale=(0.85, 1.3, 0.9))
 sph(0.7, (0, -0.6, 1.6), brown, bear, scale=(1, 1, 0.9))
 sph(0.55, (0, -1.55, 1.65), brown, bear)
 sph(0.28, (0, -2.0, 1.5), tan, bear, scale=(1, 1.2, 0.8)); sph(0.09, (0, -2.3, 1.58), INK, bear, seg=10)
-for dx in (-0.22, 0.22): sph(0.07, (dx, -2.03, 1.85), INK, bear, seg=10)
+for dx in (-0.22, 0.22): sph(0.07, (dx, -2.03, 1.82), INK, bear, seg=10)
 for dx in (-0.42, 0.42): sph(0.17, (dx, -1.4, 2.12), brown, bear, seg=12)
 for sx in (-0.55, 0.55):
     for sy in (-0.75, 0.85):
         cyl(0.3, 1.1, (sx, sy, 0.55), brown, bear, v=14); sph(0.33, (sx, sy - 0.1, 0.14), brown, bear, scale=(1, 1.3, 0.5), seg=12)
 sph(0.2, (0, 1.25, 1.3), brown, bear, seg=10)
 helm = empty("bhelm", (0, 0, 0), bear)
-sph(0.66, (0, -1.55, 1.98), OLIVE, helm, scale=(1, 1, 0.7)); cyl(0.74, 0.05, (0, -1.55, 1.95), OLIVE, helm, v=32)
+sph(0.64, (0, -1.55, 2.3), OLIVE, helm, scale=(1, 1, 0.6)); cyl(0.72, 0.05, (0, -1.55, 2.02), OLIVE, helm, v=32)
 crate = empty("bcrate", (0, 0, 0), bear)
 cube((1.1, 1.2, 0.6), (0, 0.45, 2.35), wood, crate)
 for dx in (-0.3, 0, 0.3):
     cyl(0.13, 0.7, (dx, 0.45, 2.95), col((0.75, 0.6, 0.2), 0.4, metal=0.5), crate, v=12); cone(0.13, 0.0, 0.25, (dx, 0.45, 3.42), col((0.3, 0.3, 0.3), 0.5), crate, v=12)
 def put_bear(xy, facing="-y", scale=1.0, helmet=False, load=False, walk_to=None):
-    r = bear; r.scale = (scale,) * 3; key(r, S.f0, "scale")
+    r = bear; r.scale = (scale,) * 3; key(r, S.f0, "scale"); key(r, S.f1, "scale")
     rz = FACE[facing] if isinstance(facing, str) else facing
     place(r, S.f0, (xy[0], xy[1], 0), rz)
     if walk_to is None: place(r, S.f1, (xy[0], xy[1], 0), rz)
@@ -82,17 +83,17 @@ cyl(0.16, 1.2, (0, -0.3, 2.05), gold, badge, rot=(0, R(90), 0), v=12); sph(0.16,
 qm = text("?", (0.0, 5, 3.0), 4.0, col((0.95, 0.4, 0.05), 0.4, emit=0.8)); qm.visible_shadow = False; show(qm, 1, False)
 
 SHOTS = {
- "hook":     ((0.5, -5.0, 2.0), (0, 0, 1.4), (0.2, -4.4, 2.0), (0, 0, 1.4)),
+ "hook":     ((0.5, -5.8, 1.7), (0, 0, 0.9), (0.2, -5.1, 1.7), (0, 0, 0.9)),
  "iran":     ((0, -9.2, 2.6), (0, 0, 1.7), (0, -8.4, 2.6), (0, 0, 1.7)),
  "name":     ((0, -7.8, 2.5), (-0.2, 0, 1.6), (0, -7.0, 2.5), (-0.2, 0, 1.6)),
  "unit":     ((0, -11.8, 3.0), (0, 0, 1.8), (0, -10.8, 3.0), (0, 0, 1.8)),
  "care":     ((-0.4, -10.0, 2.6), (0, 0, 1.7), (0.4, -9.2, 2.6), (0, 0, 1.7)),
  "march":    ((0, -11.8, 2.8), (0, 0, 1.7), (0, -11.0, 2.8), (0, 0, 1.7)),
  "carry":    ((0, -10.0, 2.8), (0, 0, 1.9), (0, -9.2, 2.8), (0, 0, 1.9)),
- "corporal": ((0, -10.5, 3.0), (0, 0, 1.8), (0, -9.7, 3.0), (0, 0, 1.8)),
+ "corporal": ((0, -11.4, 3.0), (0, 0, 1.8), (0, -10.6, 3.0), (0, 0, 1.8)),
  "huge":     ((0, -12.5, 1.4), (0, 0, 3.0), (0, -11.7, 1.4), (0, 0, 3.0)),
- "badge":    ((0, -9.5, 3.0), (0, 2, 2.4), (0, -8.7, 3.0), (0, 2, 2.4)),
- "end":      ((-2.5, -10.5, 2.6), (0, 0, 1.8), (2.5, -10.5, 2.6), (0, 0, 1.8)),
+ "badge":    ((0, -10.8, 3.0), (0, 2, 2.4), (0, -10.0, 3.0), (0, 2, 2.4)),
+ "end":      ((-1.0, -11.2, 2.6), (0, 0, 1.8), (1.0, -11.2, 2.6), (0, 0, 1.8)),
  "disband":  ((0, -10.8, 2.8), (0, 2, 1.8), (0, -10.0, 2.8), (0, 2, 1.8)),
  "question": ((0, -9.0, 2.8), (0, 0, 2.0), (0, -8.2, 2.8), (0, 0, 2.0)),
  "options":  ((0.4, -9.0, 2.8), (0, 0, 2.0), (-0.2, -8.2, 2.8), (0, 0, 2.0)),
@@ -102,7 +103,7 @@ def park(o, loc=HIDE, rz=0.0): place(o, S.f0, loc, rz); place(o, S.f1, loc, rz)
 for i, s in each_scene():
     sh, lc = s["shot"], s["loc"]; shot(sh, SHOTS)
     show(sand, S.f0, lc != "italy"); show(grass, S.f0, lc == "italy")
-    showg(mtn, S.f0, lc == "iran"); showg(itl, S.f0, lc == "italy"); showg(camp, S.f0, lc != "iran")
+    showg(mtn, S.f0, lc == "iran"); showg(itl, S.f0, lc == "italy"); showg(camp, S.f0, lc != "iran"); showg(flag, S.f0, lc != "iran" and sh not in ("question", "options", "badge"))
     P = {}; bz = None; truck_move = False
     if sh == "hook": bz = dict(xy=(0, 0), helmet=True)
     if sh == "iran":
@@ -114,18 +115,18 @@ for i, s in each_scene():
     if sh == "care":
         bz = dict(xy=(1.2, 0), facing="-x-y", scale=0.9); P["sa"] = ((-2.2, 0), "+x-y", "hold", None)
     if sh == "march":
-        bz = dict(xy=(1.2, 0), facing="+x-y", walk_to=(2.0, 0)); P["sa"] = ((-3.2, 0), "+x-y", "brave", (-2.4, 0))
+        bz = dict(xy=(0.2, 0), facing="+x-y", walk_to=(1.0, 0)); P["sa"] = ((-3.4, 0), "+x-y", "brave", (-2.6, 0))
     if sh == "carry":
-        bz = dict(xy=(0, 0), helmet=True, load=True); P["sa"] = ((-2.6, 0.5), "+x-y", "brave", None)
+        bz = dict(xy=(0.5, 0), facing="+x-y", helmet=True, load=True); P["sa"] = ((-2.6, 0.5), "+x-y", "brave", None)
     if sh == "corporal":
-        bz = dict(xy=(0, 0), helmet=True); P["sa"] = ((-3.0, 0), "+x-y", "cheer", None); P["sb"] = ((3.0, 0), "-x-y", "cheer", None)
+        bz = dict(xy=(0, 0), helmet=True); P["sa"] = ((-2.7, 0), "+x-y", "cheer", None); P["sb"] = ((2.7, 0), "-x-y", "cheer", None)
     if sh == "huge":
         bz = dict(xy=(0, 0.5), scale=1.5, helmet=True); P["sa"] = ((3.2, -1.0), "-x-y", "stand", None)
     if sh == "badge":
-        place(badge, S.f0, (0, 2, 0)); place(badge, S.f1, (0, 2, 0)); badge.scale = (1.4,) * 3; key(badge, S.f0, "scale")
-        P["sa"] = ((-3.3, -0.5), "+x-y", "point", None); P["sb"] = ((3.3, -0.5), "-x-y", "cheer", None)
+        place(badge, S.f0, (0, 2, 0)); place(badge, S.f1, (0, 2, 0)); badge.scale = (1.2,) * 3; key(badge, S.f0, "scale"); key(badge, S.f1, "scale")
+        P["sa"] = ((-3.0, -0.5), "+x-y", "point", None); P["sb"] = ((3.0, -0.5), "-x-y", "cheer", None)
     if sh == "end":
-        bz = dict(xy=(0, 0), helmet=True); P["sa"] = ((-3.1, 0), "+x-y", "cheer", None); P["sb"] = ((3.1, 0), "-x-y", "cheer", None)
+        bz = dict(xy=(0, 0), helmet=True); P["sa"] = ((-2.7, 0), "+x-y", "cheer", None); P["sb"] = ((2.7, 0), "-x-y", "cheer", None)
     if sh == "disband":
         bz = dict(xy=(0, 0)); P["sa"] = ((-2.9, 0), "+x-y", "wave", None); P["sb"] = ((2.9, 0), "-x-y", "sad", None); truck_move = True
     if sh in ("question", "options"): bz = dict(xy=(0, 0))
