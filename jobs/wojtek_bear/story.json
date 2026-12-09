@@ -1,5 +1,5 @@
 {
- "title": "The Polish Army Had a Bear in It, and He Became a Corporal (True Story)",
+ "title": "The Polish Army Had a Bear, and He Became a Corporal (True Story)",
  "slug": "wojtek_bear",
  "format_kind": "true_story_3d_puzzle",
  "lesson": "true story: animals / WWII (3D puzzle)",
@@ -188,7 +188,7 @@
    "say": "In 1947, the unit was demobilized.",
    "speak": "In nineteen forty-seven, the unit was demobilized.",
    "shot": "disband",
-   "loc": "camp",
+   "loc": "italy",
    "sfx": "sad",
    "sfx_at": 0.2,
    "texts": [
@@ -203,7 +203,7 @@
    "say": "So where did Wojtek go next?",
    "speak": "So where did Voytek go next?",
    "shot": "question",
-   "loc": "camp",
+   "loc": "italy",
    "sfx": "chime",
    "sfx_at": 0.05,
    "texts": [
@@ -217,7 +217,7 @@
   {
    "say": "A: a Warsaw circus. B: the wild in Iran. C: Edinburgh Zoo. Answer tomorrow!",
    "shot": "options",
-   "loc": "camp",
+   "loc": "italy",
    "sfx": "chime",
    "sfx_at": 0.05,
    "texts": [
