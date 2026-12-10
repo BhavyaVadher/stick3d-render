@@ -1,2 +1,2 @@
-SPOT DONE one apple on the fruit stall
-SPOT FAIL [{"area": 559, "box": [940, 442, 969, 466]}] | touches the border
+SPOT DONE the "ICE CREAM" sign is spelled "ICE CERAM"
+SPOT OK [{"area": 416, "box": [297, 331, 320, 353]}]

@@ -1,7 +1,7 @@
 {
- "label": "one apple on the fruit stall",
- "kind": "colour",
- "pick": 49,
+ "label": "the \"ICE CREAM\" sign is spelled \"ICE CERAM\"",
+ "kind": "text",
+ "pick": 13,
  "n_candidates": 76,
  "all": [
   "one bird in the sky",
