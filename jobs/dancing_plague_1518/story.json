@@ -1,0 +1,231 @@
+{
+ "title": "They Tried to Cure a Dancing Plague With More Dancing (True Story)",
+ "slug": "dancing_plague_1518",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: odd history / medieval mystery (3D puzzle)",
+ "premise": "The Dancing Plague of 1518 in Strasbourg: from July 1518 a woman began dancing in the street and dozens joined; city officials, thinking more dancing was the cure, cleared guildhalls and the grain market, built a stage and hired musicians; it made things worse and the worst affected were sent to a St Vitus shrine; it ended after about two months.",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/dancing_plague_1518.py",
+ "reveals": "wojtek_bear",
+ "puzzle": {
+  "date": "2026-12-10",
+  "question": "So what did the officials do?",
+  "options": [
+   "A) Sent in soldiers to stop them",
+   "B) Built a stage and hired musicians",
+   "C) Shut the city gates"
+  ],
+  "answer": "B",
+  "answer_text": "They cleared the grain market and guildhalls, built a stage and hired musicians, believing more dancing would cure the dancers; it only made things worse."
+ },
+ "sources": [
+  "https://www.britannica.com/event/dancing-plague-of-1518",
+  "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+  "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+ ],
+ "scenes": [
+  {
+   "say": "A woman started dancing in the street and could not stop.",
+   "shot": "hook",
+   "sfx": "boing",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "THE DANCING PLAGUE",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "YESTERDAY: C) Edinburgh Zoo",
+     "y": 0.2,
+     "at": 0.0,
+     "to": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Soon dozens more joined her.",
+   "shot": "crowd",
+   "sfx": "pop",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "DOZENS JOINED",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "It was July 1518, in Strasbourg.",
+   "speak": "It was July fifteen eighteen, in Strasbourg.",
+   "shot": "town",
+   "texts": [
+    {
+     "text": "STRASBOURG, 1518",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Back then, it was part of the Holy Roman Empire.",
+   "shot": "empire",
+   "texts": [
+    {
+     "text": "HOLY ROMAN EMPIRE",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "They danced for days, barely stopping.",
+   "shot": "tired",
+   "sfx": "thud",
+   "sfx_at": 0.5,
+   "texts": [
+    {
+     "text": "BARELY STOPPING",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Nobody knew why.",
+   "shot": "shrug",
+   "texts": [
+    {
+     "text": "NOBODY KNEW WHY",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Some people blamed a saint, Saint Vitus.",
+   "shot": "saint",
+   "sfx": "rattle",
+   "sfx_at": 0.4,
+   "texts": [
+    {
+     "text": "BLAMED SAINT VITUS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The dancers kept going, day after day.",
+   "shot": "kept",
+   "texts": [
+    {
+     "text": "DAY AFTER DAY",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "City officials grew alarmed.",
+   "shot": "alarm",
+   "texts": [
+    {
+     "text": "OFFICIALS ALARMED",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ],
+   "sfx": "rattle",
+   "sfx_at": 0.1
+  },
+  {
+   "say": "They called in doctors.",
+   "shot": "doctors",
+   "texts": [
+    {
+     "text": "DOCTORS CALLED IN",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The city council had to find a cure.",
+   "shot": "council",
+   "texts": [
+    {
+     "text": "FIND A CURE",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "They chose a very strange plan.",
+   "shot": "plan",
+   "sfx": "chime",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "A STRANGE PLAN",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So what did the officials do?",
+   "shot": "question",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHAT DID THEY DO?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: sent in soldiers. B: built a stage. C: shut the city gates. Answer tomorrow!",
+   "shot": "options",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHAT DID THEY DO?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) Sent soldiers",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) Built a stage",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) Shut the gates",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ]
+  }
+ ]
+}
