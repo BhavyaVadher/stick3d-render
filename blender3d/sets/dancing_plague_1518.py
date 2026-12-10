@@ -55,7 +55,7 @@ def dance(p, xy, face="-y", amp=0.28, tired=False):
     for j in range(steps + 1):
         f = S.f0 + int(j * (S.n - 1) / steps); up = (j + ph) % 2
         place(r, f, (xy[0], xy[1], amp * up), base + (0.4 if up else -0.4))
-        pose_at(p, f, ("sad" if up else "hold") if tired else ("cheer" if up else "wave"))
+        pose_at(p, f, ("wave" if up else "sad") if tired else ("cheer" if up else "wave"))
 
 SHOTS = {
  "hook":     ((0.6, -6.2, 2.2), (0, 0, 1.6), (0.2, -5.4, 2.2), (0, 0, 1.6)),
@@ -71,7 +71,7 @@ SHOTS = {
  "council":  ((1.0, -9.5, 2.2), (0, 0, 1.0), (-0.6, -8.7, 2.2), (0, 0, 1.0)),
  "plan":     ((0, -8.2, 2.4), (0, 0, 1.5), (0, -7.4, 2.4), (0, 0, 1.5)),
  "question": ((0, -9.0, 2.2), (0.4, 0, 1.0), (0, -8.2, 2.2), (0.4, 0, 1.0)),
- "options":  ((0.5, -15.0, 2.2), (0.4, 0, 4.4), (-0.3, -14.2, 2.2), (0.4, 0, 4.4)),
+ "options":  ((0.5, -15.0, 2.2), (0.4, 0, 3.0), (-0.3, -14.2, 2.2), (0.4, 0, 3.0)),
 }
 def park(o, loc=HIDE): place(o, S.f0, loc, 0); place(o, S.f1, loc, 0)
 
