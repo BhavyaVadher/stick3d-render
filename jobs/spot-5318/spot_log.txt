@@ -1,0 +1,2 @@
+SPOT DONE the "TOYS" sign is spelled "TYOS"
+SPOT OK [{"area": 542, "box": [80, 346, 110, 368]}]
