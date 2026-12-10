@@ -1,0 +1,2 @@
+SPOT DONE one awning stripe on the fruits shop
+SPOT OK [{"area": 1357, "box": [818, 397, 874, 428]}]
