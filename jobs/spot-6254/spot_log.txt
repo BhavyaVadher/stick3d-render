@@ -1,2 +1,2 @@
-SPOT DONE the stripe on the beach ball
-SPOT FAIL [{"area": 3867, "box": [32, 618, 133, 711]}] | touches the border
+SPOT DONE one coconut on the palm tree
+SPOT FAIL [] | 0 regions (need exactly 1)
