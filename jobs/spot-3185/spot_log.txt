@@ -1,2 +1,2 @@
-SPOT DONE one crab eye
+SPOT DONE one crab claw colour
 SPOT FAIL [] | 0 regions (need exactly 1)
