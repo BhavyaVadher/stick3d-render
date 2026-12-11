@@ -1,0 +1,233 @@
+{
+ "title": "The Mona Lisa Was Stolen and Nobody Noticed for a Day (True Story)",
+ "slug": "mona_lisa_heist",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: heist / art (3D puzzle)",
+ "premise": "The 1911 theft of the Mona Lisa from the Louvre by Vincenzo Peruggia: noticed the next day by a painter, missing over two years, recovered in Florence in 1913 when the thief offered it to an art dealer.",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/mona_lisa_heist.py",
+ "reveals": "dancing_plague_1518",
+ "puzzle": {
+  "date": "2026-12-11",
+  "question": "How did it finally come back?",
+  "options": [
+   "A) A diver found it",
+   "B) The thief offered it for sale",
+   "C) A guard spotted it"
+  ],
+  "answer": "B",
+  "answer_text": "Peruggia offered it to an art dealer in Florence, Italy in 1913, and the dealer helped get him arrested."
+ },
+ "sources": [
+  "https://www.history.com/this-day-in-history/december-12/mona-lisa-recovered-in-florence",
+  "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+  "https://www.smithsonianmag.com/arts-culture/stolen-how-the-mona-lisa-became-the-worlds-most-famous-painting-16406234/"
+ ],
+ "scenes": [
+  {
+   "say": "The Mona Lisa was stolen, and nobody noticed for a day.",
+   "speak": "The Mona Lisa was stolen, and nobody noticed for a whole day.",
+   "shot": "hook",
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "STOLEN!",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "YESTERDAY: B) A stage + musicians",
+     "y": 0.2,
+     "at": 0.0,
+     "to": 1.0
+    }
+   ]
+  },
+  {
+   "say": "It happened at the Louvre museum in Paris in 1911.",
+   "speak": "It happened at the Louvre museum in Paris, in nineteen eleven.",
+   "shot": "louvre",
+   "sfx": "chime",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "PARIS, 1911",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Vincenzo Peruggia lifted it off the wall.",
+   "shot": "lift",
+   "sfx": "pop",
+   "sfx_at": 0.4,
+   "texts": [
+    {
+     "text": "THE THIEF",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Then he walked out with it.",
+   "shot": "exit",
+   "sfx": "whoosh",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "HE WALKED OUT",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The next day, a painter came to copy it.",
+   "speak": "The next day, a painter came to copy it.",
+   "shot": "painter",
+   "sfx": "door",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "NEXT DAY",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "He found only an empty wall.",
+   "shot": "empty",
+   "sfx": "sad",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "EMPTY WALL",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Police searched, but found nothing.",
+   "shot": "police",
+   "sfx": "rattle",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "NO CLUES",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "People lined up just to see the empty space.",
+   "shot": "crowd",
+   "sfx": "pop",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "THE EMPTY SPACE",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Weeks became months. Months became years.",
+   "shot": "calendar",
+   "sfx": "chime",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "OVER 2 YEARS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Peruggia kept it hidden the whole time.",
+   "shot": "trunk",
+   "sfx": "thud",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "HIDDEN",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Police still had no idea where it was.",
+   "shot": "clueless",
+   "sfx": "sad",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "NO IDEA",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So how did the Mona Lisa finally come back?",
+   "speak": "So how did the Mona Lisa finally come back?",
+   "shot": "question",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "HOW DID IT COME BACK?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: a diver found it. B: the thief offered it for sale. C: a guard spotted it. Answer tomorrow!",
+   "shot": "options",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "HOW DID IT COME BACK?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) Diver found it",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) Thief offered it",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) Guard spotted it",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ]
+  }
+ ]
+}
