@@ -1,0 +1,2 @@
+SPOT DONE one cat ear
+SPOT OK [{"area": 434, "box": [340, 758, 371, 779]}]
