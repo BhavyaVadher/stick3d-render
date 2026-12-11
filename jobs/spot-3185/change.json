@@ -1,7 +1,7 @@
 {
- "label": "one crab claw colour",
- "kind": "colour",
- "pick": 13,
+ "label": "a shirt button on one person",
+ "kind": "missing",
+ "pick": 16,
  "n_candidates": 18,
  "all": [
   "one bird in the sky",
