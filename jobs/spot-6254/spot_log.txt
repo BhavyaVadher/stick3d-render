@@ -1,0 +1,2 @@
+SPOT DONE the stripe on the beach ball
+SPOT FAIL [{"area": 3867, "box": [32, 618, 133, 711]}] | touches the border

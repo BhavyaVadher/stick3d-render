@@ -1,0 +1,28 @@
+{
+ "label": "the stripe on the beach ball",
+ "kind": "colour",
+ "pick": 11,
+ "n_candidates": 18,
+ "all": [
+  "one bird in the sky",
+  "one bird in the sky",
+  "the boat's sail colour",
+  "the flag on the boat",
+  "one coconut on the palm tree",
+  "the ball on top of an umbrella",
+  "one towel stripe colour",
+  "one sandcastle flag colour",
+  "one sandcastle flag",
+  "the sandcastle door",
+  "a bucket handle",
+  "the stripe on the beach ball",
+  "one crab eye",
+  "one crab claw colour",
+  "one starfish colour",
+  "a seashell on the sand",
+  "a shirt button on one person",
+  "a shirt button on one person"
+ ],
+ "seed": 6254,
+ "theme": "beach"
+}
