@@ -129,7 +129,7 @@ PTS = []
 for dmin in (1.45, 1.3, 1.15, 1.0, 0.9):      # relax the spacing if the dart throwing cannot fit all toys
     for _ in range(4000):
         if len(PTS) >= NSW: break
-        p = (PX + rnd.uniform(-5.5, 5.5), PY + rnd.uniform(-12.5, -4.8))
+        p = (PX + rnd.uniform(-6.0, 6.0), PY + rnd.uniform(-13.5, -4.8))
         if all((p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2 > dmin ** 2 for q in PTS): PTS.append(p)
 assert len(PTS) >= NSW
 PTS.sort(key=lambda p: -p[1])
@@ -157,7 +157,7 @@ for i, s in each_scene():
     if sh == "storm":   SHOTS["storm"] = ((sx0 - 5, -31, 5.5), (sx0 + 3, 0, 5.0), (sx1, -27, 6.0), (sx1 + 3, 0, 5.0))
     if sh == "fall":    SHOTS["fall"] = ((sx0 + 1, -27, 6.0), (sx0 + 3, -3, 2.5), (sx1 + 1.5, -23, 5.0), (sx1 + 3, -5, 1.2))
     if sh == "open":    SHOTS["open"] = ((PX + 0.4, PY - 11, 2.0), (PX, PY, 0.1), (PX + 0.1, PY - 8.4, 1.8), (PX, PY, 0.0))
-    if sh == "spill":   SHOTS["spill"] = ((PX - 0.5, PY - 25, 8.0), (PX, PY - 6.5, 0), (PX + 0.5, PY - 23, 7.5), (PX, PY - 7, 0))
+    if sh == "spill":   SHOTS["spill"] = ((PX - 0.5, PY - 17, 5.5), (PX, PY - 5.5, 0), (PX + 0.5, PY - 35, 11.0), (PX, PY - 8, 0))
     if sh == "far":     SHOTS["far"] = ((PX, PY - 36, 15), (PX, PY - 10, 0), (PX, PY - 42, 17.5), (PX, PY - 10, 0))
     shot(sh, SHOTS)
     # ---- ship, loose containers
@@ -190,7 +190,7 @@ for i, s in each_scene():
     # ---- toys
     plan = {}
     if i == 0:
-        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.4), SW[1]: ((-2.3, HY + 7.0, -0.1), 0.3, 1.4), SW[2]: ((2.3, HY + 8.0, -0.1), -0.3, 1.4)}
+        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.4), SW[1]: ((-3.6, HY + 12.0, -0.1), 0.3, 1.7), SW[2]: ((3.6, HY + 13.0, -0.1), -0.3, 1.7)}
     if i == 1:
         plan = {H_DUCK: ((-1.3, HY, -0.1), 0.0, 1.3), H_BEAV: ((1.3, HY, -0.1), 0.0, 1.3), H_TURT: ((-1.9, HY + 4.6, -0.1), 0.0, 1.3), H_FROG: ((1.9, HY + 4.6, -0.1), 0.0, 1.3)}
     if i == 2:
