@@ -1,0 +1,2 @@
+SPOT DONE the dog's tail
+SPOT OK [{"area": 768, "box": [579, 605, 632, 672]}]
