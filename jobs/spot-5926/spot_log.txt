@@ -1,2 +1,2 @@
-SPOT DONE one bird in the sky
-SPOT OK [{"area": 384, "box": [272, 177, 308, 196]}]
+SPOT DONE the red comb on a hen
+SPOT OK [{"area": 544, "box": [599, 619, 630, 643]}]
