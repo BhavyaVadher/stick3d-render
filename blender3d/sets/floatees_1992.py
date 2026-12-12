@@ -134,7 +134,7 @@ for dmin in (1.45, 1.3, 1.15, 1.0, 0.9):      # relax the spacing if the dart th
 assert len(PTS) >= NSW
 PTS.sort(key=lambda p: -p[1])
 CY10 = PY - 6.0
-PTS10 = [(PX + (p[0] - PX) * 2.0, CY10 + (p[1] - CY10) * 2.0) for p in PTS]
+PTS10 = [(PX + (p[0] - PX) * 1.75, CY10 + (p[1] - CY10) * 1.9) for p in PTS]
 
 SHOTS = {
  "hook":     ((0.5, HY - 4.0, 1.5), (0, HY, 0.75), (0.1, HY - 3.4, 1.4), (0, HY, 0.8)),
@@ -190,7 +190,7 @@ for i, s in each_scene():
     # ---- toys
     plan = {}
     if i == 0:
-        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.4), SW[1]: ((-3.6, HY + 12.0, -0.1), 0.3, 1.7), SW[2]: ((3.6, HY + 13.0, -0.1), -0.3, 1.7)}
+        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.4), SW[2]: ((3.6, HY + 13.0, -0.1), -0.3, 1.7)}
     if i == 1:
         plan = {H_DUCK: ((-1.3, HY, -0.1), 0.0, 1.3), H_BEAV: ((1.3, HY, -0.1), 0.0, 1.3), H_TURT: ((-1.9, HY + 4.6, -0.1), 0.0, 1.3), H_FROG: ((1.9, HY + 4.6, -0.1), 0.0, 1.3)}
     if i == 2:
