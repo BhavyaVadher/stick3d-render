@@ -1,0 +1,2 @@
+SPOT DONE a hen's beak colour
+SPOT FAIL [{"area": 273, "box": [961, 619, 982, 638]}] | touches the border
