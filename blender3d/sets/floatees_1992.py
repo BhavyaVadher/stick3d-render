@@ -126,9 +126,12 @@ for k in range(NSW - 8): SLOTS.append((rnd.uniform(-2.0, 2.0), rnd.uniform(-0.7,
 def inside(k): lx, ly = SLOTS[k]; return (PX - ly, PY + lx, -0.1)
 # final scatter positions (dart throwing)
 PTS = []
-while len(PTS) < NSW:
-    p = (PX + rnd.uniform(-7, 7), PY + rnd.uniform(-13.5, -5.0))
-    if all((p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2 > 1.45 ** 2 for q in PTS): PTS.append(p)
+for dmin in (1.45, 1.3, 1.15, 1.0, 0.9):      # relax the spacing if the dart throwing cannot fit all toys
+    for _ in range(4000):
+        if len(PTS) >= NSW: break
+        p = (PX + rnd.uniform(-7, 7), PY + rnd.uniform(-13.5, -5.0))
+        if all((p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2 > dmin ** 2 for q in PTS): PTS.append(p)
+assert len(PTS) >= NSW
 PTS.sort(key=lambda p: -p[1])
 CY10 = PY - 6.0
 PTS10 = [(PX + (p[0] - PX) * 1.7, CY10 + (p[1] - CY10) * 1.7) for p in PTS]
