@@ -156,7 +156,7 @@ for i, s in each_scene():
     if sh == "box":     SHOTS["box"] = ((sx0 + 5.5, -14.5, 5.0), (sx0 + 6, -2.5, 2.7), (sx1 + 6.5, -13.2, 4.8), (sx1 + 6, -2.5, 2.7))
     if sh == "storm":   SHOTS["storm"] = ((sx0 - 5, -31, 5.5), (sx0 + 3, 0, 5.0), (sx1, -27, 6.0), (sx1 + 3, 0, 5.0))
     if sh == "fall":    SHOTS["fall"] = ((sx0 + 1, -27, 6.0), (sx0 + 3, -3, 2.5), (sx1 + 1.5, -23, 5.0), (sx1 + 3, -5, 1.2))
-    if sh == "open":    SHOTS["open"] = ((PX + 0.4, PY - 11, 2.0), (PX, PY, 0.1), (PX + 0.1, PY - 8.4, 1.8), (PX, PY, 0.0))
+    if sh == "open":    SHOTS["open"] = ((PX - 0.2, PY - 9.5, 1.6), (PX, PY, 0.2), (PX - 0.1, PY - 7.4, 1.5), (PX, PY, 0.1))
     if sh == "spill":   SHOTS["spill"] = ((PX - 0.5, PY - 17, 5.5), (PX, PY - 5.5, 0), (PX + 0.5, PY - 35, 11.0), (PX, PY - 8, 0))
     if sh == "far":     SHOTS["far"] = ((PX, PY - 36, 15), (PX, PY - 10, 0), (PX, PY - 42, 17.5), (PX, PY - 10, 0))
     shot(sh, SHOTS)
@@ -179,7 +179,7 @@ for i, s in each_scene():
         if i in (8, 9, 10):
             b = 0.12 * math.sin(i)
             for f, z in ((S.f0, 0.5), (S.at(0.5), 0.62 + b), (S.f1, 0.5)): pose(TC, f, (PX, PY, z), (0, 0, R(90)))
-            if i == 8: door(0, -100, (S.at(0.45), -100)); TCD.rotation_euler = (0, 0, 0); key(TCD, S.at(0.12), "rotation_euler")
+            if i == 8: door(0, -100, (S.at(0.2), -100)); TCD.rotation_euler = (0, 0, 0); key(TCD, S.at(0.03), "rotation_euler")
             else: door(-100, -100)
         else:
             hide(TC); door(0, 0)
@@ -209,9 +209,9 @@ for i, s in each_scene():
                 if k2 < 8: place(t, S.f0, inside(k2), 0.1 * k2); place(t, S.f1, inside(k2), 0.1 * k2)
                 else: hide(t)
             elif i == 9:
-                d = 0.02 + 0.32 * (k2 / (NSW - 1)); lx, ly = SLOTS[k2]; mouth = (PX - ly, PY - 3.6, -0.1); fx, fy = PTS[k2]
+                d = 0.0 + 0.3 * (k2 / (NSW - 1)); lx, ly = SLOTS[k2]; mouth = (PX - ly, PY - 3.6, -0.1); fx, fy = PTS[k2]
                 rzk = 0.1 * (k2 % 8)
-                for u, p in ((0, inside(k2)), (d, inside(k2)), (d + 0.14, mouth), (0.88, (fx, fy, -0.1)), (1.0, (fx, fy, -0.1))): place(t, S.f0 + int(u * (S.n - 1)), p, rzk)
+                for u, p in ((0, inside(k2)), (d, inside(k2)), (d + 0.16, mouth), (0.88, (fx, fy, -0.1)), (1.0, (fx, fy, -0.1))): place(t, S.f0 + int(u * (S.n - 1)), p, rzk)
             else:
                 fx, fy = PTS[k2]; gx, gy = PTS10[k2]; place(t, S.f0, (fx, fy, -0.1), 0.1 * (k2 % 8)); place(t, S.f1, (gx, gy, -0.1), 0.1 * (k2 % 8) + 0.3)
         else: hide(t)
