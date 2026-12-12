@@ -66,10 +66,10 @@ def pose(o, f, loc, rot=(0, 0, 0)):
     o.location = loc; o.rotation_euler = rot; key(o, f, "location", "rotation_euler")
 
 # ---------------------------------------------------------------- bathroom (scene 2)
-tile = col((0.62, 0.74, 0.8), 0.5)
-cube((16, 12, 0.2), (TUB[0], TUB[1], 0.0), tile); cube((16, 0.4, 9), (TUB[0], TUB[1] + 6, 4.5), col((0.5, 0.68, 0.78), 0.7))
+tile = col((0.42, 0.52, 0.58), 0.6)
+cube((16, 12, 0.2), (TUB[0], TUB[1], 0.0), tile); cube((16, 0.4, 9), (TUB[0], TUB[1] + 6, 4.5), col((0.35, 0.5, 0.6), 0.8))
 tub = empty("tub", (TUB[0], TUB[1], 0.1))
-cube((3.8, 2.3, 1.3), (0, 0, 0.75), col((0.88, 0.88, 0.9), 0.5), tub); cube((3.4, 1.9, 0.1), (0, 0, 1.42), col((0.45, 0.75, 0.92), 0.1), tub)
+cube((3.8, 2.3, 1.3), (0, 0, 0.75), col((0.62, 0.64, 0.68), 0.6), tub); cube((3.4, 1.9, 0.1), (0, 0, 1.42), col((0.45, 0.75, 0.92), 0.1), tub)
 for sx_ in (-1.4, 1.4):
     for sy_ in (-0.8, 0.8): sph(0.2, (sx_, sy_, 0.1), col((0.8, 0.7, 0.3), 0.3), tub, seg=10)
 for bx, by, br in ((-1.1, 0.4, 0.17), (-0.7, 0.6, 0.12), (1.1, -0.3, 0.15), (1.3, 0.3, 0.1)): sph(br, (bx, by, 1.5), col((0.97, 0.99, 1), 0.2), tub, seg=10)
@@ -113,7 +113,7 @@ def door(a0, a1, f_mid=None):
 RAIN = []
 rm = col((0.85, 0.9, 0.95), 0.5, emit=0.3)
 for k in range(45):
-    o = cyl(0.025, 2.4, HIDE, rm, rot=(R(8), 0, 0), v=6); o.name = "rain%d" % k; o.visible_shadow = False; RAIN.append((o, rnd.uniform(-35, 45), rnd.uniform(-22, -3), rnd.uniform(8, 20)))
+    o = cyl(0.025, 2.4, HIDE, rm, rot=(R(8), 0, 0), v=6); o.name = "rain%d" % k; o.visible_shadow = False; RAIN.append((o, rnd.uniform(-35, 45), rnd.uniform(-14, -3), rnd.uniform(8, 20)))
 glow = col((0.95, 0.45, 0.05), 0.4, emit=0.8)
 qm = text("?", (0, HY, 3), 1.3, glow); qm.visible_shadow = False; show(qm, 1, False)
 
@@ -129,12 +129,12 @@ PTS = []
 for dmin in (1.45, 1.3, 1.15, 1.0, 0.9):      # relax the spacing if the dart throwing cannot fit all toys
     for _ in range(4000):
         if len(PTS) >= NSW: break
-        p = (PX + rnd.uniform(-7, 7), PY + rnd.uniform(-13.5, -5.0))
+        p = (PX + rnd.uniform(-5.5, 5.5), PY + rnd.uniform(-12.5, -4.8))
         if all((p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2 > dmin ** 2 for q in PTS): PTS.append(p)
 assert len(PTS) >= NSW
 PTS.sort(key=lambda p: -p[1])
 CY10 = PY - 6.0
-PTS10 = [(PX + (p[0] - PX) * 1.7, CY10 + (p[1] - CY10) * 1.7) for p in PTS]
+PTS10 = [(PX + (p[0] - PX) * 2.0, CY10 + (p[1] - CY10) * 2.0) for p in PTS]
 
 SHOTS = {
  "hook":     ((0.5, HY - 4.0, 1.5), (0, HY, 0.75), (0.1, HY - 3.4, 1.4), (0, HY, 0.8)),
@@ -155,9 +155,9 @@ for i, s in each_scene():
     if sh == "ship":    SHOTS["ship"] = ((sx0 - 14, -46, 8), (sx0 + 2, 0, 4.0), (sx1 - 9, -42, 7.5), (sx1 + 3, 0, 4.0))
     if sh == "box":     SHOTS["box"] = ((sx0 + 5.5, -14.5, 5.0), (sx0 + 6, -2.5, 2.7), (sx1 + 6.5, -13.2, 4.8), (sx1 + 6, -2.5, 2.7))
     if sh == "storm":   SHOTS["storm"] = ((sx0 - 5, -31, 5.5), (sx0 + 3, 0, 5.0), (sx1, -27, 6.0), (sx1 + 3, 0, 5.0))
-    if sh == "fall":    SHOTS["fall"] = ((sx0 + 2, -27, 6.0), (sx0 + 4, -3, 2.5), (sx1 + 3, -23, 5.0), (sx1 + 5, -5, 1.2))
+    if sh == "fall":    SHOTS["fall"] = ((sx0 + 1, -27, 6.0), (sx0 + 3, -3, 2.5), (sx1 + 1.5, -23, 5.0), (sx1 + 3, -5, 1.2))
     if sh == "open":    SHOTS["open"] = ((PX + 0.4, PY - 11, 2.0), (PX, PY, 0.1), (PX + 0.1, PY - 8.4, 1.8), (PX, PY, 0.0))
-    if sh == "spill":   SHOTS["spill"] = ((PX - 1, PY - 20, 6.5), (PX, PY - 5, 0), (PX + 1, PY - 18, 6.0), (PX, PY - 6, 0))
+    if sh == "spill":   SHOTS["spill"] = ((PX - 0.5, PY - 25, 8.0), (PX, PY - 6.5, 0), (PX + 0.5, PY - 23, 7.5), (PX, PY - 7, 0))
     if sh == "far":     SHOTS["far"] = ((PX, PY - 36, 15), (PX, PY - 10, 0), (PX, PY - 42, 17.5), (PX, PY - 10, 0))
     shot(sh, SHOTS)
     # ---- ship, loose containers
@@ -190,9 +190,9 @@ for i, s in each_scene():
     # ---- toys
     plan = {}
     if i == 0:
-        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.4), SW[1]: ((-2.4, HY + 5.5, -0.1), 0.3, 1.3), SW[2]: ((2.6, HY + 6.5, -0.1), -0.3, 1.3)}
+        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.4), SW[1]: ((-2.3, HY + 7.0, -0.1), 0.3, 1.4), SW[2]: ((2.3, HY + 8.0, -0.1), -0.3, 1.4)}
     if i == 1:
-        plan = {H_DUCK: ((-1.9, HY, -0.1), 0.0, 1.3), H_BEAV: ((1.9, HY, -0.1), 0.0, 1.3), H_TURT: ((-1.9, HY + 4.6, -0.1), 0.0, 1.3), H_FROG: ((1.9, HY + 4.6, -0.1), 0.0, 1.3)}
+        plan = {H_DUCK: ((-1.3, HY, -0.1), 0.0, 1.3), H_BEAV: ((1.3, HY, -0.1), 0.0, 1.3), H_TURT: ((-1.9, HY + 4.6, -0.1), 0.0, 1.3), H_FROG: ((1.9, HY + 4.6, -0.1), 0.0, 1.3)}
     if i == 2:
         plan = {H_DUCK: ((TUB[0], TUB[1], 1.35), 0.0, 1.2)}
     if i == 11:
