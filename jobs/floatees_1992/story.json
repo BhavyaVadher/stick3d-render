@@ -1,0 +1,251 @@
+{
+ "title": "28,800 Bath Toys Fell Into the Ocean (True Story)",
+ "slug": "floatees_1992",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: science / lucky accident (3D puzzle)",
+ "premise": "The 1992 Friendly Floatees spill: a storm in the North Pacific washed shipping containers off a cargo ship bound from Hong Kong to the US; one broke open and released 28,800 plastic bath toys (ducks, beavers, turtles, frogs) that drifted for years; first reached Alaska in 1992; oceanographers Ebbesmeyer and Ingraham tracked them to study ocean currents.",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/floatees_1992.py",
+ "reveals": "dancing_plague_1518",
+ "puzzle": {
+  "date": "2026-12-12",
+  "question": "So what happened to the toys?",
+  "options": [
+   "A) They all sank",
+   "B) They sailed for years",
+   "C) They went back home"
+  ],
+  "answer": "B",
+  "answer_text": "The toys drifted for years across the ocean; the first washed up in Alaska in 1992, and scientists tracked them to study ocean currents."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Friendly_Floatees_spill",
+  "https://www.npr.org/2003/07/08/1323675/rubber-ducks-make-cross-oceanic-voyage",
+  "https://foreignpolicy.com/2007/08/08/rubber-duckies-go-around-the-world-in-15-years/"
+ ],
+ "scenes": [
+  {
+   "say": "28,800 bath toys fell into the sea!",
+   "speak": "Twenty-eight thousand, eight hundred bath toys fell into the sea!",
+   "shot": "hook",
+   "mode": "hook",
+   "sfx": "boing",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "28,800 TOYS OVERBOARD",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "YESTERDAY: B) Built a stage",
+     "y": 0.2,
+     "at": 0.0,
+     "to": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Yellow ducks. Red beavers. Blue turtles. Green frogs.",
+   "shot": "four",
+   "mode": "four",
+   "sfx": "pop",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "DUCKS, BEAVERS...",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "They were made to float in bathtubs.",
+   "shot": "tub",
+   "mode": "tub",
+   "texts": [
+    {
+     "text": "BATH TOYS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "It was January 1992, in the Pacific Ocean.",
+   "speak": "It was January nineteen ninety-two, in the Pacific Ocean.",
+   "shot": "ocean",
+   "mode": "calm",
+   "texts": [
+    {
+     "text": "JANUARY 1992",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A cargo ship was heading from Hong Kong to the U.S.",
+   "speak": "A cargo ship was heading from Hong Kong to the United States.",
+   "shot": "ship",
+   "mode": "calm",
+   "texts": [
+    {
+     "text": "HONG KONG TO USA",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The toys were packed in a shipping container.",
+   "shot": "box",
+   "mode": "calm",
+   "hero": "box",
+   "texts": [
+    {
+     "text": "TOY CONTAINER",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Then a huge storm hit the North Pacific.",
+   "shot": "storm",
+   "mode": "storm",
+   "sfx": "whoosh",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "STORM!",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The storm washed containers into the sea.",
+   "shot": "fall",
+   "mode": "fall",
+   "sfx": "thud",
+   "sfx_at": 0.5,
+   "texts": [
+    {
+     "text": "CONTAINERS LOST",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "One container burst open.",
+   "shot": "open",
+   "mode": "open",
+   "sfx": "pop",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "IT BURST OPEN!",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Out floated 28,800 toys.",
+   "speak": "Out floated twenty-eight thousand, eight hundred toys.",
+   "shot": "spill",
+   "mode": "spill",
+   "sfx": "boing",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "28,800 TOYS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "They were near the International Date Line, far from any coast.",
+   "shot": "far",
+   "mode": "far",
+   "texts": [
+    {
+     "text": "DATE LINE",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Where would the waves take them?",
+   "shot": "wonder",
+   "mode": "wonder",
+   "qmark": true,
+   "texts": [
+    {
+     "text": "WHERE?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So what happened to the toys?",
+   "shot": "question",
+   "mode": "question",
+   "qmark": true,
+   "sfx": "chime",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "WHAT HAPPENED?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: they all sank. B: they sailed for years. C: they went back home. Answer tomorrow!",
+   "shot": "options",
+   "mode": "options",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHAT HAPPENED?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) They all sank",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) Sailed for years",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) Went back home",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ]
+  }
+ ]
+}
