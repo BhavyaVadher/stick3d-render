@@ -7,7 +7,7 @@ bg, sun = world(sky=(0.5, 0.72, 0.95), strength=0.9, sun=3.0, sun_rot=(50, 0, -2
 sea((0.08, 0.33, 0.52))
 rnd = random.Random(21)
 HY = 100.0          # hero area (open sea, nothing else near)
-TUB = (0.0, 300.0)  # bathroom set
+TUB = (1000.0, 300.0)  # bathroom set
 
 CALM = ((0.5, 0.72, 0.95), 0.9, 3.0); STORM = ((0.3, 0.34, 0.4), 0.5, 1.0)
 def atmo(mode):
@@ -66,10 +66,10 @@ def pose(o, f, loc, rot=(0, 0, 0)):
     o.location = loc; o.rotation_euler = rot; key(o, f, "location", "rotation_euler")
 
 # ---------------------------------------------------------------- bathroom (scene 2)
-tile = col((0.85, 0.92, 0.95), 0.4)
-cube((16, 12, 0.2), (TUB[0], TUB[1], 0.0), tile); cube((16, 0.4, 9), (TUB[0], TUB[1] + 6, 4.5), col((0.7, 0.85, 0.9), 0.6))
+tile = col((0.62, 0.74, 0.8), 0.5)
+cube((16, 12, 0.2), (TUB[0], TUB[1], 0.0), tile); cube((16, 0.4, 9), (TUB[0], TUB[1] + 6, 4.5), col((0.5, 0.68, 0.78), 0.7))
 tub = empty("tub", (TUB[0], TUB[1], 0.1))
-cube((3.8, 2.3, 1.3), (0, 0, 0.75), WHT, tub); cube((3.4, 1.9, 0.1), (0, 0, 1.42), col((0.45, 0.75, 0.92), 0.1), tub)
+cube((3.8, 2.3, 1.3), (0, 0, 0.75), col((0.88, 0.88, 0.9), 0.5), tub); cube((3.4, 1.9, 0.1), (0, 0, 1.42), col((0.45, 0.75, 0.92), 0.1), tub)
 for sx_ in (-1.4, 1.4):
     for sy_ in (-0.8, 0.8): sph(0.2, (sx_, sy_, 0.1), col((0.8, 0.7, 0.3), 0.3), tub, seg=10)
 for bx, by, br in ((-1.1, 0.4, 0.17), (-0.7, 0.6, 0.12), (1.1, -0.3, 0.15), (1.3, 0.3, 0.1)): sph(br, (bx, by, 1.5), col((0.97, 0.99, 1), 0.2), tub, seg=10)
@@ -110,15 +110,12 @@ def door(a0, a1, f_mid=None):
     for f, a in ((S.f0, a0), (S.f1, a1)) + (((f_mid[0], f_mid[1]),) if f_mid else ()):
         TCD.rotation_euler = (0, 0, R(a)); key(TCD, f, "rotation_euler")
 
-# swells (white-blue humps behind the ship) and rain
-swm = col((0.45, 0.7, 0.82), 0.3)
-for k in range(16): sph(1.0, (rnd.uniform(-50, 70), rnd.uniform(10, 45), 0.0), swm, scale=(rnd.uniform(5, 9), rnd.uniform(2, 3), rnd.uniform(0.7, 1.2)), seg=12)
 RAIN = []
 rm = col((0.85, 0.9, 0.95), 0.5, emit=0.3)
 for k in range(45):
     o = cyl(0.025, 2.4, HIDE, rm, rot=(R(8), 0, 0), v=6); o.name = "rain%d" % k; o.visible_shadow = False; RAIN.append((o, rnd.uniform(-35, 45), rnd.uniform(-22, -3), rnd.uniform(8, 20)))
 glow = col((0.95, 0.45, 0.05), 0.4, emit=0.8)
-qm = text("?", (0, HY, 3), 2.0, glow); qm.visible_shadow = False; show(qm, 1, False)
+qm = text("?", (0, HY, 3), 1.3, glow); qm.visible_shadow = False; show(qm, 1, False)
 
 # container floating positions
 T7E = starts[7] + durs[7]
@@ -137,12 +134,12 @@ CY10 = PY - 6.0
 PTS10 = [(PX + (p[0] - PX) * 1.7, CY10 + (p[1] - CY10) * 1.7) for p in PTS]
 
 SHOTS = {
- "hook":     ((0.5, HY - 3.7, 1.5), (0, HY, 0.55), (0.1, HY - 3.1, 1.4), (0, HY, 0.6)),
- "four":     ((0, HY - 6.5, 3.6), (0, HY + 2.0, 0.2), (0, HY - 5.9, 3.4), (0, HY + 2.0, 0.3)),
- "tub":      ((0.0, TUB[1] - 5.8, 3.6), (0, TUB[1], 0.9), (0, TUB[1] - 5.0, 3.3), (0, TUB[1], 0.95)),
- "wonder":   ((-2.4, HY - 4.6, 1.8), (0, HY, 0.4), (2.2, HY - 4.2, 1.8), (0, HY, 0.5)),
- "question": ((0, HY - 8.0, 3.0), (0, HY + 0.5, 0.3), (0, HY - 7.4, 2.8), (0, HY + 0.5, 0.4)),
- "options":  ((0, HY - 11.0, 3.2), (0, HY, 2.4), (0, HY - 10.2, 3.0), (0, HY, 2.4)),
+ "hook":     ((0.5, HY - 4.0, 1.5), (0, HY, 0.75), (0.1, HY - 3.4, 1.4), (0, HY, 0.8)),
+ "four":     ((0, HY - 6.0, 4.8), (0, HY + 2.2, 0.2), (0, HY - 5.4, 4.5), (0, HY + 2.2, 0.3)),
+ "tub":      ((TUB[0], TUB[1] - 6.4, 3.6), (TUB[0], TUB[1], 0.9), (TUB[0], TUB[1] - 5.6, 3.3), (TUB[0], TUB[1], 0.95)),
+ "wonder":   ((-2.4, HY - 4.8, 1.8), (0, HY, 0.9), (2.2, HY - 4.4, 1.8), (0, HY, 0.95)),
+ "question": ((0, HY - 8.8, 3.0), (0, HY + 0.5, 0.3), (0, HY - 8.2, 2.8), (0, HY + 0.5, 0.4)),
+ "options":  ((0, HY - 11.8, 3.2), (0, HY, 2.4), (0, HY - 11.0, 3.0), (0, HY, 2.4)),
 }
 
 for i, s in each_scene():
@@ -151,9 +148,9 @@ for i, s in each_scene():
     sx0, sx1 = SHIPX(T0), SHIPX(T1)
     ship_vis = i in (3, 4, 5, 6, 7)
     # ---- camera
-    if sh == "ocean":   SHOTS["ocean"] = ((sx0 + 2, -64, 10), (sx0, 0, 3.2), (sx1 + 6, -60, 9), (sx1, 0, 3.2))
-    if sh == "ship":    SHOTS["ship"] = ((sx0 - 12, -37, 7.5), (sx0 + 5, 0, 4.0), (sx1 - 7, -34, 7), (sx1 + 6, 0, 4.0))
-    if sh == "box":     SHOTS["box"] = ((sx0 + 5.5, -10.5, 4.8), (sx0 + 6, -2.5, 2.9), (sx1 + 6.5, -9.4, 4.6), (sx1 + 6, -2.5, 2.9))
+    if sh == "ocean":   SHOTS["ocean"] = ((sx0 + 2, -54, 9), (sx0, 0, 4.2), (sx1 + 5, -50, 8), (sx1, 0, 4.2))
+    if sh == "ship":    SHOTS["ship"] = ((sx0 - 14, -46, 8), (sx0 + 2, 0, 4.0), (sx1 - 9, -42, 7.5), (sx1 + 3, 0, 4.0))
+    if sh == "box":     SHOTS["box"] = ((sx0 + 5.5, -14.5, 5.0), (sx0 + 6, -2.5, 2.7), (sx1 + 6.5, -13.2, 4.8), (sx1 + 6, -2.5, 2.7))
     if sh == "storm":   SHOTS["storm"] = ((sx0 - 5, -31, 5.5), (sx0 + 3, 0, 5.0), (sx1, -27, 6.0), (sx1 + 3, 0, 5.0))
     if sh == "fall":    SHOTS["fall"] = ((sx0 + 2, -27, 6.0), (sx0 + 4, -3, 2.5), (sx1 + 3, -23, 5.0), (sx1 + 5, -5, 1.2))
     if sh == "open":    SHOTS["open"] = ((PX + 0.4, PY - 11, 2.0), (PX, PY, 0.1), (PX + 0.1, PY - 8.4, 1.8), (PX, PY, 0.0))
@@ -190,17 +187,17 @@ for i, s in each_scene():
     # ---- toys
     plan = {}
     if i == 0:
-        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.5), SW[1]: ((-3.4, HY + 3.4, -0.1), 0.3, 1.2), SW[2]: ((3.6, HY + 4.2, -0.1), -0.3, 1.2)}
+        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.4), SW[1]: ((-2.4, HY + 5.5, -0.1), 0.3, 1.3), SW[2]: ((2.6, HY + 6.5, -0.1), -0.3, 1.3)}
     if i == 1:
-        plan = {H_DUCK: ((-1.5, HY, -0.1), 0.0, 1.3), H_BEAV: ((1.5, HY, -0.1), 0.0, 1.3), H_TURT: ((-1.5, HY + 3.4, -0.1), 0.0, 1.3), H_FROG: ((1.5, HY + 3.4, -0.1), 0.0, 1.3)}
+        plan = {H_DUCK: ((-1.9, HY, -0.1), 0.0, 1.3), H_BEAV: ((1.9, HY, -0.1), 0.0, 1.3), H_TURT: ((-1.9, HY + 4.6, -0.1), 0.0, 1.3), H_FROG: ((1.9, HY + 4.6, -0.1), 0.0, 1.3)}
     if i == 2:
         plan = {H_DUCK: ((TUB[0], TUB[1], 1.35), 0.0, 1.2)}
     if i == 11:
-        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.5)}
+        plan = {H_DUCK: ((0, HY, -0.1), 0.0, 1.3)}
     if i == 12:
-        plan = {H_DUCK: ((0, HY - 0.5, -0.1), 0.0, 1.3), H_BEAV: ((-2.5, HY + 1.8, -0.1), 0.3, 1.3), H_TURT: ((2.5, HY + 1.8, -0.1), -0.3, 1.3), H_FROG: ((0, HY + 3.8, -0.1), 0.0, 1.3)}
+        plan = {H_DUCK: ((0, HY - 0.5, -0.1), 0.0, 1.3), H_BEAV: ((-2.2, HY + 1.8, -0.1), 0.3, 1.3), H_TURT: ((2.2, HY + 1.8, -0.1), -0.3, 1.3)}
     if i == 13:
-        plan = {H_DUCK: ((-3.3, HY, -0.1), 0.0, 1.0), H_BEAV: ((-1.1, HY, -0.1), 0.0, 1.0), H_TURT: ((1.1, HY, -0.1), 0.0, 1.0), H_FROG: ((3.3, HY, -0.1), 0.0, 1.0)}
+        plan = {H_DUCK: ((-3.3, HY, -0.1), 0.0, 1.2), H_BEAV: ((-1.1, HY, -0.1), 0.0, 1.2), H_TURT: ((1.1, HY, -0.1), 0.0, 1.2), H_FROG: ((3.3, HY, -0.1), 0.0, 1.2)}
     for k, t in enumerate(ALLTOYS):
         if t in plan: xyz, rz, sc_ = plan[t]; hero(t, xyz, rz, sc_, 0.0 if i == 2 else 0.1, k)
         elif i in (8, 9, 10) and t in SW:
@@ -209,15 +206,15 @@ for i, s in each_scene():
                 if k2 < 8: place(t, S.f0, inside(k2), 0.1 * k2); place(t, S.f1, inside(k2), 0.1 * k2)
                 else: hide(t)
             elif i == 9:
-                d = 0.03 + 0.5 * (k2 / (NSW - 1)); lx, ly = SLOTS[k2]; mouth = (PX - ly, PY - 3.6, -0.1); fx, fy = PTS[k2]
+                d = 0.02 + 0.32 * (k2 / (NSW - 1)); lx, ly = SLOTS[k2]; mouth = (PX - ly, PY - 3.6, -0.1); fx, fy = PTS[k2]
                 rzk = 0.1 * (k2 % 8)
-                for u, p in ((0, inside(k2)), (d, inside(k2)), (d + 0.2, mouth), (1.0, (fx, fy, -0.1))): place(t, S.f0 + int(u * (S.n - 1)), p, rzk)
+                for u, p in ((0, inside(k2)), (d, inside(k2)), (d + 0.14, mouth), (0.88, (fx, fy, -0.1)), (1.0, (fx, fy, -0.1))): place(t, S.f0 + int(u * (S.n - 1)), p, rzk)
             else:
                 fx, fy = PTS[k2]; gx, gy = PTS10[k2]; place(t, S.f0, (fx, fy, -0.1), 0.1 * (k2 % 8)); place(t, S.f1, (gx, gy, -0.1), 0.1 * (k2 % 8) + 0.3)
         else: hide(t)
     # ---- "?" mark
     if i in (11, 12):
-        loc = (0, HY + 0.6, 3.2) if i == 11 else (0, HY + 1.5, 2.3)
+        loc = (0, HY + 0.6, 2.0) if i == 11 else (0, HY + 1.5, 2.3)
         qm.location = loc; key(qm, S.f0, "location"); key(qm, S.f1, "location"); show(qm, S.f0, True)
     else: show(qm, S.f0, False)
 finish(linear=("ship", "tc", "boxa", "toy", "rain"))
