@@ -1,0 +1,2 @@
+SPOT DONE one bird in the sky
+SPOT OK [{"area": 384, "box": [272, 177, 308, 196]}]
