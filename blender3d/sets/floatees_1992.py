@@ -119,7 +119,7 @@ qm = text("?", (0, HY, 3), 1.3, glow); qm.visible_shadow = False; show(qm, 1, Fa
 
 # container floating positions
 T7E = starts[7] + durs[7]
-PX, PY = SHIPX(T7E) + 6.0, -8.0
+PX, PY = SHIPX(T7E) + 9.0, -10.0
 # inside slots (local lx along the container, ly across), first 8 are the visible front rows
 SLOTS = [(lx, ly) for lx in (-1.9, -0.6, 0.7, 2.0) for ly in (-0.6, 0.6)]
 for k in range(NSW - 8): SLOTS.append((rnd.uniform(-2.0, 2.0), rnd.uniform(-0.7, 0.7)))
@@ -152,11 +152,11 @@ for i, s in each_scene():
     ship_vis = i in (3, 4, 5, 6, 7)
     # ---- camera
     if sh == "ocean":   SHOTS["ocean"] = ((sx0 + 2, -54, 9), (sx0, 0, 4.2), (sx1 + 5, -50, 8), (sx1, 0, 4.2))
-    if sh == "ship":    SHOTS["ship"] = ((sx0 - 14, -46, 8), (sx0 + 2, 0, 4.0), (sx1 - 9, -42, 7.5), (sx1 + 3, 0, 4.0))
+    if sh == "ship":    SHOTS["ship"] = ((sx0 + 1, -56, 5.5), (sx0 + 1, 0, 4.2), (sx1 + 1, -53, 5.0), (sx1 + 1, 0, 4.2))
     if sh == "box":     SHOTS["box"] = ((sx0 + 5.5, -14.5, 5.0), (sx0 + 6, -2.5, 2.7), (sx1 + 6.5, -13.2, 4.8), (sx1 + 6, -2.5, 2.7))
     if sh == "storm":   SHOTS["storm"] = ((sx0 - 5, -31, 5.5), (sx0 + 3, 0, 5.0), (sx1, -27, 6.0), (sx1 + 3, 0, 5.0))
-    if sh == "fall":    SHOTS["fall"] = ((sx0 + 1, -27, 6.0), (sx0 + 3, -3, 2.5), (sx1 + 1.5, -23, 5.0), (sx1 + 3, -5, 1.2))
-    if sh == "open":    SHOTS["open"] = ((PX - 0.2, PY - 9.5, 1.6), (PX, PY, 0.2), (PX - 0.1, PY - 7.4, 1.5), (PX, PY, 0.1))
+    if sh == "fall":    SHOTS["fall"] = ((sx0 + 3, -33, 6.0), (sx0 + 4, -3, 2.5), (sx1 + 4, -30, 5.5), (sx1 + 5, -7, 1.0))
+    if sh == "open":    SHOTS["open"] = ((PX - 1.4, PY - 14.5, 2.0), (PX - 1.2, PY, 0.5), (PX - 1.3, PY - 12.0, 1.9), (PX - 1.2, PY, 0.4))
     if sh == "spill":   SHOTS["spill"] = ((PX - 0.5, PY - 17, 5.5), (PX, PY - 5.5, 0), (PX + 0.5, PY - 35, 11.0), (PX, PY - 8, 0))
     if sh == "far":     SHOTS["far"] = ((PX, PY - 36, 15), (PX, PY - 10, 0), (PX, PY - 42, 17.5), (PX, PY - 10, 0))
     shot(sh, SHOTS)
@@ -168,11 +168,11 @@ for i, s in each_scene():
                 pose(o, S.f0, (sx0 + dx, -2.5, Z1)); pose(o, S.f1, (sx1 + dx, -2.5, Z1))
             door(0, 0)
         else:   # containers slide off and fall into the sea
-            def fall(o, dx, ks, end_tilt):
+            def fall(o, dx, ks, dxe):
                 for u, y, z, tl in ks:
-                    f = S.f0 + int(u * (S.n - 1)); sxx = SHIPX(T0 + u * durs[i]); pose(o, f, (sxx + dx, y, z), (R(tl), 0, 0))
-            fall(BOXA, 0.5, ((0, -2.5, Z1, 0), (0.3, -5.6, Z1, 0), (0.75, -8.5, 0.5, -14), (1.0, -8.5, 0.55, -10)), 0)
-            fall(TC, 6.0, ((0, -2.5, Z1, 0), (0.35, -2.5, Z1, 0), (0.62, -5.6, Z1, 0), (1.0, -8.0, 0.5, -12)), 0)
+                    f = S.f0 + int(u * (S.n - 1)); sxx = SHIPX(T0 + u * durs[i]); pose(o, f, (sxx + dx + (dxe - dx) * max(0.0, (u - 0.3) / 0.7), y, z), (R(tl), 0, 0))
+            fall(BOXA, 0.5, ((0, -2.5, Z1, 0), (0.3, -5.6, Z1, 0), (0.75, -10.0, 0.5, -14), (1.0, -11.0, 0.55, -10)), -3.0)
+            fall(TC, 6.0, ((0, -2.5, Z1, 0), (0.35, -2.5, Z1, 0), (0.62, -5.6, Z1, 0), (1.0, -10.0, 0.5, -12)), 9.0)
             door(0, 0)
     else:
         hide(ship, BOXA)
