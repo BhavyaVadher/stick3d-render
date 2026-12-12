@@ -1,0 +1,28 @@
+{
+ "label": "a crow on the scarecrow",
+ "kind": "appeared",
+ "pick": 14,
+ "n_candidates": 18,
+ "all": [
+  "one bird in the sky",
+  "one bird in the sky",
+  "the small loft window on the barn",
+  "the windmill blades are turned",
+  "one fence post",
+  "a black spot on a cow",
+  "the bell on a cow",
+  "one sheep's face colour",
+  "the red comb on a hen",
+  "a hen's beak colour",
+  "the exhaust pipe on the tractor",
+  "a tractor headlight",
+  "the centre of one sunflower",
+  "the scarecrow's hat",
+  "a crow on the scarecrow",
+  "a shirt button on one person",
+  "the dog's collar colour",
+  "the dog's tail"
+ ],
+ "seed": 7184,
+ "theme": "farm"
+}

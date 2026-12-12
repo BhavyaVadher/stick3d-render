@@ -1,0 +1,2 @@
+SPOT DONE a crow on the scarecrow
+SPOT OK [{"area": 1052, "box": [277, 379, 315, 445]}]
