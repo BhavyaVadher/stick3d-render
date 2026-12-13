@@ -1,2 +1,2 @@
-SPOT DONE one of the owl's eyes
-SPOT FAIL [{"area": 496, "box": [9, 404, 35, 430]}] | touches the border
+SPOT DONE a marshmallow on a stick
+SPOT OK [{"area": 936, "box": [374, 431, 435, 552]}]
