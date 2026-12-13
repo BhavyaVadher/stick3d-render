@@ -1,0 +1,2 @@
+SPOT DONE a rung on the slide ladder
+SPOT OK [{"area": 629, "box": [715, 404, 762, 418]}]
