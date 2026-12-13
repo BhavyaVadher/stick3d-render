@@ -1,0 +1,251 @@
+{
+ "title": "A Sheep, a Duck and a Rooster Flew Before Any Human (True Story)",
+ "slug": "first_flyers_1783",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: inventions / animals (3D puzzle)",
+ "premise": "19 Sep 1783, Versailles: the Montgolfier brothers launch a hot-air balloon carrying a sheep, a duck and a rooster, watched by King Louis XVI; about 8 minutes aloft, about 3 km away; all three survived; first human free flight followed on 21 Nov 1783.",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/first_flyers_1783.py",
+ "reveals": "dancing_plague_1518",
+ "puzzle": {
+  "date": "2026-12-13",
+  "question": "So what happened to the animals?",
+  "options": [
+   "A) They landed safely",
+   "B) It flew to England",
+   "C) The balloon caught fire"
+  ],
+  "answer": "A",
+  "answer_text": "The balloon came down gently after about eight minutes, roughly three kilometers away, and the sheep, the duck and the rooster all survived; the first humans flew free about two months later."
+ },
+ "sources": [
+  "https://www.guinnessworldrecords.com/world-records/first-living-creatures-to-take-flight-in-a-man-made-craft",
+  "https://www.space.com/16595-montgolfiers-first-balloon-flight.html",
+  "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight",
+  "https://www.metmuseum.org/art/collection/search/361968"
+ ],
+ "scenes": [
+  {
+   "say": "A sheep, a duck and a rooster flew before any human.",
+   "shot": "hook",
+   "bal": "ground",
+   "loc": "field",
+   "sfx": "boing",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "A SHEEP, A DUCK, A ROOSTER",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "YESTERDAY: B) Built a stage",
+     "y": 0.2,
+     "at": 0.0,
+     "to": 1.0
+    }
+   ]
+  },
+  {
+   "say": "It happened in France, in September 1783.",
+   "speak": "It happened in France, in September seventeen eighty-three.",
+   "shot": "wide",
+   "bal": "ground",
+   "who": "walk",
+   "texts": [
+    {
+     "text": "FRANCE, 1783",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The Montgolfier brothers had built a hot-air balloon.",
+   "speak": "The Mont-gol-fyay brothers had built a hot-air balloon.",
+   "shot": "bros",
+   "bal": "ground",
+   "who": "bros",
+   "pa": "point",
+   "pb": "wave",
+   "texts": [
+    {
+     "text": "HOT-AIR BALLOON",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Nobody had ever flown in a balloon, so they tested it first.",
+   "shot": "think",
+   "bal": "ground",
+   "who": "bros",
+   "pa": "think",
+   "pb": "no",
+   "texts": [
+    {
+     "text": "IS IT SAFE?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "They picked a sheep, a duck and a rooster.",
+   "shot": "cage",
+   "bal": "ground",
+   "who": "none",
+   "hops": true,
+   "sfx": "pop",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "3 TEST PASSENGERS",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "They put them in a basket under the balloon.",
+   "shot": "basket",
+   "bal": "ground",
+   "who": "one",
+   "pa": "hold",
+   "texts": [
+    {
+     "text": "A WICKER BASKET",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "King Louis the Sixteenth and a huge crowd came to watch.",
+   "speak": "King Louis the Sixteenth and a huge crowd came to watch.",
+   "shot": "king",
+   "bal": "ground",
+   "who": "king",
+   "sfx": "chime",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "KING LOUIS XVI",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Then the balloon rose into the sky.",
+   "shot": "rise",
+   "bal": "rise",
+   "who": "none",
+   "sfx": "whoosh",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "LIFT OFF!",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "It flew for about eight minutes.",
+   "shot": "fly1",
+   "bal": "fly1",
+   "who": "none",
+   "texts": [
+    {
+     "text": "ABOUT 8 MINUTES",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "It drifted about three kilometers away.",
+   "shot": "fly2",
+   "bal": "fly2",
+   "who": "none",
+   "texts": [
+    {
+     "text": "ABOUT 3 KM",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Then the balloon began to come down.",
+   "shot": "down",
+   "bal": "down",
+   "who": "none",
+   "texts": [
+    {
+     "text": "COMING DOWN...",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So what happened to the animals?",
+   "shot": "q",
+   "bal": "low",
+   "who": "none",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHAT HAPPENED?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: they landed safely. B: it flew to England. C: it caught fire. Answer tomorrow!",
+   "shot": "opts",
+   "bal": "low",
+   "who": "none",
+   "sfx": "chime",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "WHAT HAPPENED?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) Landed safely",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) Flew to England",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) It caught fire",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ]
+  }
+ ]
+}
