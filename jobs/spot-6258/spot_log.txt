@@ -1,0 +1,2 @@
+SPOT DONE one duck's beak colour
+SPOT OK [{"area": 171, "box": [509, 467, 525, 482]}]
