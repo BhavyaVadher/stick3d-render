@@ -1,0 +1,2 @@
+SPOT DONE one lantern is off
+SPOT FAIL [{"area": 169, "box": [182, 370, 194, 394]}, {"area": 9378, "box": [275, 388, 763, 587]}, {"area": 85, "box": [13, 411, 25, 423]}, {"area": 85, "box": [864, 474, 876, 486]}] | 4 regions (need exactly 1); area 9378 outside 60..6000; touches the border
