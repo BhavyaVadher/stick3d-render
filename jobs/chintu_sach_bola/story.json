@@ -67,7 +67,6 @@
     "p"
    ],
    "pp": "angry",
-   "pp2": "shock",
    "texts": [
     {
      "text": "BLACKMAIL!",
@@ -85,7 +84,7 @@
     "p",
     "c"
    ],
-   "pp": "sad",
+   "pp": "hold",
    "pc": "cheer",
    "choc": "give"
   },
@@ -97,7 +96,7 @@
    "show": [
     "c"
    ],
-   "pc": "cheer",
+   "pc": "brave",
    "sfx": "win",
    "sfx_at": 0.0
   },
@@ -120,7 +119,7 @@
    "show": [
     "c"
    ],
-   "pc": "cheer",
+   "pc": "brave",
    "pc2": "point"
   },
   {
@@ -131,7 +130,7 @@
    "show": [
     "m"
    ],
-   "pm": "angry",
+   "pm": "point",
    "pm2": "angry"
   },
   {
@@ -142,8 +141,7 @@
    "show": [
     "p"
    ],
-   "pp": "scared",
-   "pp2": "angry"
+   "pp": "angry"
   },
   {
    "say": "Par maine toh sirf sach bola!",
@@ -154,7 +152,7 @@
     "c"
    ],
    "pc": "stand",
-   "pc2": "cheer",
+   "pc2": "brave",
    "texts": [
     {
      "text": "SIRF SACH BOLA!",
@@ -175,10 +173,9 @@
     "c",
     "m"
    ],
-   "pp": "scared",
-   "pc": "shock",
-   "pm": "angry",
-   "pm2": "point"
+   "pp": "sad",
+   "pc": "stand",
+   "pm": "point"
   },
   {
    "say": "Tag karo us dost ko jo sach bol deta hai!",
@@ -188,7 +185,7 @@
    "show": [
     "c"
    ],
-   "pc": "cheer",
+   "pc": "wave",
    "texts": [
     {
      "text": "TAG KARO US DOST KO",

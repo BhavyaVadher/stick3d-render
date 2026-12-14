@@ -62,7 +62,7 @@ for i, s in each_scene():
         put_person(d, xy, face, pose, scale=sz)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
     # table: hidden in Mummy's close-up (camera is in the room)
-    if sh == "cu_m": hide(table)
+    if sh in ("cu_m", "three"): hide(table)
     else: place(table, S.f0, (0, 0.4, 0)); place(table, S.f1, (0, 0.4, 0))
     # the chocolate: on the table from the start, slides to Chintu when Pappu gives it, then it is eaten
     if i <= 3 or s.get("choc"):
