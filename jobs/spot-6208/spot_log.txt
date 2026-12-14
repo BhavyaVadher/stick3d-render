@@ -1,0 +1,2 @@
+SPOT DONE one pumpkin in the front crate
+SPOT OK [{"area": 3084, "box": [596, 621, 658, 681]}]
