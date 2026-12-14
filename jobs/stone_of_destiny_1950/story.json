@@ -1,0 +1,280 @@
+{
+ "title": "Four Students Took a 150 kg Stone From Westminster Abbey (True Story)",
+ "slug": "stone_of_destiny_1950",
+ "format_kind": "true_story_3d_puzzle",
+ "lesson": "true story: heist / odd history (3D puzzle)",
+ "premise": "Christmas Day 1950: four Glasgow University students removed the Stone of Scone (Stone of Destiny, ~150 kg, in England since 1296) from Westminster Abbey; it broke in two; repaired in Glasgow; it reappeared on 11 April 1951 at Arbroath Abbey in Scotland.",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "tail": 0.2,
+ "min_scene": 1.6,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/stone_of_destiny_1950.py",
+ "reveals": "first_flyers_1783",
+ "puzzle": {
+  "date": "2026-12-14",
+  "question": "So where did the stone turn up?",
+  "options": [
+   "A) In a river",
+   "B) Arbroath Abbey",
+   "C) On a ship"
+  ],
+  "answer": "B",
+  "answer_text": "It turned up on 11 April 1951 at Arbroath Abbey in Scotland, left on the high altar draped in a Scottish flag."
+ },
+ "sources": [
+  "https://www.historicenvironment.scot/about-us/news/20-facts-revealed-about-the-stone-of-destiny",
+  "https://www.gla.ac.uk/explore/avenue/ourpast/thedaringcaptureofthestoneofdestiny",
+  "https://www.nationalgeographic.com/history/article/stone-of-destiny-fragments",
+  "https://www.scotsman.com/arts-and-culture/day-1951-stone-destiny-1507651"
+ ],
+ "scenes": [
+  {
+   "say": "Four students took a 150-kilo stone from Westminster Abbey.",
+   "speak": "Four students took a one hundred fifty kilo stone from Westminster Abbey.",
+   "shot": "hook",
+   "loc": "abbey",
+   "lay": "hook",
+   "stone": "floor",
+   "sfx": "whoosh",
+   "sfx_at": 0.05,
+   "texts": [
+    {
+     "text": "THEY TOOK THE STONE",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "YESTERDAY: A) Landed safely",
+     "y": 0.2,
+     "at": 0.0,
+     "to": 1.0
+    }
+   ]
+  },
+  {
+   "say": "It was the early hours of Christmas Day, 1950.",
+   "speak": "It was the early hours of Christmas Day, nineteen fifty.",
+   "shot": "street",
+   "loc": "street",
+   "lay": "walk",
+   "stone": "none",
+   "texts": [
+    {
+     "text": "25 DEC 1950",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The stone had sat in the abbey since 1296.",
+   "speak": "The stone had sat in the abbey since twelve ninety-six.",
+   "shot": "chair",
+   "loc": "abbey",
+   "lay": "none",
+   "stone": "chair",
+   "texts": [
+    {
+     "text": "THERE SINCE 1296",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Four Glasgow students wanted it back in Scotland.",
+   "shot": "four",
+   "loc": "street",
+   "lay": "four",
+   "stone": "none",
+   "sfx": "chime",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "4 STUDENTS",
+     "y": 0.11,
+     "at": 0.05
+    },
+    {
+     "text": "FROM GLASGOW",
+     "y": 0.2,
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "say": "They sneaked into the abbey.",
+   "shot": "sneak",
+   "loc": "abbey",
+   "lay": "sneak",
+   "stone": "chair",
+   "texts": [
+    {
+     "text": "INSIDE THE ABBEY",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The stone weighed about 150 kilos.",
+   "speak": "The stone weighed about one hundred fifty kilos.",
+   "shot": "lift",
+   "loc": "abbey",
+   "lay": "lift",
+   "stone": "floor",
+   "texts": [
+    {
+     "text": "ABOUT 150 KG",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "It slipped and cracked in two!",
+   "shot": "crack",
+   "loc": "abbey",
+   "lay": "crack",
+   "stone": "crack",
+   "sfx": "thud",
+   "sfx_at": 0.35,
+   "texts": [
+    {
+     "text": "CRACK!",
+     "y": 0.11,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "They smuggled the pieces out of London.",
+   "shot": "car",
+   "loc": "street",
+   "lay": "car",
+   "stone": "none",
+   "sfx": "whoosh",
+   "sfx_at": 0.1,
+   "texts": [
+    {
+     "text": "ESCAPE!",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Police hunted for it everywhere.",
+   "shot": "police",
+   "loc": "street",
+   "lay": "police",
+   "stone": "none",
+   "texts": [
+    {
+     "text": "WHERE IS IT?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A stonemason fixed the crack in Glasgow.",
+   "shot": "bench",
+   "loc": "work",
+   "lay": "mason",
+   "stone": "bench",
+   "sfx": "rattle",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "FIXED IN GLASGOW",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "For months, nobody knew where it was.",
+   "shot": "empty",
+   "loc": "abbey",
+   "lay": "empty",
+   "stone": "none",
+   "sfx": "sad",
+   "sfx_at": 0.2,
+   "texts": [
+    {
+     "text": "MISSING",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Then, in April 1951, it turned up.",
+   "shot": "found",
+   "loc": "abbey",
+   "lay": "found",
+   "stone": "none",
+   "sfx": "pop",
+   "sfx_at": 0.3,
+   "texts": [
+    {
+     "text": "APRIL 1951",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "So where did the stone turn up?",
+   "shot": "q",
+   "loc": "field",
+   "lay": "think",
+   "stone": "pedestal",
+   "texts": [
+    {
+     "text": "WHERE DID IT TURN UP?",
+     "y": 0.11,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "say": "A: in a river. B: at an abbey in Scotland. C: on a ship to America. Answer tomorrow!",
+   "shot": "opts",
+   "loc": "field",
+   "lay": "think",
+   "stone": "pedestal",
+   "texts": [
+    {
+     "text": "WHERE DID IT TURN UP?",
+     "y": 0.11,
+     "at": 0.0
+    },
+    {
+     "text": "A) In a river",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "text": "B) Arbroath Abbey",
+     "y": 0.27,
+     "at": 0.35
+    },
+    {
+     "text": "C) On a ship",
+     "y": 0.34,
+     "at": 0.6
+    },
+    {
+     "text": "COMMENT A, B or C",
+     "y": 0.42,
+     "at": 0.75
+    }
+   ]
+  }
+ ]
+}
