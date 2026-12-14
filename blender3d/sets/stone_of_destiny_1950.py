@@ -40,15 +40,15 @@ for x in (-30, 30): cube((10, 8, 9), (ox + x, 20, 4.5), col((0.8, 0.6, 0.5), 0.9
 # ---- 3. stonemason workshop (x=200)
 ox = 200
 room(ox, w=14, d0=-16, d1=10, h=9, floor=col((0.5, 0.42, 0.34), 0.95), wall=col((0.72, 0.66, 0.58), 0.9))
-cube((7, 2.4, 0.3), (ox, 5, 2.4), wood)
-for dx in (-3, 3):
+cube((5, 2.4, 0.3), (ox, 5, 2.4), wood)
+for dx in (-2.2, 2.2):
     for dy in (-0.9, 0.9): cube((0.3, 0.3, 2.3), (ox + dx, 5 + dy, 1.15), wood)
-cube((3, 0.3, 3.2), (ox + 9, 9.6, 3.2), glass); cube((4, 0.3, 3.2), (ox - 2, 9.6, 5.2), glass); cube((5, 0.3, 0.3), (ox - 2, 9.55, 3.4), wood)
+cube((2.4, 0.3, 2.4), (ox + 3.2, 9.6, 5.4), glass); cube((2.8, 0.2, 0.25), (ox + 3.2, 9.5, 4.1), wood)
 for dx, c in ((-5, (0.55, 0.55, 0.57)), (5.2, (0.6, 0.5, 0.4))): cube((1.4, 1.2, 1.5), (ox + dx, 8, 0.75), col(c, 0.9))
 # ---- 4. neutral field (x=300): grass + pedestal with ? sign (does not show where the stone was found)
 ox = 300
 cyl(2.4, 1.6, (ox, 6, 0.8), grey, v=24)
-text("?", (ox, 5.4, 4.6), 3.6, col((0.85, 0.2, 0.15), 0.5, emit=0.6))
+text("?", (ox, 5.4, 3.6), 3.0, col((0.85, 0.2, 0.15), 0.5, emit=0.6))
 trees([(ox - 40, 70, 1.6), (ox + 45, 80, 1.7)])
 
 # ---- the stone: whole block (+ the two halves for the crack)
@@ -74,36 +74,36 @@ PEOPLE = [ian, gav, kay, alan, cop1, cop2, mason]
 def sh(loc, p0, t0, p1, t1):
     o = OX[loc]; return ((p0[0] + o, p0[1], p0[2]), (t0[0] + o, t0[1], t0[2]), (p1[0] + o, p1[1], p1[2]), (t1[0] + o, t1[1], t1[2]))
 SHOTS = {
- "hook":   sh("abbey", (0, -1.2, 1.9), (0, 4.0, 0.3), (0.5, -0.6, 1.9), (0, 4.0, 0.3)),
+ "hook":   sh("abbey", (0, -1.5, 1.9), (0, 4.0, 0.3), (0.4, -0.9, 1.9), (0, 4.0, 0.3)),
  "street": sh("street", (-1, -9, 2.6), (0, 2, 1.0), (0.5, -8, 2.6), (0, 2, 1.0)),
- "chair":  sh("abbey", (0.8, 5.0, 1.7), (0, 13, 0.9), (-0.5, 5.8, 1.7), (0, 13, 0.9)),
+ "chair":  sh("abbey", (0.8, 3.5, 1.7), (0, 13, 0.9), (-0.5, 4.3, 1.7), (0, 13, 0.9)),
  "four":   sh("street", (0, -10, 2.8), (0, 2, 0.8), (0, -9, 2.8), (0, 2, 0.8)),
- "sneak":  sh("abbey", (0, -4.5, 2.6), (0, 9, 1.0), (0, -3.5, 2.6), (0, 9, 1.0)),
- "lift":   sh("abbey", (0, -4.0, 2.4), (0, 4.5, 0.6), (0, -3.2, 2.4), (0, 4.5, 0.6)),
- "crack":  sh("abbey", (0, -4.0, 2.4), (0, 4.5, 0.6), (0, -3.2, 2.4), (0, 4.5, 0.6)),
- "car":    sh("street", (0, -12, 2.6), (0, -4, 0.9), (0, -11, 2.6), (0, -4, 0.9)),
- "police": sh("street", (0, -7.5, 2.6), (0, 1.5, 1.0), (0, -6.5, 2.6), (0, 1.5, 1.0)),
- "bench":  sh("work", (-1.5, -3.5, 3.4), (-1.5, 5, 1.2), (-1.5, -2.5, 3.3), (-1.5, 5, 1.2)),
+ "sneak":  sh("abbey", (0, -6.7, 2.6), (0, 9, 1.0), (0, -5.7, 2.6), (0, 9, 1.0)),
+ "lift":   sh("abbey", (0, -5.8, 2.6), (0, 4.5, 0.6), (0, -5.0, 2.6), (0, 4.5, 0.6)),
+ "crack":  sh("abbey", (0, -6.2, 2.6), (0, 4.5, 0.6), (0, -5.4, 2.6), (0, 4.5, 0.6)),
+ "car":    sh("street", (0, -18, 2.8), (0, -4, 1.0), (0, -17, 2.8), (0, -4, 1.0)),
+ "police": sh("street", (0, -8.5, 2.6), (0, 1.5, 1.0), (0, -7.5, 2.6), (0, 1.5, 1.0)),
+ "bench":  sh("work", (0, -5.5, 3.4), (0, 4, 1.4), (0, -4.5, 3.3), (0, 4, 1.4)),
  "empty":  sh("abbey", (0, -3.5, 2.8), (0, 9, 1.4), (0, -2.5, 2.8), (0, 9, 1.4)),
- "found":  sh("abbey", (0, -3.5, 2.8), (0, 9, 1.2), (0, -2.5, 2.8), (0, 9, 1.2)),
- "q":      sh("field", (0, -5.5, 2.6), (0, 4, 0.6), (0, -4.8, 2.6), (0, 4, 0.6)),
- "opts":   sh("field", (-0.5, -5.0, 2.7), (0, 4, 0.5), (0.5, -4.4, 2.7), (0, 4, 0.5)),
+ "found":  sh("abbey", (0, -4.8, 2.8), (0, 9, 1.2), (0, -3.8, 2.8), (0, 9, 1.2)),
+ "q":      sh("field", (0, -8.8, 2.8), (0, 4, 0.8), (0, -8.0, 2.8), (0, 4, 0.8)),
+ "opts":   sh("field", (-0.5, -8.4, 2.9), (0, 4, 0.8), (0.5, -7.6, 2.9), (0, 4, 0.8)),
 }
 D = lambda ox, lst: [(p, (x + ox, y), f, ps) for p, (x, y), f, ps in lst]
 def layout(lay, loc):
     o = OX[loc]
     L = {
-     "hook":   [(ian, (-2.1, 6.3), "-y", "hold"), (gav, (2.1, 6.3), "-y", "cheer")],
+     "hook":   [(ian, (-1.9, 6.5), "-y", "hold"), (gav, (1.9, 6.5), "-y", "cheer")],
      "walk":   [(ian, (-2.6, 4), "-y", "stand"), (gav, (0, 4.8), "-y", "stand"), (kay, (2.6, 4), "-y", "stand")],
      "four":   [(ian, (-3.75, 3), "-y", "wave"), (gav, (-1.25, 3), "-y", "point"), (kay, (1.25, 3), "-y", "cheer"), (alan, (3.75, 3), "-y", "brave")],
-     "sneak":  [(ian, (-2.4, 2), "+y", "scared"), (gav, (2.4, 2), "+y", "scared")],
+     "sneak":  [(ian, (-2.2, 2), "+y", "scared"), (gav, (2.2, 2), "+y", "scared")],
      "lift":   [(ian, (-2.5, 4.5), "-y", "shock"), (gav, (2.5, 4.5), "-y", "hold")],
-     "crack":  [(ian, (-3.0, 4.5), "-y", "shock"), (gav, (3.0, 4.5), "-y", "scared")],
+     "crack":  [(ian, (-2.8, 4.5), "-y", "shock"), (gav, (2.8, 4.5), "-y", "scared")],
      "police": [(cop1, (-2.4, 1.5), "-y", "point"), (cop2, (2.4, 1.5), "-y", "think")],
-     "mason":  [(mason, (-5.6, 5.0), "-y", "hold")],
+     "mason":  [(mason, (-2.3, 2.7), "-y", "hold")],
      "empty":  [(cop1, (-3.0, 7.5), "-y", "think")],
      "found":  [(cop1, (-3.0, 6.5), "-y", "shock"), (cop2, (3.0, 6.5), "-y", "point")],
-     "think":  [(ian, (-3.4, 2.5), "-y", "think"), (kay, (3.4, 2.5), "-y", "shock")],
+     "think":  [(ian, (-3.2, 2.5), "-y", "think"), (kay, (3.2, 2.5), "-y", "shock")],
     }.get(lay, [])
     return D(o, L)
 
@@ -131,7 +131,7 @@ for i, s in each_scene():
         place(halfA, S.f0, HIDE, 0); place(halfA, c - 1, HIDE, 0); place(halfA, c, (ox - 0.2, 4.5, 0.1), R(6)); place(halfA, S.f1, (ox - 0.9, 4.4, 0.1), R(14))
         place(halfB, S.f0, HIDE, 0); place(halfB, c - 1, HIDE, 0); place(halfB, c, (ox + 0.2, 4.5, 0.1), R(-6)); place(halfB, S.f1, (ox + 0.9, 4.4, 0.1), R(-14))
     # lorry
-    if lay == "car": move(lorry, S.f0, S.f1, (ox - 5, -4, 0), (ox + 5, -4, 0))
+    if lay == "car": move(lorry, S.f0, S.f1, (ox - 2.2, -4, 0), (ox + 2.2, -4, 0))
     else: hide(lorry)
     # question mark on field pedestal
     if loc == "field": pass
