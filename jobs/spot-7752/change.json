@@ -1,0 +1,31 @@
+{
+ "label": "the teddy bear's bow tie colour",
+ "kind": "colour",
+ "pick": 6,
+ "n_candidates": 21,
+ "all": [
+  "one paper shape on the wall",
+  "one paper shape on the wall",
+  "a star outside the window",
+  "one book colour on the shelf",
+  "one book on the shelf",
+  "one dot on the blanket",
+  "the teddy bear's bow tie colour",
+  "one teddy bear ear",
+  "the inner ring of the round rug",
+  "one toy block colour",
+  "the chimney on the toy train",
+  "one wheel colour on the toy train",
+  "a ball on the floor",
+  "the round window on the toy rocket",
+  "the band around the drum",
+  "the lamp is off",
+  "the toy box lid colour",
+  "one book in the pile on the floor",
+  "a shirt button on one person",
+  "the cat's tail",
+  "one cat ear"
+ ],
+ "seed": 7752,
+ "theme": "toyroom"
+}

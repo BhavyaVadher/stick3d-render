@@ -1,0 +1,2 @@
+SPOT DONE the teddy bear's bow tie colour
+SPOT OK [{"area": 596, "box": [842, 402, 875, 428]}]
