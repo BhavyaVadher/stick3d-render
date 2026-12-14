@@ -18,7 +18,7 @@
   {
    "say": "Bhaiya! Aap Mummy ki chocolate kha rahe ho!",
    "speak": "भैया! आप मम्मी की चॉकलेट खा रहे हो!",
-   "voice": "hm_psi",
+   "voice": "hf_beta",
    "shot": "cu_c",
    "show": [
     "c"
@@ -50,7 +50,7 @@
   {
    "say": "Ek chocolate mujhe do, warna bata dunga!",
    "speak": "एक चॉकलेट मुझे दो, वरना बता दूँगा!",
-   "voice": "hm_psi",
+   "voice": "hf_beta",
    "shot": "cu_c",
    "show": [
     "c"
@@ -91,7 +91,7 @@
   {
    "say": "Deal! Main kisi ko nahi bataunga!",
    "speak": "डील! मैं किसी को नहीं बताऊँगा!",
-   "voice": "hm_psi",
+   "voice": "hf_beta",
    "shot": "cu_c",
    "show": [
     "c"
@@ -114,7 +114,7 @@
   {
    "say": "Mummy! Bhaiya ne mujhe chocolate di!",
    "speak": "मम्मी! भैया ने मुझे चॉकलेट दी!",
-   "voice": "hm_psi",
+   "voice": "hf_beta",
    "shot": "cu_c",
    "show": [
     "c"
@@ -145,7 +145,7 @@
   {
    "say": "Par maine toh sirf sach bola!",
    "speak": "पर मैंने तो सिर्फ़ सच बोला!",
-   "voice": "hm_psi",
+   "voice": "hf_beta",
    "shot": "cu_c",
    "show": [
     "c"
@@ -179,7 +179,7 @@
   {
    "say": "Tag karo us dost ko jo sach bol deta hai!",
    "speak": "टैग करो उस दोस्त को जो सच बोल देता है!",
-   "voice": "hm_psi",
+   "voice": "hf_beta",
    "shot": "cu_c2",
    "show": [
     "c"
