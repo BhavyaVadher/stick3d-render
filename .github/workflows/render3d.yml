@@ -86,7 +86,7 @@ jobs:
           ./blender/blender -b -P $SCENE -- $J/story.json work --res 0.4 $ARGS --rcyc CPU --samples 8 > log.txt 2>&1 || true
           grep -E "Error|error:|Traceback|line [0-9]+|DONE" log.txt | grep -v Warning | tail -25 > $J/stills_log.txt || true
           tail -5 log.txt >> $J/stills_log.txt
-          rm -rf $J/stills; mkdir -p $J/stills; cp work/stills/*.png $J/stills/ 2>/dev/null || true
+          rm -rf $J/stills; mkdir -p $J/stills; cp work/stills/*.png work/stills/framing.txt $J/stills/ 2>/dev/null || true
           git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
           git add -A $J/stills $J/stills_log.txt && git commit -m "[stills] ${{ needs.plan.outputs.slug }}" && git push origin HEAD:${GITHUB_REF_NAME}
   render:

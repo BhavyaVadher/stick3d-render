@@ -9,6 +9,9 @@
       shot(s["shot"], SHOTS)               # keys the camera (a list = several shots in one scene)
       put_person(bob, (0, 0), "-y", "wave") or hide(bob)
   finish(linear=("bob", "car"))            # interpolation fix + renders (stills / --range / full)
+  KEY_OBJECTS.append(stone)                # optional: also check that key props are not cut off
+Stills mode also writes stills/framing.txt: an automatic check of every visible person (cut by an edge, face in the
+caption zone, overlapping) - fix every " BAD " line before asking the visual reviewer.
 
 Command line (same for every set):
   blender -b -P blender3d/sets/<slug>.py -- stories/true/<slug>.json out/3d_<slug> [--res 0.75] [--range A B]
@@ -21,6 +24,8 @@ from mathutils import Matrix, Vector
 
 R = math.radians
 HIDE = (0, 0, -60)
+PEOPLE = []          # every person(...) - used by the automatic framing check in stills mode
+KEY_OBJECTS = []     # set scripts may append important props (objects) to check them too
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 story = json.load(open(argv[0])); out = argv[1]
 stills = [tuple(float(x) for x in a.split(",")) for i, a in enumerate(argv) if i > 0 and argv[i - 1] == "--still"]
@@ -253,7 +258,9 @@ def person(name, shirt, pants, hat=None, hat_col=(0.42, 0.34, 0.2), moustache=Fa
     sh = {}
     for side, dx in (("L", -0.44), ("R", 0.44)):
         e = empty(name + "_sh" + side, (dx, 0, 1.6), root); cyl(0.09, 0.68, (0, 0, -0.34), shirt, e, v=12); sph(0.11, (0, 0, -0.72), sk, e, seg=12); sh[side] = e
-    return {"name": name, "root": root, "neck": nk, "brows": brows, "mouth": {"smile": smile, "o": mo, "flat": mf}, "sh": sh}
+    d = {"name": name, "root": root, "neck": nk, "brows": brows, "mouth": {"smile": smile, "o": mo, "flat": mf}, "sh": sh}
+    PEOPLE.append(d)
+    return d
 
 POSES = {   # (L shoulder deg xyz, R shoulder deg xyz, neck deg xyz, mouth, brow lift, brow tilt)
     "stand":  ((0, 10, 0), (0, -10, 0), (0, 0, 0), "smile", 0, 0),
@@ -327,6 +334,49 @@ def each_scene():
         S.at = lambda x: S.f0 + int(x * S.n)
         yield i, s
 
+_REPORT = []
+def _bbox(objs):
+    """Screen box (0..1, y up) of all meshes under these objects, seen by the camera; None if behind the camera."""
+    from bpy_extras.object_utils import world_to_camera_view
+    dg = bpy.context.evaluated_depsgraph_get(); ce = cam.evaluated_get(dg); xs, ys = [], []
+    for o in objs:
+        for m in [o] + list(o.children_recursive):
+            if m.type != "MESH" or m.hide_render: continue
+            me = m.evaluated_get(dg)
+            for c in me.bound_box:
+                v = world_to_camera_view(sc, ce, me.matrix_world @ Vector(c))
+                if v.z <= 0: return None
+                xs.append(v.x); ys.append(v.y)
+    return (min(xs), min(ys), max(xs), max(ys)) if xs else None
+
+def _frame_report(tag):
+    """Automatic framing check (stills mode): a visible person/key object cut by the frame edge, a face in the caption zone
+    (bottom 30%), or two people overlapping. Writes lines into stills/framing.txt; ' BAD ' lines must be fixed."""
+    boxes = []
+    for d in PEOPLE + [{"name": o.name, "root": o} for o in KEY_OBJECTS]:
+        r = d["root"]
+        if r.evaluated_get(bpy.context.evaluated_depsgraph_get()).matrix_world.translation.z < -30: continue   # hidden (parked at HIDE)
+        b = _bbox([r])
+        if not b or b[2] < 0 or b[0] > 1 or b[3] < 0 or b[1] > 1: continue   # not in this shot at all
+        x0, y0, x1, y1 = b; w = x1 - x0; h = y1 - y0; issues = []
+        if x0 < 0.02 or x1 > 0.98: issues.append(f"cut by side edge (x {x0:.2f}-{x1:.2f})")
+        if y1 > 0.98: issues.append(f"head cut by top edge (top {y1:.2f})")
+        if "neck" in d:
+            from bpy_extras.object_utils import world_to_camera_view
+            dg = bpy.context.evaluated_depsgraph_get()
+            fy = world_to_camera_view(sc, cam.evaluated_get(dg), d["neck"].evaluated_get(dg).matrix_world @ Vector((0, 0, 0.45))).y
+            if fy < 0.33: issues.append(f"face in caption zone (face y {fy:.2f})")
+        if w < 0.04 and h < 0.06: issues.append("too small to read")
+        boxes.append((d["name"], b))
+        _REPORT.append(f"{tag} {d['name']:<12} {'BAD ' + '; '.join(issues) if issues else 'ok'}")
+    for i in range(len(boxes)):
+        for j in range(i + 1, len(boxes)):
+            (na, a), (nb, b) = boxes[i], boxes[j]
+            ix = max(0, min(a[2], b[2]) - max(a[0], b[0])) * max(0, min(a[3], b[3]) - max(a[1], b[1]))
+            small = min((a[2] - a[0]) * (a[3] - a[1]), (b[2] - b[0]) * (b[3] - b[1])) or 1
+            if ix / small > 0.45 and na in [p["name"] for p in PEOPLE] and nb in [p["name"] for p in PEOPLE]:
+                _REPORT.append(f"{tag} {na}+{nb} BAD people overlap {ix / small:.0%}")
+
 def finish(linear=(), constant=()):
     """Visibility keys jump; camera/people/objects named in `linear` (name prefixes) move at constant speed. Then render."""
     lin = ("Camera", "tgt") + tuple(linear)
@@ -348,6 +398,11 @@ def finish(linear=(), constant=()):
         for si, p in stills:
             si = int(si); f = fr(starts[si] + p * durs[si]); sc.frame_set(f)
             sc.render.filepath = os.path.join(out, "stills", f"s{si:02d}_{int(p * 100):02d}.png"); bpy.ops.render.render(write_still=True)
+            sc.frame_set(f); bpy.context.view_layer.update()
+            _frame_report(f"s{si:02d}_{int(p * 100):02d}")
+        with open(os.path.join(out, "stills", "framing.txt"), "w") as fh:
+            fh.write("\n".join(_REPORT) + "\nFRAMING: " + ("OK" if not any(" BAD " in l for l in _REPORT) else
+                     f"{sum(' BAD ' in l for l in _REPORT)} BAD") + "\n")
     else:
         os.makedirs(os.path.join(out, "frames"), exist_ok=True)
         if "--range" in argv: j = argv.index("--range"); sc.frame_start, sc.frame_end = int(argv[j + 1]), int(argv[j + 2])
