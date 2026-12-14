@@ -74,7 +74,7 @@ PEOPLE = [ian, gav, kay, alan, cop1, cop2, mason]
 def sh(loc, p0, t0, p1, t1):
     o = OX[loc]; return ((p0[0] + o, p0[1], p0[2]), (t0[0] + o, t0[1], t0[2]), (p1[0] + o, p1[1], p1[2]), (t1[0] + o, t1[1], t1[2]))
 SHOTS = {
- "hook":   sh("abbey", (0, -1.5, 1.9), (0, 4.0, -0.6), (0.4, -0.9, 1.9), (0, 4.0, -0.6)),
+ "hook":   sh("abbey", (0, -1.5, 3.4), (0, 4.5, -0.3), (0.4, -0.9, 3.4), (0, 4.5, -0.3)),
  "street": sh("street", (-1, -9, 2.6), (0, 2, 0.2), (0.5, -8, 2.6), (0, 2, 0.2)),
  "chair":  sh("abbey", (0.8, 1.0, 1.9), (0, 13, 0.1), (-0.5, 1.8, 1.9), (0, 13, 0.1)),
  "four":   sh("street", (0, -10, 2.8), (0, 2, 0.0), (0, -9, 2.8), (0, 2, 0.0)),
@@ -93,7 +93,7 @@ D = lambda ox, lst: [(p, (x + ox, y), f, ps) for p, (x, y), f, ps in lst]
 def layout(lay, loc):
     o = OX[loc]
     L = {
-     "hook":   [(ian, (-1.5, 6.5), "-y", "hold"), (gav, (1.5, 6.5), "-y", "brave")],
+     "hook":   [(ian, (-1.5, 7.0), "-y", "hold"), (gav, (1.5, 7.0), "-y", "brave")],
      "walk":   [(ian, (-2.6, 4), "-y", "stand"), (gav, (0, 4.8), "-y", "stand"), (kay, (2.6, 4), "-y", "stand")],
      "four":   [(ian, (-3.75, 3), "-y", "wave"), (gav, (-1.25, 3), "-y", "point"), (kay, (1.25, 3), "-y", "cheer"), (alan, (3.75, 3), "-y", "brave")],
      "sneak":  [(ian, (-2.2, 2), "+y", "scared"), (gav, (2.2, 2), "+y", "scared")],
