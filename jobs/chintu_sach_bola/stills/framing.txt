@@ -1,0 +1,35 @@
+s00_25 chintu       ok
+s00_80 chintu       ok
+s01_25 pappu        BAD cut by side edge (x -0.07-0.27)
+s01_25 chintu       BAD cut by side edge (x 0.80-1.03)
+s01_80 pappu        BAD cut by side edge (x -0.17-0.28)
+s01_80 chintu       BAD cut by side edge (x 0.82-1.07)
+s02_25 chintu       ok
+s02_80 chintu       ok
+s03_25 pappu        BAD cut by side edge (x 0.00-1.00)
+s03_80 pappu        BAD cut by side edge (x -0.10-1.10)
+s04_25 pappu        BAD cut by side edge (x -0.16-0.21)
+s04_25 chintu       BAD cut by side edge (x 0.83-1.13)
+s04_80 pappu        BAD cut by side edge (x -0.18-0.20)
+s04_80 chintu       BAD cut by side edge (x 0.86-1.19)
+s05_25 chintu       ok
+s05_80 chintu       ok
+s06_25 mummy        ok
+s06_80 mummy        BAD cut by side edge (x 0.01-0.99)
+s07_25 chintu       BAD cut by side edge (x -0.00-0.99)
+s07_80 chintu       ok
+s08_25 mummy        ok
+s08_80 mummy        BAD cut by side edge (x 0.00-1.00)
+s09_25 pappu        ok
+s09_80 pappu        ok
+s10_25 chintu       BAD cut by side edge (x 0.00-1.00)
+s10_80 chintu       ok
+s11_25 pappu        BAD cut by side edge (x 0.02-0.28)
+s11_25 mummy        ok
+s11_25 chintu       ok
+s11_80 pappu        BAD cut by side edge (x -0.01-0.26)
+s11_80 mummy        ok
+s11_80 chintu       BAD cut by side edge (x 0.73-1.00)
+s12_25 chintu       ok
+s12_80 chintu       ok
+FRAMING: 17 BAD
