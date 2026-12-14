@@ -70,15 +70,15 @@
    ]
   },
   {
-   "say": "The stone had sat in the abbey since 1296.",
-   "speak": "The stone had sat in the abbey since twelve ninety-six.",
+   "say": "It was taken from Scotland in 1296.",
+   "speak": "It was taken from Scotland in twelve ninety-six.",
    "shot": "chair",
    "loc": "abbey",
    "lay": "none",
    "stone": "chair",
    "texts": [
     {
-     "text": "THERE SINCE 1296",
+     "text": "TAKEN IN 1296",
      "y": 0.11,
      "at": 0.05
     }
