@@ -30,9 +30,9 @@ for tx in (-0.85, 0.85):
 choc = empty("choc", HIDE)
 cube((0.5, 0.3, 0.07), (0, 0, 0), col((0.3, 0.15, 0.08), 0.4), choc); cube((0.2, 0.31, 0.075), (0.1, 0, 0), col((0.85, 0.2, 0.3), 0.4), choc)
 
-pappu = person("pappu", (0.2, 0.45, 0.85), (0.15, 0.15, 0.2), hair=(0.1, 0.07, 0.05))
-mummy = person("mummy", (0.85, 0.2, 0.35), (0.85, 0.2, 0.35), hair=(0.08, 0.05, 0.04), bun=True, dress=True)
-chintu = person("chintu", (0.95, 0.75, 0.1), (0.2, 0.3, 0.55), hair=(0.1, 0.07, 0.05))
+pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8), hair=(0.1, 0.07, 0.05))
+mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8), hair=(0.08, 0.05, 0.04), bun=True, dress=True)
+chintu = person("chintu", col((0.95, 0.75, 0.1), 0.8), col((0.2, 0.3, 0.55), 0.8), hair=(0.1, 0.07, 0.05))
 PX, CX, MY = (-2.3, 0.0), (2.3, 0.0), (0.0, 3.4)
 FZ = 2.0   # look-at height for people
 

@@ -35,8 +35,8 @@
    "sfx_at": 0.0
   },
   {
-   "say": "Shhh! Chup! Mummy sun legi!",
-   "speak": "श्श! चुप! मम्मी सुन लेंगी!",
+   "say": "Arre chup! Mummy sun legi!",
+   "speak": "अरे चुप! मम्मी सुन लेंगी!",
    "voice": "hm_psi",
    "shot": "two_a",
    "show": [
@@ -90,8 +90,8 @@
    "choc": "give"
   },
   {
-   "say": "Done! Main kisi ko nahi bataunga!",
-   "speak": "डन! मैं किसी को नहीं बताऊँगा!",
+   "say": "Deal! Main kisi ko nahi bataunga!",
+   "speak": "डील! मैं किसी को नहीं बताऊँगा!",
    "voice": "hm_psi",
    "shot": "cu_c",
    "show": [
@@ -135,8 +135,8 @@
    "pm2": "angry"
   },
   {
-   "say": "Chintu! Tune chup rehne ka kaha tha!",
-   "speak": "चिंटू! तूने चुप रहने का कहा था!",
+   "say": "Chintu! Tune chup rehne ko kaha tha!",
+   "speak": "चिंटू! तूने चुप रहने को कहा था!",
    "voice": "hm_psi",
    "shot": "cu_p",
    "show": [
