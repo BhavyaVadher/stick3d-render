@@ -27,13 +27,13 @@ table = empty("table", (0, 0.4, 0), room)
 cube((2.0, 1.0, 0.12), (0, 0, 0.7), col((0.55, 0.36, 0.22), 0.6), table)
 for tx in (-0.85, 0.85):
     for ty in (-0.4, 0.4): cube((0.1, 0.1, 0.7), (tx, ty, 0.35), col((0.4, 0.26, 0.16), 0.7), table)
-choc = empty("choc", HIDE)
+choc = empty("choc", HIDE); choc.scale = (1.8, 1.8, 1.8)
 cube((0.5, 0.3, 0.07), (0, 0, 0), col((0.3, 0.15, 0.08), 0.4), choc); cube((0.2, 0.31, 0.075), (0.1, 0, 0), col((0.85, 0.2, 0.3), 0.4), choc)
 
 pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8), hair=(0.1, 0.07, 0.05))
 mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8), hair=(0.08, 0.05, 0.04), bun=True, dress=True)
 chintu = person("chintu", col((0.95, 0.75, 0.1), 0.8), col((0.2, 0.3, 0.55), 0.8), hair=(0.1, 0.07, 0.05))
-PX, CX, MY = (-1.7, 0.0), (1.7, 0.0), (0.0, 3.4)
+PX, CX, MY = (-1.3, 0.0), (1.3, 0.0), (0.0, 2.4)
 FZ = 2.0   # look-at height for people
 
 def cu(x, y, z, tz, d0=3.0, d1=2.55):
@@ -43,9 +43,9 @@ SHOTS = {
     "cu_c": cu(CX[0], 0, 1.7, 1.45, 2.95, 2.55),
     "cu_c2": cu(CX[0], 0, 1.7, 1.45, 2.55, 3.0),
     "cu_m": cu(MY[0], MY[1], 2.3, 2.0, 3.9, 3.4),
-    "two_a": ((0, -8.6, 3.4), (0, 0, 1.9), (0, -7.8, 3.2), (0, 0, 1.9)),
-    "two_b": ((-0.3, -8.2, 3.2), (0, 0, 1.9), (0.3, -7.6, 3.2), (0, 0, 1.9)),
-    "three": ((0, -9.4, 3.8), (0, 1.5, 1.9), (0, -8.5, 3.6), (0, 1.5, 1.9)),
+    "two_a": ((0, -6.7, 2.4), (0, 0, 1.0), (0, -6.1, 2.3), (0, 0, 1.0)),
+    "two_b": ((-0.2, -6.5, 2.4), (0, 0, 1.0), (0.2, -6.0, 2.3), (0, 0, 1.0)),
+    "three": ((0, -7.4, 2.8), (0, 1.0, 1.0), (0, -6.7, 2.7), (0, 1.0, 1.0)),
 }
 WHO = {"p": (pappu, PX, "pp", 1.0), "c": (chintu, CX, "pc", 0.75), "m": (mummy, MY, "pm", 1.0)}
 cu_shots = ("cu_p", "cu_c", "cu_c2", "cu_m")
@@ -67,7 +67,7 @@ for i, s in each_scene():
     # the chocolate: on the table from the start, slides to Chintu when Pappu gives it, then it is eaten
     if i <= 3 or s.get("choc"):
         if sh in cu_shots: hide(choc)
-        elif s.get("choc") == "give": move(choc, S.f0, S.f1, (-0.6, 0.2, 0.8), (0.9, 0.2, 0.8))
-        else: place(choc, S.f0, (-0.6, 0.2, 0.8)); place(choc, S.f1, (-0.6, 0.2, 0.8))
+        elif s.get("choc") == "give": move(choc, S.f0, S.f1, (-0.5, 0.2, 0.85), (0.8, 0.2, 0.85))
+        else: place(choc, S.f0, (-0.5, 0.2, 0.85)); place(choc, S.f1, (-0.5, 0.2, 0.85))
     else: hide(choc)
 finish(linear=("choc", "table"))
