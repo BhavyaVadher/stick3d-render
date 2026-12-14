@@ -1,2 +1,2 @@
-SPOT DONE one orange on the fruit stall
-SPOT OK [{"area": 390, "box": [903, 443, 929, 468]}]
+SPOT DONE one awning stripe
+SPOT OK [{"area": 566, "box": [373, 396, 412, 424]}]
