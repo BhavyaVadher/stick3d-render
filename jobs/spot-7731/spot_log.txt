@@ -1,0 +1,2 @@
+SPOT DONE the lamp is off
+SPOT FAIL [{"area": 7082, "box": [232, 353, 366, 463]}] | area 7082 outside 60..6000
