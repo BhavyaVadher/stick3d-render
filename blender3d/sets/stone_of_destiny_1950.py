@@ -44,7 +44,7 @@ cube((5, 2.4, 0.3), (ox, 5, 2.4), wood)
 for dx in (-2.2, 2.2):
     for dy in (-0.9, 0.9): cube((0.3, 0.3, 2.3), (ox + dx, 5 + dy, 1.15), wood)
 cube((2.4, 0.3, 2.4), (ox + 3.2, 9.6, 5.4), glass); cube((2.8, 0.2, 0.25), (ox + 3.2, 9.5, 4.1), wood)
-for dx, c in ((-5, (0.55, 0.55, 0.57)), (5.2, (0.6, 0.5, 0.4))): cube((1.4, 1.2, 1.5), (ox + dx, 8, 0.75), col(c, 0.9))
+cube((1.4, 1.2, 1.5), (ox + 9, 8, 0.75), col((0.6, 0.5, 0.4), 0.9))
 # ---- 4. neutral field (x=300): grass + pedestal with ? sign (does not show where the stone was found)
 ox = 300
 cyl(2.4, 1.6, (ox, 6, 0.8), grey, v=24)
@@ -93,16 +93,16 @@ D = lambda ox, lst: [(p, (x + ox, y), f, ps) for p, (x, y), f, ps in lst]
 def layout(lay, loc):
     o = OX[loc]
     L = {
-     "hook":   [(ian, (-1.5, 7.0), "-y", "hold"), (gav, (1.5, 7.0), "-y", "brave")],
+     "hook":   [(ian, (-2.1, 7.0), "-y", "hold"), (gav, (2.1, 7.0), "-y", "brave")],
      "walk":   [(ian, (-2.6, 4), "-y", "stand"), (gav, (0, 4.8), "-y", "stand"), (kay, (2.6, 4), "-y", "stand")],
      "four":   [(ian, (-3.75, 3), "-y", "wave"), (gav, (-1.25, 3), "-y", "point"), (kay, (1.25, 3), "-y", "cheer"), (alan, (3.75, 3), "-y", "brave")],
      "sneak":  [(ian, (-2.2, 2), "+y", "scared"), (gav, (2.2, 2), "+y", "scared")],
      "lift":   [(ian, (-2.2, 4.5), "-y", "shock"), (gav, (2.2, 4.5), "-y", "hold")],
      "crack":  [(ian, (-2.4, 4.5), "-y", "shock"), (gav, (2.4, 4.5), "-y", "scared")],
-     "police": [(cop1, (-2.4, 1.5), "-y", "point"), (cop2, (2.4, 1.5), "-y", "think")],
+     "police": [(cop1, (-2.1, 1.5), "-y", "point"), (cop2, (2.1, 1.5), "-y", "think")],
      "mason":  [(mason, (-1.9, 2.7), "-y", "hold")],
-     "empty":  [(cop1, (-3.1, 7.5), "-y", "think")],
-     "found":  [(cop1, (-2.5, 6.5), "-y", "shock"), (cop2, (2.5, 6.5), "-y", "think")],
+     "empty":  [(cop1, (-2.8, 7.5), "-y", "think")],
+     "found":  [(cop1, (-2.2, 6.5), "-y", "shock"), (cop2, (2.2, 6.5), "-y", "think")],
      "think":  [(ian, (-2.3, 2.5), "-y", "think"), (kay, (2.3, 2.5), "-y", "stand")],
     }.get(lay, [])
     return D(o, L)
