@@ -3,11 +3,11 @@ Scene fields: shot (cu_p cu_c cu_c2 cu_m two_a two_b three), show (list of p/c/m
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from kit3d import *
 
-world(sky=(0.8, 0.88, 0.95), strength=0.9, sun=2.6, sun_rot=(50, 0, -20))
+world(sky=(0.8, 0.88, 0.95), strength=0.55, sun=2.1, sun_rot=(50, 0, -20))
 ground((0.8, 0.72, 0.6), bump=0.05)
 room = empty("room", (0, 0, 0))
 cube((26, 20, 0.1), (0, -4, 0.05), col((0.88, 0.78, 0.66), 0.5), room)                  # tile floor
-cube((26, 0.3, 9), (0, 6, 4.5), col((0.99, 0.9, 0.62), 0.9), room)                      # back wall
+cube((26, 0.3, 20), (0, 6, 10), col((0.99, 0.9, 0.62), 0.9), room)                      # back wall
 cube((26, 0.3, 0.35), (0, 5.8, 0.18), col((0.7, 0.45, 0.3), 0.8), room)                 # skirting
 # sofa (left), TV on a stand (right), wall clock, window, door + rangoli, framed photo
 sofa = empty("sofa", (-3.4, 4.6, 0), room)
