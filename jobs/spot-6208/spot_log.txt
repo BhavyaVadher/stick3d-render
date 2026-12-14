@@ -1,2 +1,2 @@
-SPOT DONE one pumpkin in the front crate
-SPOT OK [{"area": 3084, "box": [596, 621, 658, 681]}]
+SPOT DONE one orange on the fruit stall
+SPOT OK [{"area": 390, "box": [903, 443, 929, 468]}]
