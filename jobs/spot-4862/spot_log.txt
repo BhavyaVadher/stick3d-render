@@ -1,0 +1,2 @@
+SPOT DONE the clock's hour hand points somewhere else
+SPOT OK [{"area": 596, "box": [784, 174, 812, 210]}]
