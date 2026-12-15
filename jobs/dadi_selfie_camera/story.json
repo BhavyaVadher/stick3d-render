@@ -96,7 +96,7 @@
    "show": [
     "d"
    ],
-   "pd": "scared",
+   "pd": "shock",
    "pd2": "point",
    "texts": [
     {
@@ -125,7 +125,7 @@
    "show": [
     "d"
    ],
-   "pd": "scared",
+   "pd": "shock",
    "pd2": "cheer",
    "sfx": "boing",
    "sfx_at": 0.0
@@ -149,7 +149,7 @@
    "show": [
     "a"
    ],
-   "pa": "scared",
+   "pa": "shock",
    "pa2": "no",
    "texts": [
     {
