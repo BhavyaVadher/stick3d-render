@@ -1,0 +1,2 @@
+SPOT DONE one crab claw colour
+SPOT OK [{"area": 971, "box": [227, 712, 268, 743]}]
