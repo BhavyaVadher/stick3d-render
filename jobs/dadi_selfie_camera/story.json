@@ -1,0 +1,195 @@
+{
+ "title": "Dadi Ne Selfie Camera Khol Diya",
+ "slug": "dadi_selfie_camera",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/dadi_selfie_camera.py",
+ "premise": "Dadi video-calls Pappu but only the ceiling fan shows; when she finally flips the camera she does not recognise herself, calls herself a beautiful stranger, then sends Papa 50 selfies.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Dadi, sirf chhat dikh rahi hai!",
+   "speak": "दादी, सिर्फ़ छत दिख रही है!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "shock",
+   "pp2": "point",
+   "texts": [
+    {
+     "text": "DADI KI VIDEO CALL",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Haan beta, pankha chal raha hai!",
+   "speak": "हाँ बेटा, पंखा चल रहा है!",
+   "voice": "hf_beta",
+   "shot": "fan",
+   "show": []
+  },
+  {
+   "say": "Dadi, camera ghumao!",
+   "speak": "दादी, कैमरा घुमाओ!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "no",
+   "pp2": "wave"
+  },
+  {
+   "say": "Ghumaun? Main toh seedhi baithi hoon!",
+   "speak": "घुमाऊँ? मैं तो सीधी बैठी हूँ!",
+   "voice": "hf_beta",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "pd": "think",
+   "pd2": "brave"
+  },
+  {
+   "say": "Neeche wala button dabao!",
+   "speak": "नीचे वाला बटन दबाओ!",
+   "voice": "hm_psi",
+   "shot": "wide_p",
+   "show": [
+    "p"
+   ],
+   "pp": "point",
+   "pp2": "hold"
+  },
+  {
+   "say": "Yeh wala? Arre, kuch dikh gaya!",
+   "speak": "ये वाला? अरे, कुछ दिख गया!",
+   "voice": "hf_beta",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "pd": "hold",
+   "pd2": "shock",
+   "sfx": "pop",
+   "sfx_at": 0.55
+  },
+  {
+   "say": "Arre baap re! Yeh sundar aurat kaun hai?",
+   "speak": "अरे बाप रे! ये सुंदर औरत कौन है?",
+   "voice": "hf_beta",
+   "shot": "tight_d",
+   "show": [
+    "d"
+   ],
+   "pd": "shock",
+   "pd2": "point",
+   "texts": [
+    {
+     "text": "YEH KAUN?",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "say": "Dadi... woh aap ho!",
+   "speak": "दादी... वो आप हो!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "think",
+   "pp2": "stand"
+  },
+  {
+   "say": "Hain?! Main itni sundar?",
+   "speak": "हैं?! मैं इतनी सुंदर?",
+   "voice": "hf_beta",
+   "shot": "tight_d",
+   "show": [
+    "d"
+   ],
+   "pd": "shock",
+   "pd2": "cheer",
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tu rehne de, main khud bhej deti hoon!",
+   "speak": "तू रहने दे, मैं खुद भेज देती हूँ!",
+   "voice": "hf_beta",
+   "shot": "wide_d",
+   "show": [
+    "d"
+   ],
+   "pd": "hold",
+   "pd2": "wave"
+  },
+  {
+   "say": "Dadi! Pachaas selfie aa gayi, ab bas karo!",
+   "speak": "दादी! पचास सेल्फ़ी आ गईं, अब बस करो!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "pa": "shock",
+   "pa2": "no",
+   "texts": [
+    {
+     "text": "50 SELFIE!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Pachaas? Abhi toh main shuru hui hoon!",
+   "speak": "पचास? अभी तो मैं शुरू हुई हूँ!",
+   "voice": "hf_beta",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "pd": "brave",
+   "pd2": "cheer",
+   "sfx": "boing",
+   "sfx_at": 0.3
+  },
+  {
+   "say": "Aapki Dadi bhi selfie ki shaukeen hai? Tag karo!",
+   "speak": "आपकी दादी भी सेल्फ़ी की शौकीन हैं? टैग करो!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "wave",
+   "texts": [
+    {
+     "text": "TAG KARO DADI KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
