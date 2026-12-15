@@ -25,10 +25,10 @@ for tx in (-1.1, 1.1): cube((0.12, 0.9, 1.6), (5.0 + tx, 4.9, 0.8), col((0.45, 0
 cube((0.6, 0.4, 0.3), (4.4, 4.9, 1.8), col((0.8, 0.3, 0.3), 0.7), rb); cyl(0.05, 0.9, (5.6, 5.1, 2.1), col((0.2, 0.2, 0.2)), rb); sph(0.25, (5.6, 5.0, 2.65), col((1, 0.85, 0.4), 0.5, emit=0.5), rb)
 # ---- Dadi's room (x = 60): almirah, plant, calendar, ceiling fan
 OX = 60
-ra = room("roomA", OX, (0.62, 0.78, 0.66), (0.78, 0.72, 0.62), (0.45, 0.35, 0.28))
-cube((2.2, 1.0, 4.6), (OX - 6.2, 5.0, 2.4), col((0.5, 0.55, 0.6), 0.5, metal=0.2), ra); cube((0.05, 0.05, 4.2), (OX - 6.2, 4.47, 2.4), col((0.35, 0.38, 0.42)), ra)
-cyl(0.45, 0.7, (OX + 5.4, 5.0, 0.4), col((0.7, 0.35, 0.25), 0.8), ra); sph(0.8, (OX + 5.4, 5.0, 1.4), col((0.2, 0.5, 0.25), 0.9), ra, scale=(1, 1, 0.9))
-cube((1.1, 0.06, 1.5), (OX + 0.5, 5.7, 4.6), col((0.9, 0.9, 0.85), 0.7), ra); cube((1.0, 0.07, 0.35), (OX + 0.5, 5.65, 5.1), col((0.85, 0.25, 0.25), 0.7), ra)
+ra = room("roomA", OX, (0.9, 0.58, 0.55), (0.6, 0.45, 0.35), (0.4, 0.28, 0.22))
+cube((2.2, 1.0, 4.6), (OX - 3.4, 5.0, 2.4), col((0.5, 0.55, 0.6), 0.5, metal=0.2), ra); cube((0.05, 0.05, 4.2), (OX - 3.4, 4.47, 2.4), col((0.35, 0.38, 0.42)), ra)
+cyl(0.45, 0.7, (OX + 3.4, 5.0, 0.4), col((0.7, 0.35, 0.25), 0.8), ra); sph(0.8, (OX + 3.4, 5.0, 1.4), col((0.2, 0.5, 0.25), 0.9), ra, scale=(1, 1, 0.9))
+cube((1.1, 0.06, 1.5), (OX + 2.6, 5.7, 3.6), col((0.9, 0.9, 0.85), 0.7), ra); cube((1.0, 0.07, 0.35), (OX + 2.6, 5.65, 4.1), col((0.85, 0.25, 0.25), 0.7), ra)
 ceil = cube((30, 20, 0.2), (OX, 0, 8.1), col((0.9, 0.9, 0.86), 0.9), ra)
 for _a in ("visible_shadow",):
     try: setattr(ceil, _a, False)
@@ -46,11 +46,11 @@ dadi = person("dadi", col((0.96, 0.96, 0.94), 0.8), col((0.96, 0.96, 0.94), 0.8)
 papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), hair=(0.1, 0.08, 0.06), moustache=True)
 FANPOS = (OX, 0.2, 5.6)
 
-def cu(ox, d0, d1, z=1.9, tz=1.84):
+def cu(ox, d0, d1, z=1.4, tz=1.34):
     return ((ox, -d0, z), (ox, 0, tz), (ox, -d1, z), (ox, 0, tz))
 SHOTS = {
-    "cu_p": cu(0, 3.7, 3.2), "cu_p2": cu(0.15, 3.1, 3.5), "cu_a": cu(0, 3.7, 3.2),
-    "cu_d": cu(OX, 3.7, 3.2), "cu_d2": cu(OX - 0.15, 3.2, 3.6), "tight_d": cu(OX, 3.1, 2.7),
+    "cu_p": cu(0, 3.9, 3.5), "cu_p2": cu(0.1, 3.5, 3.8), "cu_a": cu(0, 3.9, 3.5),
+    "cu_d": cu(OX, 3.9, 3.5), "cu_d2": cu(OX - 0.1, 3.5, 3.8), "tight_d": cu(OX, 3.3, 2.95),
     "wide_p": ((0, -7.2, 3.0), (0, 0, 1.7), (0, -6.6, 2.9), (0, 0, 1.7)),
     "wide_d": ((OX, -7.2, 3.0), (OX, 0, 2.2), (OX, -6.6, 2.9), (OX, 0, 2.2)),
     "fan": ((OX - 0.4, -1.5, 1.5), (OX, 0.2, 5.6), (OX + 0.4, -1.3, 1.5), (OX, 0.2, 5.6)),
@@ -59,7 +59,7 @@ WHO = {"p": (pappu, (0, 0), "pp", 0), "d": (dadi, (OX, 0), "pd", OX), "a": (papa
 cu_shots = ("cu_p", "cu_p2", "cu_a", "cu_d", "cu_d2", "tight_d")
 for i, s in each_scene():
     shot(s["shot"], SHOTS)
-    cam.data.lens = 26 if s["shot"] in ("wide_p", "wide_d", "fan") else 40
+    cam.data.lens = 26
     cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     sh = s["shot"]; show_ = s.get("show", [])
     for k, (d, xy, pk, ox) in WHO.items():
@@ -73,6 +73,6 @@ for i, s in each_scene():
         place(fan, S.f0, FANPOS, 0.0); place(fan, S.f1, FANPOS, R(360 * max(1, S.n / 9.0)))
     else: hide(fan)
     if sh == "wide_d":
-        place(phone, S.f0, (OX, -0.75, 1.3), R(8)); place(phone, S.f1, (OX, -0.75, 1.3), R(8))
+        place(phone, S.f0, (OX, -0.7, 1.3), R(8)); place(phone, S.f1, (OX, -0.7, 1.3), R(8))
     else: hide(phone)
 finish(linear=("fan", "phone"))
