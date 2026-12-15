@@ -131,8 +131,8 @@
    "sfx_at": 0.0
   },
   {
-   "say": "Tu rehne de, main khud bhej deti hoon!",
-   "speak": "तू रहने दे, मैं खुद भेज देती हूँ!",
+   "say": "Ruk Pappu, yeh photo Papa ko bhejti hoon!",
+   "speak": "रुक पप्पू, ये फ़ोटो पापा को भेजती हूँ!",
    "voice": "hf_beta",
    "shot": "wide_d",
    "show": [
@@ -175,7 +175,7 @@
    "sfx_at": 0.3
   },
   {
-   "say": "Aapki Dadi bhi selfie ki shaukeen hai? Tag karo!",
+   "say": "Aapki Dadi bhi selfie ki shaukeen hain? Tag karo!",
    "speak": "आपकी दादी भी सेल्फ़ी की शौकीन हैं? टैग करो!",
    "voice": "hm_psi",
    "shot": "cu_p2",
