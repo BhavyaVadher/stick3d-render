@@ -19,14 +19,14 @@ def room(name, ox, wall, floor, trim):
 
 # ---- Pappu's room (x = 0): bed, study desk with lamp
 rb = room("roomB", 0, (0.93, 0.8, 0.5), (0.85, 0.75, 0.62), (0.7, 0.45, 0.3))
-cube((1.6, 0.9, 0.12), (2.7, 4.9, 1.6), col((0.55, 0.36, 0.22), 0.6), rb)
-for tx in (-0.7, 0.7): cube((0.12, 0.8, 1.6), (2.7 + tx, 4.9, 0.8), col((0.45, 0.3, 0.18), 0.7), rb)
-cube((0.6, 0.4, 0.3), (2.3, 4.9, 1.8), col((0.8, 0.3, 0.3), 0.7), rb); cyl(0.05, 0.9, (3.1, 5.1, 2.1), col((0.2, 0.2, 0.2)), rb); sph(0.25, (3.1, 5.0, 2.65), col((1, 0.85, 0.4), 0.5, emit=0.5), rb)
+cube((1.6, 0.9, 0.12), (2.3, 4.9, 1.6), col((0.55, 0.36, 0.22), 0.6), rb)
+for tx in (-0.7, 0.7): cube((0.12, 0.8, 1.6), (2.3 + tx, 4.9, 0.8), col((0.45, 0.3, 0.18), 0.7), rb)
+cube((0.6, 0.4, 0.3), (1.9, 4.9, 1.8), col((0.8, 0.3, 0.3), 0.7), rb); cyl(0.05, 0.9, (2.7, 5.1, 2.1), col((0.2, 0.2, 0.2)), rb); sph(0.25, (2.7, 5.0, 2.65), col((1, 0.85, 0.4), 0.5, emit=0.5), rb)
 # ---- Dadi's room (x = 60): almirah, plant, calendar, ceiling fan
 OX = 60
 ra = room("roomA", OX, (0.9, 0.58, 0.55), (0.6, 0.45, 0.35), (0.4, 0.28, 0.22))
 # (almirah removed: it was cut by the frame edge)
-cyl(0.45, 0.7, (OX + 2.7, 5.0, 0.4), col((0.7, 0.35, 0.25), 0.8), ra); sph(0.8, (OX + 2.7, 5.0, 1.4), col((0.2, 0.5, 0.25), 0.9), ra, scale=(1, 1, 0.9))
+cyl(0.45, 0.7, (OX + 2.0, 5.0, 0.4), col((0.7, 0.35, 0.25), 0.8), ra); sph(0.8, (OX + 2.0, 5.0, 1.4), col((0.2, 0.5, 0.25), 0.9), ra, scale=(1, 1, 0.9))
 # (wall calendar removed: it sat half behind Dadi's head)
 ceil = cube((30, 20, 0.2), (OX, 0, 8.1), col((0.9, 0.9, 0.86), 0.9), ra)
 for _a in ("visible_shadow",):
@@ -46,7 +46,7 @@ cyl(0.06, 3.6, (OXC + 2.6, 5.0, 1.8), col((0.2, 0.2, 0.2)), rc); cone(0.7, 0.35,
 pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8), hair=(0.1, 0.07, 0.05))
 dadi = person("dadi", col((0.96, 0.96, 0.94), 0.8), col((0.96, 0.96, 0.94), 0.8), hair=(0.85, 0.85, 0.85), bun=True, dress=True)
 papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), hair=(0.1, 0.08, 0.06), moustache=True)
-cube((0.42, 0.07, 0.1), (0, -0.535, 0.32), col((0.12, 0.08, 0.05), 0.7), papa["neck"])   # bigger moustache, sits just above the mouth
+cube((0.36, 0.06, 0.06), (0, -0.535, 0.345), col((0.12, 0.08, 0.05), 0.7), papa["neck"])   # bigger moustache, sits just above the mouth
 FANPOS = (OX, 0.2, 5.6); FANUP = (OX, -1.9, 5.6)
 
 def cu(ox, d0, d1, z=1.4, tz=1.34):
