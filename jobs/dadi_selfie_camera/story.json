@@ -54,8 +54,8 @@
    "pp2": "wave"
   },
   {
-   "say": "Ghumaun? Main toh seedhi baithi hoon!",
-   "speak": "घुमाऊँ? मैं तो सीधी बैठी हूँ!",
+   "say": "Ghumaun? Main toh seedhi khadi hoon!",
+   "speak": "घुमाऊँ? मैं तो सीधी खड़ी हूँ!",
    "voice": "hf_beta",
    "shot": "cu_d",
    "show": [
