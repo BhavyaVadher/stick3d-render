@@ -107,8 +107,8 @@
    ]
   },
   {
-   "say": "Dadi... woh aap ho!",
-   "speak": "दादी... वो आप हो!",
+   "say": "Dadi... woh aap hi ho!",
+   "speak": "दादी... वो आप ही हो!",
    "voice": "hm_psi",
    "shot": "cu_p",
    "show": [
@@ -131,8 +131,8 @@
    "sfx_at": 0.0
   },
   {
-   "say": "Ruk Pappu, yeh photo Papa ko bhejti hoon!",
-   "speak": "रुक पप्पू, ये फ़ोटो पापा को भेजती हूँ!",
+   "say": "Ruk Pappu, tere Papa ko bhejti hoon!",
+   "speak": "रुक पप्पू, तेरे पापा को भेजती हूँ!",
    "voice": "hf_beta",
    "shot": "wide_d",
    "show": [
@@ -142,8 +142,8 @@
    "pd2": "wave"
   },
   {
-   "say": "Dadi! Pachaas selfie aa gayi, ab bas karo!",
-   "speak": "दादी! पचास सेल्फ़ी आ गईं, अब बस करो!",
+   "say": "Maa! Pachaas selfie aa gayi, ab bas karo!",
+   "speak": "माँ! पचास सेल्फ़ी आ गईं, अब बस करो!",
    "voice": "hm_omega",
    "shot": "cu_a",
    "show": [
