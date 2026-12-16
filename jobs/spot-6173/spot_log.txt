@@ -1,0 +1,2 @@
+SPOT DONE a tractor headlight
+SPOT OK [{"area": 596, "box": [715, 498, 741, 529]}]
