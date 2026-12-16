@@ -40,14 +40,14 @@ papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), 
 cube((0.36, 0.06, 0.06), (0, -0.535, 0.345), col((0.12, 0.08, 0.05), 0.7), papa["neck"])
 
 PA, PP, PM = (0.0, 2.3), (-3.4, 0.0), (3.4, 0.0)
-def cu(x, y, d0, d1, z=2.0, tz=1.78):
+def cu(x, y, d0, d1, z=1.95, tz=1.62):
     return ((x, y - d0, z), (x, y, tz), (x, y - d1, z), (x, y, tz))
 SHOTS = {
-    "cu_a": cu(PA[0], PA[1], 5.2, 4.7), "cu_a2": cu(PA[0] - 0.1, PA[1], 4.7, 5.2),
-    "cu_p": cu(PP[0], PP[1], 5.2, 4.7), "cu_p2": cu(PP[0], PP[1], 4.7, 5.2),
-    "cu_m": cu(PM[0], PM[1], 5.2, 4.7), "cu_m2": cu(PM[0], PM[1], 4.7, 5.2),
-    "stove": ((0.6, -3.6, 2.5), (0.6, 3.5, 2.0), (0.6, -2.8, 2.4), (0.6, 3.5, 2.0)),
-    "two_ap": ((0, -6.8, 2.6), (0, 0.8, 1.9), (0, -6.2, 2.5), (0, 0.8, 1.9)),
+    "cu_a": cu(PA[0], PA[1], 6.4, 5.8), "cu_a2": cu(PA[0] - 0.1, PA[1], 5.8, 6.4),
+    "cu_p": cu(PP[0], PP[1], 6.4, 5.8), "cu_p2": cu(PP[0], PP[1], 5.8, 6.4),
+    "cu_m": cu(PM[0], PM[1], 6.4, 5.8), "cu_m2": cu(PM[0], PM[1], 5.8, 6.4),
+    "stove": ((0.5, -5.8, 2.5), (0.5, 3.5, 1.9), (0.5, -5.0, 2.4), (0.5, 3.5, 1.9)),
+    "two_ap": ((0, -9.0, 2.8), (0, 0.8, 1.8), (0, -8.4, 2.7), (0, 0.8, 1.8)),
 }
 WHO = {"a": (papa, PA, "pa"), "p": (pappu, PP, "pp"), "m": (mummy, PM, "pm")}
 for i, s in each_scene():
@@ -58,7 +58,7 @@ for i, s in each_scene():
         if k not in show_: hide(d); continue
         pose = s.get(pk, "stand"); face = "-y"
         if sh == "stove" and k == "a": xy = (-0.5, 2.6); face = "+x-y"
-        if sh == "two_ap": face = {"a": "-x-y", "p": "+x-y"}[k]; xy = {"a": (1.5, 0.8), "p": (-1.5, 0.8)}[k]
+        if sh == "two_ap": face = {"a": "-x-y", "p": "+x-y"}[k]; xy = {"a": (1.4, 0.8), "p": (-1.4, 0.8)}[k]
         put_person(d, xy, face, pose)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
     # neighbour's cooker weight hops while it whistles (nb=1)
