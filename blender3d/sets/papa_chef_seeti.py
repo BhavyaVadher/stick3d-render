@@ -28,7 +28,7 @@ cyl(0.55, 0.1, (-6.2, 5.6, 5.0), col((0.95, 0.95, 0.9), 0.5), room, rot=(R(90), 
 WX = -2.0
 cube((2.6, 0.1, 2.3), (WX, 5.76, 4.0), col((0.95, 0.65, 0.7), 0.8), room)                     # neighbour's pink wall seen through the opening
 cube((2.7, 0.2, 0.12), (WX, 5.7, 5.2), col((0.9, 0.9, 0.9)), room); cube((2.7, 0.2, 0.12), (WX, 5.7, 2.8), col((0.9, 0.9, 0.9)), room)
-cube((0.12, 0.2, 2.5), (WX - 1.3, 5.7, 4.0), col((0.9, 0.9, 0.9)), room); cube((0.12, 0.2, 2.5), (WX + 1.3, 5.7, 4.0), col((0.9, 0.9, 0.9)), room)
+cube((0.12, 0.16, 2.3), (WX - 1.3, 5.7, 4.0), col((0.9, 0.9, 0.9)), room); cube((0.12, 0.16, 2.3), (WX + 1.3, 5.7, 4.0), col((0.9, 0.9, 0.9)), room)
 nbk = empty("nbcooker", (WX, 5.6, 3.0), room); mm = col((0.8, 0.82, 0.86), 0.3, metal=0.6)
 cyl(0.45, 0.65, (0, 0, 0.33), mm, nbk); cyl(0.48, 0.1, (0, 0, 0.7), mm, nbk)
 nbw = cyl(0.07, 0.12, (WX, 5.6, 3.8), col((0.1, 0.1, 0.1), 0.5), room)
@@ -43,11 +43,11 @@ PA, PP, PM = (0.0, 2.3), (-3.4, 0.0), (3.4, 0.0)
 def cu(x, y, d0, d1, z=2.0, tz=1.78):
     return ((x, y - d0, z), (x, y, tz), (x, y - d1, z), (x, y, tz))
 SHOTS = {
-    "cu_a": cu(PA[0], PA[1], 4.3, 3.8), "cu_a2": cu(PA[0] - 0.1, PA[1], 3.8, 4.3),
-    "cu_p": cu(PP[0], PP[1], 4.5, 4.0), "cu_p2": cu(PP[0], PP[1], 4.0, 4.5),
-    "cu_m": cu(PM[0], PM[1], 4.5, 4.0), "cu_m2": cu(PM[0], PM[1], 4.0, 4.5),
-    "stove": ((0.4, -3.0, 2.6), (0.7, 3.5, 2.2), (0.4, -2.3, 2.5), (0.7, 3.5, 2.2)),
-    "two_ap": ((-1.6, -5.0, 2.6), (-1.4, 0.8, 1.9), (-1.6, -4.4, 2.5), (-1.4, 0.8, 1.9)),
+    "cu_a": cu(PA[0], PA[1], 5.2, 4.7), "cu_a2": cu(PA[0] - 0.1, PA[1], 4.7, 5.2),
+    "cu_p": cu(PP[0], PP[1], 5.2, 4.7), "cu_p2": cu(PP[0], PP[1], 4.7, 5.2),
+    "cu_m": cu(PM[0], PM[1], 5.2, 4.7), "cu_m2": cu(PM[0], PM[1], 4.7, 5.2),
+    "stove": ((0.6, -3.6, 2.5), (0.6, 3.5, 2.0), (0.6, -2.8, 2.4), (0.6, 3.5, 2.0)),
+    "two_ap": ((0, -6.8, 2.6), (0, 0.8, 1.9), (0, -6.2, 2.5), (0, 0.8, 1.9)),
 }
 WHO = {"a": (papa, PA, "pa"), "p": (pappu, PP, "pp"), "m": (mummy, PM, "pm")}
 for i, s in each_scene():
@@ -57,8 +57,8 @@ for i, s in each_scene():
     for k, (d, xy, pk) in WHO.items():
         if k not in show_: hide(d); continue
         pose = s.get(pk, "stand"); face = "-y"
-        if sh == "stove" and k == "a": xy = (0.4, 2.6); face = "+x-y"
-        if sh == "two_ap": face = {"a": "-x-y", "p": "+x-y"}[k]; xy = {"a": (0.2, 0.8), "p": (-3.0, 0.8)}[k]
+        if sh == "stove" and k == "a": xy = (-0.5, 2.6); face = "+x-y"
+        if sh == "two_ap": face = {"a": "-x-y", "p": "+x-y"}[k]; xy = {"a": (1.5, 0.8), "p": (-1.5, 0.8)}[k]
         put_person(d, xy, face, pose)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
     # neighbour's cooker weight hops while it whistles (nb=1)
