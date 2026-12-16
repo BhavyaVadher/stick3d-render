@@ -1,5 +1,5 @@
 {
- "title": "Papa Ne Dal Banayi, Seeti Padosi Ki Thi",
+ "title": "Papa Ne Dal Banayi, Cooker Padosi Ka Tha",
  "slug": "papa_chef_seeti",
  "format_kind": "hindi_comedy_3d",
  "lang": "hi",
@@ -36,8 +36,8 @@
    "sfx_at": 0.0
   },
   {
-   "say": "Papa, aap aur kitchen mein?!",
-   "speak": "पापा, आप और किचन में?!",
+   "say": "Papa, pehli baar dal? Dhyan se!",
+   "speak": "पापा, पहली बार दाल? ध्यान से!",
    "voice": "hm_psi",
    "shot": "cu_p",
    "show": [
@@ -79,7 +79,7 @@
    "show": [
     "a"
    ],
-   "pa": "think",
+   "pa": "point",
    "pa2": "cheer",
    "sfx": "rattle",
    "sfx_at": 0.1,
@@ -120,8 +120,8 @@
    "nb": 1
   },
   {
-   "say": "Hain?! Padosi ka?!",
-   "speak": "हैं?! पड़ोसी का?!",
+   "say": "Arre?! Padosi ka?!",
+   "speak": "अरे?! पड़ोसी का?!",
    "voice": "hm_omega",
    "shot": "two_ap",
    "show": [
@@ -146,8 +146,8 @@
    "pm2": "point"
   },
   {
-   "say": "Par padosi ki dal toh perfect pak gayi!",
-   "speak": "पर पड़ोसी की दाल तो परफेक्ट पक गई!",
+   "say": "Par padosi ki dal toh bilkul pak gayi!",
+   "speak": "पर पड़ोसी की दाल तो बिल्कुल पक गई!",
    "voice": "hm_omega",
    "shot": "cu_a2",
    "show": [
