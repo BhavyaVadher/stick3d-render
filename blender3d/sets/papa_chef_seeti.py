@@ -46,8 +46,8 @@ SHOTS = {
     "cu_a": cu(PA[0], PA[1], 6.4, 5.8), "cu_a2": cu(PA[0] - 0.1, PA[1], 5.8, 6.4),
     "cu_p": cu(PP[0], PP[1], 6.4, 5.8), "cu_p2": cu(PP[0], PP[1], 5.8, 6.4),
     "cu_m": cu(PM[0], PM[1], 6.4, 5.8), "cu_m2": cu(PM[0], PM[1], 5.8, 6.4),
-    "stove": ((0.5, -5.8, 2.5), (0.5, 3.5, 1.9), (0.5, -5.0, 2.4), (0.5, 3.5, 1.9)),
-    "two_ap": ((0, -9.0, 2.8), (0, 0.8, 1.8), (0, -8.4, 2.7), (0, 0.8, 1.8)),
+    "stove": ((0.9, -6.4, 2.5), (0.9, 3.5, 1.9), (0.9, -5.6, 2.4), (0.9, 3.5, 1.9)),
+    "two_ap": ((-1.5, -9.4, 2.8), (-1.5, 0.8, 1.8), (-1.5, -8.8, 2.7), (-1.5, 0.8, 1.8)),
 }
 WHO = {"a": (papa, PA, "pa"), "p": (pappu, PP, "pp"), "m": (mummy, PM, "pm")}
 for i, s in each_scene():
@@ -57,8 +57,8 @@ for i, s in each_scene():
     for k, (d, xy, pk) in WHO.items():
         if k not in show_: hide(d); continue
         pose = s.get(pk, "stand"); face = "-y"
-        if sh == "stove" and k == "a": xy = (-0.5, 2.6); face = "+x-y"
-        if sh == "two_ap": face = {"a": "-x-y", "p": "+x-y"}[k]; xy = {"a": (1.4, 0.8), "p": (-1.4, 0.8)}[k]
+        if sh == "stove" and k == "a": xy = (0.1, 2.6); face = "+x-y"
+        if sh == "two_ap": face = {"a": "-x-y", "p": "+x-y"}[k]; xy = {"a": (-0.2, 0.8), "p": (-2.9, 0.8)}[k]
         put_person(d, xy, face, pose)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
     # neighbour's cooker weight hops while it whistles (nb=1)
