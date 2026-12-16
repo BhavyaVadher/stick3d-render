@@ -1,0 +1,187 @@
+{
+ "title": "Papa Ne Dal Banayi, Seeti Padosi Ki Thi",
+ "slug": "papa_chef_seeti",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/papa_chef_seeti.py",
+ "premise": "Papa cooks Sunday dal and promises to count four cooker whistles; the whistles he counts are the neighbour's cooker, so their own dal is raw.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Aaj Sunday ki dal main banaunga!",
+   "speak": "आज संडे की दाल मैं बनाऊँगा!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "pa": "cheer",
+   "pa2": "brave",
+   "texts": [
+    {
+     "text": "PAPA BANE CHEF",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Papa, aap aur kitchen mein?!",
+   "speak": "पापा, आप और किचन में?!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "shock",
+   "pp2": "point"
+  },
+  {
+   "say": "Theek hai! Chaar seeti ginna, phir gas band.",
+   "speak": "ठीक है! चार सीटी गिनना, फिर गैस बंद।",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "point",
+   "pm2": "stand"
+  },
+  {
+   "say": "Tension mat lo, main ginta hoon!",
+   "speak": "टेंशन मत लो, मैं गिनता हूँ!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "pa": "brave",
+   "pa2": "cheer"
+  },
+  {
+   "say": "Ek... do... teen... chaar! Gas band!",
+   "speak": "एक... दो... तीन... चार! गैस बंद!",
+   "voice": "hm_omega",
+   "shot": [
+    "stove",
+    "cu_a2"
+   ],
+   "show": [
+    "a"
+   ],
+   "pa": "think",
+   "pa2": "cheer",
+   "sfx": "rattle",
+   "sfx_at": 0.1,
+   "nb": 1
+  },
+  {
+   "say": "Papa, hamara cooker toh chup tha!",
+   "speak": "पापा, हमारा कुकर तो चुप था!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "think",
+   "pp2": "shock"
+  },
+  {
+   "say": "Chup? Seeti toh aa rahi thi!",
+   "speak": "चुप? सीटी तो आ रही थी!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "pa": "no",
+   "pa2": "point"
+  },
+  {
+   "say": "Woh padosi ke ghar ka cooker tha!",
+   "speak": "वो पड़ोसी के घर का कुकर था!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "point",
+   "pp2": "point",
+   "nb": 1
+  },
+  {
+   "say": "Hain?! Padosi ka?!",
+   "speak": "हैं?! पड़ोसी का?!",
+   "voice": "hm_omega",
+   "shot": "two_ap",
+   "show": [
+    "a",
+    "p"
+   ],
+   "pa": "shock",
+   "pp": "point",
+   "nb": 1,
+   "sfx": "boing",
+   "sfx_at": 0.2
+  },
+  {
+   "say": "Papa! Hamari dal toh kachchi hai!",
+   "speak": "पापा! हमारी दाल तो कच्ची है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "angry",
+   "pm2": "point"
+  },
+  {
+   "say": "Par padosi ki dal toh perfect pak gayi!",
+   "speak": "पर पड़ोसी की दाल तो परफेक्ट पक गई!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "pa": "sad",
+   "pa2": "brave",
+   "texts": [
+    {
+     "text": "PADOSI KI DAL PAK GAYI",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.45
+  },
+  {
+   "say": "Tag karo us dost ko jiske papa chef bante hain!",
+   "speak": "टैग करो उस दोस्त को जिसके पापा शेफ बनते हैं!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "cheer",
+   "pp2": "wave",
+   "texts": [
+    {
+     "text": "TAG KARO US DOST KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
