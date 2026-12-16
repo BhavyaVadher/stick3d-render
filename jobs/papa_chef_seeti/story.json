@@ -47,8 +47,8 @@
    "pp2": "point"
   },
   {
-   "say": "Theek hai! Chaar seeti ginna, phir gas band.",
-   "speak": "ठीक है! चार सीटी गिनना, फिर गैस बंद।",
+   "say": "Dekho, chaar seeti ginna, phir gas band.",
+   "speak": "देखो, चार सीटी गिनना, फिर गैस बंद।",
    "voice": "hf_alpha",
    "shot": "cu_m",
    "show": [
@@ -58,8 +58,8 @@
    "pm2": "stand"
   },
   {
-   "say": "Tension mat lo, main ginta hoon!",
-   "speak": "टेंशन मत लो, मैं गिनता हूँ!",
+   "say": "Tension mat lo, main gin lunga!",
+   "speak": "टेंशन मत लो, मैं गिन लूँगा!",
    "voice": "hm_omega",
    "shot": "cu_a2",
    "show": [
@@ -72,10 +72,7 @@
    "say": "Ek... do... teen... chaar! Gas band!",
    "speak": "एक... दो... तीन... चार! गैस बंद!",
    "voice": "hm_omega",
-   "shot": [
-    "stove",
-    "cu_a2"
-   ],
+   "shot": "stove",
    "show": [
     "a"
    ],
@@ -135,8 +132,8 @@
    "sfx_at": 0.2
   },
   {
-   "say": "Papa! Hamari dal toh kachchi hai!",
-   "speak": "पापा! हमारी दाल तो कच्ची है!",
+   "say": "Sunte ho! Hamari dal toh kachchi hai!",
+   "speak": "सुनते हो! हमारी दाल तो कच्ची है!",
    "voice": "hf_alpha",
    "shot": "cu_m2",
    "show": [
