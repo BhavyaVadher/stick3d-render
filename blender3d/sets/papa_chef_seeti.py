@@ -33,6 +33,8 @@ nbk = empty("nbcooker", (WX, 5.6, 3.0), room); mm = col((0.8, 0.82, 0.86), 0.3, 
 cyl(0.45, 0.65, (0, 0, 0.33), mm, nbk); cyl(0.48, 0.1, (0, 0, 0.7), mm, nbk)
 nbw = cyl(0.07, 0.12, (WX, 5.6, 3.8), col((0.1, 0.1, 0.1), 0.5), room)
 nbw.name = "nbw"
+puffs = [sph(0.17 + 0.05 * k, (WX + (-0.25, 0.2, -0.1)[k], 5.45, 4.45 + 0.4 * k), col((1, 1, 1), 0.9, emit=0.5), room, scale=(1.3, 0.7, 1)) for k in range(3)]
+for q in puffs: show(q, 1, False)
 
 pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8), hair=(0.1, 0.07, 0.05))
 mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8), hair=(0.08, 0.05, 0.04), bun=True, dress=True)
@@ -46,7 +48,7 @@ SHOTS = {
     "cu_a": cu(PA[0], PA[1], 6.4, 5.8), "cu_a2": cu(PA[0] - 0.1, PA[1], 5.8, 6.4),
     "cu_p": cu(PP[0], PP[1], 6.4, 5.8), "cu_p2": cu(PP[0], PP[1], 5.8, 6.4),
     "cu_m": cu(PM[0], PM[1], 6.4, 5.8), "cu_m2": cu(PM[0], PM[1], 5.8, 6.4),
-    "stove": ((-0.3, -7.0, 2.5), (-0.3, 3.5, 1.9), (-0.3, -6.2, 2.4), (-0.3, 3.5, 1.9)),
+    "stove": ((0.1, -5.6, 2.6), (0.1, 3.5, 2.2), (0.1, -4.9, 2.5), (0.1, 3.5, 2.2)),
     "two_ap": ((-1.5, -9.4, 2.8), (-1.5, 0.8, 1.8), (-1.5, -8.8, 2.7), (-1.5, 0.8, 1.8)),
 }
 WHO = {"a": (papa, PA, "pa"), "p": (pappu, PP, "pp"), "m": (mummy, PM, "pm")}
@@ -57,14 +59,19 @@ for i, s in each_scene():
     for k, (d, xy, pk) in WHO.items():
         if k not in show_: hide(d); continue
         pose = s.get(pk, "stand"); face = "-y"
-        if sh == "stove" and k == "a": xy = (0.1, 2.6); face = "+x-y"
+        if sh == "stove" and k == "a": xy = (-0.4, 2.6); face = "-x-y"
         if sh == "two_ap": face = {"a": "-x-y", "p": "+x-y"}[k]; xy = {"a": (-0.2, 0.8), "p": (-2.9, 0.8)}[k]
         put_person(d, xy, face, pose)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
     # neighbour's cooker weight hops while it whistles (nb=1)
     if s.get("nb"):
         for k in range(0, S.n, 3):
-            nbw.location = (WX, 5.6, 3.8 + (0.18 if (k // 3) % 2 else 0)); key(nbw, S.f0 + k, "location")
+            f = S.f0 + k; up = (k // 3) % 2
+            nbw.location = (WX, 5.6, 3.8 + (0.18 if up else 0)); key(nbw, f, "location")
+            nbk.rotation_euler = (0, 0, R(4 if up else -4)); key(nbk, f, "rotation_euler")
+            for j, q in enumerate(puffs): show(q, f, (k // 3 + j) % 3 != 0)
     else:
         nbw.location = (WX, 5.6, 3.8); key(nbw, S.f0, "location"); key(nbw, S.f1, "location")
-finish(linear=("nbw",))
+        nbk.rotation_euler = (0, 0, 0); key(nbk, S.f0, "rotation_euler"); key(nbk, S.f1, "rotation_euler")
+        for q in puffs: show(q, S.f0, False)
+finish(linear=("nbw", "nbcooker"))
