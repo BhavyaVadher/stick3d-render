@@ -1,2 +1,2 @@
-SPOT DONE one of the owl's eyes
-SPOT FAIL [{"area": 544, "box": [939, 402, 970, 427]}] | touches the border
+SPOT DONE one tent colour
+SPOT FAIL [{"area": 16727, "box": [718, 381, 936, 495]}] | area 16727 outside 60..6000

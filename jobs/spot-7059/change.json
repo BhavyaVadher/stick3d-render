@@ -1,7 +1,7 @@
 {
- "label": "one of the owl's eyes",
+ "label": "one tent colour",
  "kind": "colour",
- "pick": 3,
+ "pick": 5,
  "n_candidates": 12,
  "all": [
   "one star in the sky",

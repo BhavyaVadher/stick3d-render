@@ -2,16 +2,16 @@
  "ok": false,
  "regions": [
   {
-   "area": 544,
+   "area": 16727,
    "box": [
-    939,
-    402,
-    970,
-    427
+    718,
+    381,
+    936,
+    495
    ]
   }
  ],
  "why": [
-  "touches the border"
+  "area 16727 outside 60..6000"
  ]
 }
