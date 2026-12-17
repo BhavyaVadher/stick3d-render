@@ -1,7 +1,7 @@
 {
- "label": "the paddle in the canoe",
- "kind": "missing",
- "pick": 2,
+ "label": "one lantern is off",
+ "kind": "colour",
+ "pick": 6,
  "n_candidates": 12,
  "all": [
   "one star in the sky",

@@ -1,2 +1,2 @@
-SPOT DONE the paddle in the canoe
-SPOT OK [{"area": 952, "box": [417, 364, 454, 443]}]
+SPOT DONE one lantern is off
+SPOT FAIL [{"area": 941, "box": [498, 384, 679, 553]}, {"area": 3634, "box": [188, 470, 324, 600]}] | 2 regions (need exactly 1)
