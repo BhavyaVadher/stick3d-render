@@ -35,7 +35,13 @@ pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8)
 aunty = person("aunty", col((0.2, 0.55, 0.45), 0.8), col((0.2, 0.55, 0.45), 0.8), hair=(0.25, 0.22, 0.22), bun=True, dress=True)
 
 PM, PP, PA = (1.3, 1.0), (-2.4, 0.8), (14.0, 2.3)
-def cu(x, y, d0, d1, z=2.0, tz=1.85):
+# video-call screen border around Aunty's shots (dark frame): she is on a call, not in the room
+BZ = col((0.05, 0.05, 0.07), 0.5); BY = 4.0
+cube((1.6, 0.2, 14), (PA[0] - 2.4, BY, 3.0), BZ, room); cube((1.6, 0.2, 14), (PA[0] + 2.4, BY, 3.0), BZ, room)
+cube((6.5, 0.2, 2.0), (PA[0], BY, 5.3), BZ, room)
+cube((0.35, 0.2, 0.35), (PA[0] + 1.3, BY - 0.05, 4.05), col((0.9, 0.15, 0.15), 0.4, emit=0.5), room)
+
+def cu(x, y, d0, d1, z=1.9, tz=1.5):
     return ((x, y - d0, z), (x, y, tz), (x, y - d1, z), (x, y, tz))
 SHOTS = {
     "cu_m": cu(PM[0], PM[1], 6.0, 5.6), "cu_m2": cu(PM[0] - 0.1, PM[1], 5.6, 6.0),
@@ -50,7 +56,7 @@ for i, s in each_scene():
     show_ = s.get("show", [])
     for k, (d, xy, pk) in WHO.items():
         if k not in show_: hide(d); continue
-        if s["shot"] == "two" and k == "p": xy = (-1.5, 0.8)
+        if s["shot"] == "two" and k == "p": xy = (-1.2, 0.8)
         put_person(d, xy, "-y", s.get(pk, "stand"))
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
 finish()

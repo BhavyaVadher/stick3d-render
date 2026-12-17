@@ -13,7 +13,7 @@
  "text_style": "sticker",
  "set": "blender3d/sets/mummy_mute_sharma.py",
  "premise": "Mummy gossips about Sharma aunty on a video call, thinking she is on mute; aunty heard everything, and Mummy saves herself by turning the insult into a compliment.",
- "lesson": "",
+ "lesson": "Gossip kam, tareef zyada.",
  "scenes": [
   {
    "say": "Sharma aunty phir shuru! Kitna bolti hain!",
@@ -47,8 +47,8 @@
    "pp2": "point"
   },
   {
-   "say": "Haan haan! Sirf unka mooh chal raha hai!",
-   "speak": "हाँ हाँ! सिर्फ़ उनका मुँह चल रहा है!",
+   "say": "Haan haan! Dekho, unka mooh chal raha hai!",
+   "speak": "हाँ हाँ! देखो, उनका मुँह चल रहा है!",
    "voice": "hf_alpha",
    "shot": "cu_m2",
    "show": [
@@ -58,18 +58,18 @@
    "pm2": "point"
   },
   {
-   "say": "Kamla, main sab sun rahi hoon.",
-   "speak": "कमला, मैं सब सुन रही हूँ।",
+   "say": "Pappu ki mummy, main sab sun rahi hoon.",
+   "speak": "पप्पू की मम्मी, मैं सब सुन रही हूँ।",
    "voice": "hf_beta",
    "shot": "cu_a",
    "show": [
     "a"
    ],
-   "pa": "angry",
-   "pa2": "no",
+   "pa": "point",
+   "pa2": "angry",
    "texts": [
     {
-     "text": "MUTE NAHI THA!",
+     "text": "SHARMA AUNTY ON CALL",
      "y": 0.12,
      "at": 0.0
     }
@@ -115,15 +115,15 @@
    "pm2": "stand"
   },
   {
-   "say": "Haye Kamla! Itni tareef? Main toh sharma gayi!",
-   "speak": "हाय कमला! इतनी तारीफ़? मैं तो शरमा गई!",
+   "say": "Haye! Itni tareef? Main toh sharma gayi!",
+   "speak": "हाय! इतनी तारीफ़? मैं तो शरमा गई!",
    "voice": "hf_beta",
    "shot": "cu_a2",
    "show": [
     "a"
    ],
    "pa": "cheer",
-   "pa2": "wave",
+   "pa2": "point",
    "texts": [
     {
      "text": "SHARMA GAYI!",
@@ -149,8 +149,8 @@
    "pp2": "wave"
   },
   {
-   "say": "Beta, bees saal ka tajurba hai!",
-   "speak": "बेटा, बीस साल का तजुर्बा है!",
+   "say": "Beta, bees saal ka tajurba! Ab sirf tareef!",
+   "speak": "बेटा, बीस साल का तजुर्बा! अब सिर्फ़ तारीफ़!",
    "voice": "hf_alpha",
    "shot": "cu_m",
    "show": [
