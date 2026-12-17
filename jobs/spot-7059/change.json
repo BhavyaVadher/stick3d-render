@@ -1,7 +1,7 @@
 {
- "label": "one star in the sky",
- "kind": "missing",
- "pick": 0,
+ "label": "one of the owl's eyes",
+ "kind": "colour",
+ "pick": 3,
  "n_candidates": 12,
  "all": [
   "one star in the sky",
