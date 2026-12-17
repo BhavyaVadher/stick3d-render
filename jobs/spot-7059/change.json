@@ -1,7 +1,7 @@
 {
- "label": "one tent colour",
- "kind": "colour",
- "pick": 5,
+ "label": "the paddle in the canoe",
+ "kind": "missing",
+ "pick": 2,
  "n_candidates": 12,
  "all": [
   "one star in the sky",
