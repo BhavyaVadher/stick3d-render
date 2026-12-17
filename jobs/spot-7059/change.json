@@ -1,7 +1,7 @@
 {
- "label": "one lantern is off",
- "kind": "colour",
- "pick": 6,
+ "label": "the flag on a tent",
+ "kind": "missing",
+ "pick": 4,
  "n_candidates": 12,
  "all": [
   "one star in the sky",
