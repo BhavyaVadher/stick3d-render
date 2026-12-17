@@ -1,0 +1,183 @@
+{
+ "title": "Mummy Ne Mute Nahi Kiya! Sharma Aunty Sab Sun Gayi",
+ "slug": "mummy_mute_sharma",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/mummy_mute_sharma.py",
+ "premise": "Mummy gossips about Sharma aunty on a video call, thinking she is on mute; aunty heard everything, and Mummy saves herself by turning the insult into a compliment.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Sharma aunty phir shuru! Kitna bolti hai!",
+   "speak": "शर्मा आंटी फिर शुरू! कितना बोलती हैं!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "angry",
+   "pm2": "point",
+   "texts": [
+    {
+     "text": "MUMMY KI VIDEO CALL",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Mummy, aap mute pe ho na?",
+   "speak": "मम्मी, आप म्यूट पे हो ना?",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "shock",
+   "pp2": "point"
+  },
+  {
+   "say": "Haan haan! Sirf unka mooh chal raha hai!",
+   "speak": "हाँ हाँ! सिर्फ़ उनका मुँह चल रहा है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "brave",
+   "pm2": "point"
+  },
+  {
+   "say": "Kamla, main sab sun rahi hoon.",
+   "speak": "कमला, मैं सब सुन रही हूँ।",
+   "voice": "hf_beta",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "pa": "angry",
+   "pa2": "no",
+   "texts": [
+    {
+     "text": "MUTE NAHI THA!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Mummy... mute dabaya hi nahi tha!",
+   "speak": "मम्मी... म्यूट दबाया ही नहीं था!",
+   "voice": "hm_psi",
+   "shot": "two",
+   "show": [
+    "m",
+    "p"
+   ],
+   "pm": "scared",
+   "pp": "point",
+   "pp2": "shock"
+  },
+  {
+   "say": "Haye Ram!",
+   "speak": "हाय राम!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "scared",
+   "pm2": "shock",
+   "sfx": "thud",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Arre aunty! Maine kaha, kitna sundar bolti hain!",
+   "speak": "अरे आंटी! मैंने कहा, कितना सुंदर बोलती हैं!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "cheer",
+   "pm2": "brave"
+  },
+  {
+   "say": "Haww Kamla! Itni tareef? Main toh sharma gayi!",
+   "speak": "हाय कमला! इतनी तारीफ़? मैं तो शरमा गई!",
+   "voice": "hf_beta",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "pa": "cheer",
+   "pa2": "wave",
+   "texts": [
+    {
+     "text": "SHARMA GAYI!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.4
+  },
+  {
+   "say": "Mummy, aap toh bach gayi!",
+   "speak": "मम्मी, आप तो बच गईं!",
+   "voice": "hm_psi",
+   "shot": "two",
+   "show": [
+    "m",
+    "p"
+   ],
+   "pm": "stand",
+   "pm2": "brave",
+   "pp": "cheer",
+   "pp2": "wave"
+  },
+  {
+   "say": "Beta, bees saal ka tajurba hai!",
+   "speak": "बेटा, बीस साल का तजुर्बा है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "brave",
+   "pm2": "cheer",
+   "sfx": "chime",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tag karo us dost ko, jiski mummy ko mute karna nahi aata!",
+   "speak": "टैग करो उस दोस्त को, जिसकी मम्मी को म्यूट करना नहीं आता!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "cheer",
+   "pp2": "wave",
+   "texts": [
+    {
+     "text": "TAG KARO US DOST KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
