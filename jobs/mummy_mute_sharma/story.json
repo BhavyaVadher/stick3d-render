@@ -1,5 +1,5 @@
 {
- "title": "Mummy Ne Mute Nahi Kiya! Sharma Aunty Sab Sun Gayi",
+ "title": "Mummy Ne Mute Nahi Kiya! Sharma Aunty Ne Sab Sun Liya",
  "slug": "mummy_mute_sharma",
  "format_kind": "hindi_comedy_3d",
  "lang": "hi",
@@ -16,7 +16,7 @@
  "lesson": "",
  "scenes": [
   {
-   "say": "Sharma aunty phir shuru! Kitna bolti hai!",
+   "say": "Sharma aunty phir shuru! Kitna bolti hain!",
    "speak": "शर्मा आंटी फिर शुरू! कितना बोलती हैं!",
    "voice": "hf_alpha",
    "shot": "cu_m",
@@ -91,8 +91,8 @@
    "pp2": "shock"
   },
   {
-   "say": "Haye Ram!",
-   "speak": "हाय राम!",
+   "say": "Haye re!",
+   "speak": "हाय रे!",
    "voice": "hf_alpha",
    "shot": "cu_m",
    "show": [
@@ -115,7 +115,7 @@
    "pm2": "brave"
   },
   {
-   "say": "Haww Kamla! Itni tareef? Main toh sharma gayi!",
+   "say": "Haye Kamla! Itni tareef? Main toh sharma gayi!",
    "speak": "हाय कमला! इतनी तारीफ़? मैं तो शरमा गई!",
    "voice": "hf_beta",
    "shot": "cu_a2",
@@ -135,7 +135,7 @@
    "sfx_at": 0.4
   },
   {
-   "say": "Mummy, aap toh bach gayi!",
+   "say": "Mummy, aap toh bach gayin!",
    "speak": "मम्मी, आप तो बच गईं!",
    "voice": "hm_psi",
    "shot": "two",
@@ -162,8 +162,8 @@
    "sfx_at": 0.0
   },
   {
-   "say": "Tag karo us dost ko, jiski mummy ko mute karna nahi aata!",
-   "speak": "टैग करो उस दोस्त को, जिसकी मम्मी को म्यूट करना नहीं आता!",
+   "say": "Tag karo us dost ko, jo mute karna bhool jata hai!",
+   "speak": "टैग करो उस दोस्त को, जो म्यूट करना भूल जाता है!",
    "voice": "hm_psi",
    "shot": "cu_p2",
    "show": [
