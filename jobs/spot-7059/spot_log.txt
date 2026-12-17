@@ -1,0 +1,2 @@
+SPOT DONE one star in the sky
+SPOT FAIL [{"area": 192, "box": [127, 71, 143, 88]}, {"area": 170, "box": [311, 490, 345, 504]}] | 2 regions (need exactly 1)
