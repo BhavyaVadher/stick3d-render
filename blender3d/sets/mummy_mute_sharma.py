@@ -38,10 +38,10 @@ PM, PP, PA = (1.3, 1.0), (-2.4, 0.8), (14.0, 2.3)
 def cu(x, y, d0, d1, z=2.0, tz=1.85):
     return ((x, y - d0, z), (x, y, tz), (x, y - d1, z), (x, y, tz))
 SHOTS = {
-    "cu_m": cu(PM[0], PM[1], 4.8, 4.3), "cu_m2": cu(PM[0] - 0.1, PM[1], 4.3, 4.8),
-    "cu_p": cu(PP[0], PP[1], 4.8, 4.3), "cu_p2": cu(PP[0], PP[1], 4.3, 4.8),
-    "cu_a": cu(PA[0], PA[1], 4.8, 4.3), "cu_a2": cu(PA[0] - 0.1, PA[1], 4.3, 4.8),
-    "two": ((-0.15, -9.8, 2.8), (-0.15, 0.8, 1.9), (-0.15, -9.2, 2.7), (-0.15, 0.8, 1.9)),
+    "cu_m": cu(PM[0], PM[1], 6.0, 5.6), "cu_m2": cu(PM[0] - 0.1, PM[1], 5.6, 6.0),
+    "cu_p": cu(PP[0], PP[1], 6.0, 5.6), "cu_p2": cu(PP[0], PP[1], 5.6, 6.0),
+    "cu_a": cu(PA[0], PA[1], 6.0, 5.6), "cu_a2": cu(PA[0] - 0.1, PA[1], 5.6, 6.0),
+    "two": ((-0.3, -10.6, 2.8), (-0.3, 0.8, 1.9), (-0.3, -10.0, 2.7), (-0.3, 0.8, 1.9)),
 }
 WHO = {"m": (mummy, PM, "pm"), "p": (pappu, PP, "pp"), "a": (aunty, PA, "pa")}
 for i, s in each_scene():
@@ -50,7 +50,7 @@ for i, s in each_scene():
     show_ = s.get("show", [])
     for k, (d, xy, pk) in WHO.items():
         if k not in show_: hide(d); continue
-        if s["shot"] == "two" and k == "p": xy = (-1.6, 0.8)
+        if s["shot"] == "two" and k == "p": xy = (-1.5, 0.8)
         put_person(d, xy, "-y", s.get(pk, "stand"))
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
 finish()
