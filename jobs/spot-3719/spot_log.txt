@@ -1,0 +1,2 @@
+SPOT DONE one swing seat colour
+SPOT OK [{"area": 538, "box": [434, 426, 470, 443]}]
