@@ -24,7 +24,7 @@
     "m"
    ],
    "pm": "angry",
-   "pm2": "point",
+   "pm2": "no",
    "texts": [
     {
      "text": "PAPPU KA NIBANDH",
@@ -119,7 +119,7 @@
     "m"
    ],
    "pm": "angry",
-   "pm2": "point",
+   "pm2": "brave",
    "texts": [
     {
      "text": "ATM CHARGE",
@@ -169,7 +169,7 @@
     "p"
    ],
    "pp": "cheer",
-   "pp2": "point"
+   "pp2": "cheer"
   },
   {
    "say": "Sorry beta, balance zero hai!",
