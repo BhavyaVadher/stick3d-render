@@ -1,0 +1,213 @@
+{
+ "title": "Mummy Ne Pappu Ka Essay Padha: ATM Ka Charge Lag Gaya",
+ "slug": "pappu_essay_atm",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/pappu_essay_atm.py",
+ "premise": "Mummy reads Pappu's 'Meri Mummy' essay, melts, then hits the last line comparing her to an ATM; she charges one hug, then announces balance zero.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Pappu! Yeh nibandh tune likha hai?!",
+   "speak": "पप्पू! यह निबंध तूने लिखा है?!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "angry",
+   "pm2": "point",
+   "texts": [
+    {
+     "text": "PAPPU KA NIBANDH",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Kya hua mummy? Galti hui?",
+   "speak": "क्या हुआ मम्मी? गलती हुई?",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "scared",
+   "pp2": "shock"
+  },
+  {
+   "say": "Meri mummy sabse achhi hain... haye!",
+   "speak": "मेरी मम्मी सबसे अच्छी हैं... हाय!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "sad",
+   "pm2": "cheer"
+  },
+  {
+   "say": "Dil se likha hai, mummy!",
+   "speak": "दिल से लिखा है, मम्मी!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "brave",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Mere bachche! Ab aakhri line.",
+   "speak": "मेरे बच्चे! अब आख़िरी लाइन।",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "cheer",
+   "pm2": "stand"
+  },
+  {
+   "say": "Meri mummy ATM hain: dil se maango, mil jata hai!",
+   "speak": "मेरी मम्मी एटीएम हैं: दिल से माँगो, मिल जाता है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "shock",
+   "pm2": "angry",
+   "texts": [
+    {
+     "text": "AAKHRI LINE?!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Mummy, woh toh tareef thi!",
+   "speak": "मम्मी, वो तो तारीफ़ थी!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "scared",
+   "pp2": "no"
+  },
+  {
+   "say": "ATM mein zyada nikalo, charge lagta hai!",
+   "speak": "एटीएम में ज़्यादा निकालो, चार्ज लगता है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "angry",
+   "pm2": "point",
+   "texts": [
+    {
+     "text": "ATM CHARGE",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "say": "Kitna charge, mummy?",
+   "speak": "कितना चार्ज, मम्मी?",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "sad",
+   "pp2": "think"
+  },
+  {
+   "say": "Ek jhappi! Idhar aao!",
+   "speak": "एक झप्पी! इधर आओ!",
+   "voice": "hf_alpha",
+   "shot": "two",
+   "show": [
+    "m",
+    "p"
+   ],
+   "pm": "cheer",
+   "pp": "shock",
+   "texts": [
+    {
+     "text": "CHARGE: EK JHAPPI",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "chime",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Sabse sasta ATM! Ab paanch sau milenge?",
+   "speak": "सबसे सस्ता एटीएम! अब पाँच सौ मिलेंगे?",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "cheer",
+   "pp2": "point"
+  },
+  {
+   "say": "Sorry beta, balance zero hai!",
+   "speak": "सॉरी बेटा, बैलेंस ज़ीरो है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "no",
+   "pm2": "brave",
+   "texts": [
+    {
+     "text": "BALANCE ZERO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tag karo us dost ko, jo mummy ko ATM samajhta hai!",
+   "speak": "टैग करो उस दोस्त को, जो मम्मी को एटीएम समझता है!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "wave",
+   "pp2": "cheer",
+   "texts": [
+    {
+     "text": "TAG KARO US DOST KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
