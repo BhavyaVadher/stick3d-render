@@ -43,8 +43,8 @@
    "show": [
     "p"
    ],
-   "pp": "scared",
-   "pp2": "shock"
+   "pp": "shock",
+   "pp2": "no"
   },
   {
    "say": "Meri mummy sabse achhi hain... haye!",
@@ -107,8 +107,8 @@
    "show": [
     "p"
    ],
-   "pp": "scared",
-   "pp2": "no"
+   "pp": "no",
+   "pp2": "sad"
   },
   {
    "say": "ATM mein zyada nikalo, charge lagta hai!",
@@ -137,7 +137,7 @@
     "p"
    ],
    "pp": "sad",
-   "pp2": "think"
+   "pp2": "brave"
   },
   {
    "say": "Ek jhappi! Idhar aao!",
