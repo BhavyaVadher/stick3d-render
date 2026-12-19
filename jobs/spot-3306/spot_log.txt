@@ -1,2 +1,2 @@
-SPOT DONE the cat's tail
-SPOT OK [{"area": 1227, "box": [356, 640, 415, 692]}]
+SPOT DONE one plum on the fruit stall
+SPOT OK [{"area": 608, "box": [820, 441, 851, 466]}]

@@ -1,7 +1,7 @@
 {
- "label": "the cat's tail",
- "kind": "missing",
- "pick": 29,
+ "label": "one plum on the fruit stall",
+ "kind": "colour",
+ "pick": 15,
  "n_candidates": 31,
  "all": [
   "one bird in the sky",
