@@ -23,13 +23,13 @@ s08_80 dadi         ok
 s09_25 pappu        ok
 s09_80 pappu        ok
 s10_25 dadi         ok
-s10_25 pappu        BAD cut by side edge (x -0.04-0.25)
+s10_25 pappu        ok
 s10_80 dadi         ok
-s10_80 pappu        BAD cut by side edge (x -0.08-0.22)
+s10_80 pappu        ok
 s11_25 papa         ok
 s11_80 papa         ok
 s12_25 dadi         ok
 s12_80 dadi         ok
 s13_25 pappu        ok
 s13_80 pappu        ok
-FRAMING: 2 BAD
+FRAMING: OK
