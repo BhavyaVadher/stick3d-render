@@ -14,12 +14,8 @@ for hx, wall, roof in ((-8.8, (0.9, 0.62, 0.62), (0.55, 0.3, 0.28)), (-1.5, (0.6
 cube((60, 0.4, 1.0), (0, 5.2, 0.5), col((0.75, 0.68, 0.58), 0.9), gully)
 cube((60, 0.45, 0.12), (0, 5.2, 1.04), col((0.55, 0.45, 0.38), 0.9), gully)
 tree(-15, 13, 1.5)
-# rangoli by Dadi's door (flat coloured discs)
-for r_, c_ in ((1.3, (0.9, 0.35, 0.4)), (0.95, (0.95, 0.8, 0.2)), (0.6, (0.3, 0.6, 0.85)), (0.3, (1, 1, 1))):
-    cyl(r_, 0.02, (4.8, 3.2, 0.03 + (1.3 - r_) * 0.02), col(c_, 0.8), gully, v=24)
-
 # stumps (fall backwards when bowled)
-stumps = empty("stumps", (0, 3.2, 0))
+stumps = empty("stumps", (0, 3.2, 0)); stumps.scale = (1.35, 1.35, 1.35)
 for sx in (-0.2, 0, 0.2): cyl(0.045, 1.4, (sx, 0, 0.7), col((0.85, 0.7, 0.45), 0.7), stumps, v=10)
 cube((0.2, 0.05, 0.05), (-0.1, 0, 1.42), col((0.95, 0.9, 0.6), 0.6), stumps); cube((0.2, 0.05, 0.05), (0.1, 0, 1.42), col((0.95, 0.9, 0.6), 0.6), stumps)
 # Papa's scooter (faces -y), parked right of the lane
@@ -67,16 +63,19 @@ for i, s in each_scene():
         stumps.rotation_euler = (R(-82), 0, 0); key(stumps, S.f1, "rotation_euler")
     else:
         stumps.rotation_euler = (R(-82), 0, 0) if i == 7 else (0, 0, 0); key(stumps, S.f0, "rotation_euler"); key(stumps, S.f1, "rotation_euler")
-    place(scooter, S.f0, (3.5, 3.2, 0) if i in (10, 11) else HIDE); place(scooter, S.f1, (3.5, 3.2, 0) if i in (10, 11) else HIDE)
+    scp = (1.9, 3.2, 0) if i == 11 else ((3.5, 3.2, 0) if i == 10 else HIDE)
+    place(scooter, S.f0, scp); place(scooter, S.f1, scp)
     # ball
     if i == 6: move(ball, S.f0, S.f1, BALL_HOME, (0, 3.0, 0.8))
     elif i == 7: move(ball, S.f0, S.f1, (-0.4, 3.5, 0.2), (-0.4, 3.5, 0.2))
     elif i == 10:
         place(ball, S.f0, (1.9, 0.6, 2.4)); place(ball, S.at(0.45), (2.7, 2.0, 5.5)); place(ball, S.f1, (3.5, 3.5, 1.5))
+    elif i == 11: move(ball, S.f0, S.f1, (1.9, 3.7, 1.35), (1.9, 3.7, 1.35))
     else: hide(ball)
     # bat: lies beside Pappu until Dadi takes it
-    if i in (6, 7): place(bat, S.f0, (-3.4, 0.5, 0.07), R(70)); bat.rotation_euler = (R(90), 0, R(70)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (-3.4, 0.5, 0.07))
+    if i in (6, 7):
+        bat.rotation_euler = (0, R(14), 0); place(bat, S.f0, (-0.7, 2.4, 0)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (-0.7, 2.4, 0))
     elif i == 10:
-        bat.rotation_euler = (0, R(-25), 0); place(bat, S.f0, (2.5, 0.4, 0)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (2.5, 0.4, 0))
+        bat.rotation_euler = (0, R(8), 0); place(bat, S.f0, (2.4, 0.5, 0)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (2.4, 0.5, 0))
     else: hide(bat)
 finish(linear=("ball", "stumps", "bat", "dadi", "pappu", "papa"))

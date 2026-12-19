@@ -96,8 +96,8 @@
    "show": [
     "p"
    ],
-   "pp": "cheer",
-   "pp2": "brave"
+   "pp": "brave",
+   "pp2": "cheer"
   },
   {
    "say": "Yeh lo, beta!",
@@ -163,7 +163,7 @@
     "p"
    ],
    "pp": "shock",
-   "pp2": "scared"
+   "pp2": "no"
   },
   {
    "say": "Chal, ball daal! Yeh chhakka!",
