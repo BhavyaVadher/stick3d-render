@@ -23,7 +23,7 @@ stumps = empty("stumps", (0, 3.2, 0))
 for sx in (-0.2, 0, 0.2): cyl(0.045, 1.4, (sx, 0, 0.7), col((0.85, 0.7, 0.45), 0.7), stumps, v=10)
 cube((0.2, 0.05, 0.05), (-0.1, 0, 1.42), col((0.95, 0.9, 0.6), 0.6), stumps); cube((0.2, 0.05, 0.05), (0.1, 0, 1.42), col((0.95, 0.9, 0.6), 0.6), stumps)
 # Papa's scooter (faces -y), parked right of the lane
-scooter = empty("scooter", (3.8, 3.2, 0), gully)
+scooter = empty("scooter", (3.5, 3.2, 0), gully)
 sb = col((0.2, 0.5, 0.7), 0.4)
 cube((0.9, 2.2, 0.55), (0, 0, 0.75), sb, scooter); cube((0.8, 0.9, 0.2), (0, 0.35, 1.1), col((0.12, 0.12, 0.14), 0.7), scooter)
 cube((0.5, 0.5, 1.1), (0, -0.95, 1.2), sb, scooter); cube((1.2, 0.1, 0.1), (0, -1.0, 1.85), col((0.1, 0.1, 0.1), 0.5), scooter)
@@ -46,7 +46,7 @@ SHOTS = {
     "cu_a": cu(PA[0], PA[1], 6.0, 5.6),
     "two":  ((0, -10.6, 2.8), (0, 0.8, 1.9), (0, -10.0, 2.7), (0, 0.8, 1.9)),
     "two2": ((-1.2, -10.2, 2.6), (0, 0.8, 1.9), (-0.4, -9.6, 2.6), (0, 0.8, 1.9)),
-    "wide": ((0.8, -9.8, 2.6), (1.4, 1.5, 2.0), (1.1, -9.2, 2.5), (1.6, 1.5, 2.0)),
+    "wide": ((0.5, -9.8, 2.6), (0.8, 1.5, 2.0), (0.7, -9.2, 2.5), (0.9, 1.5, 2.0)),
 }
 WHO = {"d": (dadi, PD, "pd"), "p": (pappu, PP, "pp"), "a": (papa, PA, "pa")}
 BALL_HOME = (1.1, 0.3, 1.8)
@@ -67,12 +67,12 @@ for i, s in each_scene():
         stumps.rotation_euler = (R(-82), 0, 0); key(stumps, S.f1, "rotation_euler")
     else:
         stumps.rotation_euler = (R(-82), 0, 0) if i == 7 else (0, 0, 0); key(stumps, S.f0, "rotation_euler"); key(stumps, S.f1, "rotation_euler")
-    place(scooter, S.f0, (3.8, 3.2, 0) if i in (10, 11) else HIDE); place(scooter, S.f1, (3.8, 3.2, 0) if i in (10, 11) else HIDE)
+    place(scooter, S.f0, (3.5, 3.2, 0) if i in (10, 11) else HIDE); place(scooter, S.f1, (3.5, 3.2, 0) if i in (10, 11) else HIDE)
     # ball
     if i == 6: move(ball, S.f0, S.f1, BALL_HOME, (0, 3.0, 0.8))
     elif i == 7: move(ball, S.f0, S.f1, (-0.4, 3.5, 0.2), (-0.4, 3.5, 0.2))
     elif i == 10:
-        place(ball, S.f0, (1.9, 0.6, 2.4)); place(ball, S.at(0.45), (2.9, 2.0, 5.5)); place(ball, S.f1, (3.8, 3.5, 1.5))
+        place(ball, S.f0, (1.9, 0.6, 2.4)); place(ball, S.at(0.45), (2.7, 2.0, 5.5)); place(ball, S.f1, (3.5, 3.5, 1.5))
     else: hide(ball)
     # bat: lies beside Pappu until Dadi takes it
     if i in (6, 7): place(bat, S.f0, (-3.4, 0.5, 0.07), R(70)); bat.rotation_euler = (R(90), 0, R(70)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (-3.4, 0.5, 0.07))
