@@ -74,8 +74,8 @@ for i, s in each_scene():
     else: hide(ball)
     # bat: lies beside Pappu until Dadi takes it
     if i in (6, 7):
-        bat.rotation_euler = (0, R(14), 0); place(bat, S.f0, (-0.7, 2.4, 0)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (-0.7, 2.4, 0))
+        bat.rotation_euler = (R(90), 0, R(25)); place(bat, S.f0, (-1.0, 1.9, 0.07)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (-1.0, 1.9, 0.07))
     elif i == 10:
-        bat.rotation_euler = (0, R(8), 0); place(bat, S.f0, (2.1, 0.5, 0)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (2.1, 0.5, 0))
+        bat.rotation_euler = (R(90), 0, R(70)); place(bat, S.f0, (2.3, 0.1, 0.07)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (2.3, 0.1, 0.07))
     else: hide(bat)
 finish(linear=("ball", "stumps", "bat", "dadi", "pappu", "papa"))
