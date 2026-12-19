@@ -1,0 +1,243 @@
+{
+ "title": "Dadi Ne Pappu Ko Bowled Kar Diya 😂 | Pappu Ki Duniya",
+ "slug": "dadi_ball_bowled",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/dadi_ball_bowled.py",
+ "premise": "Dadi confiscates Pappu's gully-cricket ball; he begs; she offers one over - out and he gets the ball back. Dadi bowls him out, then hits a six onto Papa's scooter and claims Man of the Match.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Pappu! Yeh ball ab meri hai!",
+   "speak": "पप्पू! यह बॉल अब मेरी है!",
+   "voice": "hf_beta",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "pd": "angry",
+   "pd2": "no",
+   "texts": [
+    {
+     "text": "DADI NE BALL LE LI",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Dadi, please! Match chal raha hai!",
+   "speak": "दादी, प्लीज़! मैच चल रहा है!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "shock",
+   "pp2": "sad"
+  },
+  {
+   "say": "Khidki toot jaati toh? Bilkul nahi!",
+   "speak": "खिड़की टूट जाती तो? बिल्कुल नहीं!",
+   "voice": "hf_beta",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "pd": "no",
+   "pd2": "angry"
+  },
+  {
+   "say": "Kuch bhi karunga, Dadi!",
+   "speak": "कुछ भी करूँगा, दादी!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "sad",
+   "pp2": "brave"
+  },
+  {
+   "say": "Ek ball mujhse khelo! Out nahi hua toh ball wapas!",
+   "speak": "एक बॉल मुझसे खेलो! आउट नहीं हुआ तो बॉल वापस!",
+   "voice": "hf_beta",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "pd": "think",
+   "pd2": "point",
+   "texts": [
+    {
+     "text": "EK BALL, EK SHART",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "chime",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Dadi se? Pakka! Chaliye!",
+   "speak": "दादी से? पक्का! चलिए!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "cheer",
+   "pp2": "brave"
+  },
+  {
+   "say": "Yeh lo, beta!",
+   "speak": "यह लो, बेटा!",
+   "voice": "hf_beta",
+   "shot": "two",
+   "show": [
+    "d",
+    "p"
+   ],
+   "pd": "cheer",
+   "pd2": "point",
+   "pp": "brave",
+   "texts": [
+    {
+     "text": "DADI KI BOWLING",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "whoosh",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Arre! Mera stump ud gaya?!",
+   "speak": "अरे! मेरा स्टंप उड़ गया?!",
+   "voice": "hm_psi",
+   "shot": "two2",
+   "show": [
+    "d",
+    "p"
+   ],
+   "pd": "cheer",
+   "pp": "shock",
+   "pp2": "scared",
+   "texts": [
+    {
+     "text": "BOWLED!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "thud",
+   "sfx_at": 0.15
+  },
+  {
+   "say": "Out! Ab ball meri, batting bhi meri!",
+   "speak": "आउट! अब बॉल मेरी, बैटिंग भी मेरी!",
+   "voice": "hf_beta",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "pd": "cheer",
+   "pd2": "cheer"
+  },
+  {
+   "say": "Dadi, aap batting karengi?!",
+   "speak": "दादी, आप बैटिंग करेंगी?!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "shock",
+   "pp2": "scared"
+  },
+  {
+   "say": "Chal, ball daal! Yeh chhakka!",
+   "speak": "चल, बॉल डाल! यह छक्का!",
+   "voice": "hf_beta",
+   "shot": "wide",
+   "show": [
+    "d",
+    "p"
+   ],
+   "pd": "cheer",
+   "pd2": "cheer",
+   "pp": "brave",
+   "pp2": "brave",
+   "texts": [
+    {
+     "text": "CHHAKKA!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.3
+  },
+  {
+   "say": "Maa! Chhakka mere scooter pe?!",
+   "speak": "माँ! छक्का मेरे स्कूटर पे?!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "pa": "shock",
+   "pa2": "angry",
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Beta, Man of the Match ko chai pilao!",
+   "speak": "बेटा, मैन ऑफ़ द मैच को चाय पिलाओ!",
+   "voice": "hf_beta",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "pd": "cheer",
+   "pd2": "cheer",
+   "texts": [
+    {
+     "text": "MAN OF THE MATCH: DADI",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "win",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tag karo us dost ko, jiski Dadi sabse badi player hai!",
+   "speak": "टैग करो उस दोस्त को, जिसकी दादी सबसे बड़ी प्लेयर है!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "wave",
+   "pp2": "cheer",
+   "texts": [
+    {
+     "text": "TAG KARO US DOST KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
