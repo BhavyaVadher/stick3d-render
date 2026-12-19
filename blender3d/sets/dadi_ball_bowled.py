@@ -69,13 +69,13 @@ for i, s in each_scene():
     if i == 6: move(ball, S.f0, S.f1, BALL_HOME, (0, 3.0, 0.8))
     elif i == 7: move(ball, S.f0, S.f1, (-0.4, 3.5, 0.2), (-0.4, 3.5, 0.2))
     elif i == 10:
-        place(ball, S.f0, (-0.4, 0.8, 1.7)); place(ball, S.at(0.25), (0.9, 0.5, 1.0)); place(ball, S.at(0.55), (2.7, 2.0, 5.5)); place(ball, S.f1, (3.5, 3.5, 1.5))
+        place(ball, S.f0, (-0.4, 0.8, 1.7)); place(ball, S.at(0.25), (0.45, 0.5, 1.1)); place(ball, S.at(0.55), (2.7, 2.0, 5.5)); place(ball, S.f1, (3.5, 3.5, 1.5))
     elif i == 11: move(ball, S.f0, S.f1, (1.5, 5.1, 1.35), (1.5, 5.1, 1.35))
     else: hide(ball)
     # bat: lies beside Pappu until Dadi takes it
     if i in (6, 7):
         bat.rotation_euler = (R(90), 0, R(25)); place(bat, S.f0, (-1.0, 1.9, 0.07)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (-1.0, 1.9, 0.07))
     elif i == 10:
-        bat.rotation_euler = (0, R(-25), 0); place(bat, S.f0, (0.55, 0.6, 0.0)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (0.55, 0.6, 0.0))
+        bat.rotation_euler = (0, R(-25), 0); place(bat, S.f0, (0.85, 0.7, 0.0)); key(bat, S.f0, "rotation_euler"); key(bat, S.f1, "rotation_euler"); place(bat, S.f1, (0.85, 0.7, 0.0))
     else: hide(bat)
 finish(linear=("ball", "stumps", "bat", "dadi", "pappu", "papa"))
