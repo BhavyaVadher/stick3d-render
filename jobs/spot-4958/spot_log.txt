@@ -1,0 +1,2 @@
+SPOT DONE a drawer knob
+SPOT OK [{"area": 313, "box": [307, 484, 327, 505]}]
