@@ -1,0 +1,225 @@
+{
+ "title": "Mummy Pro Gamer Nikli! Papa Ka Account Pakda Gaya",
+ "slug": "mummy_pro_gamer",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/mummy_pro_gamer.py",
+ "premise": "Pappu begs for five more minutes of video game; Mummy sits down to play and beats him in seconds; she has been secretly playing on Papa's account, so Papa's rank is really hers.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Mummy, bas paanch minute aur game!",
+   "speak": "मम्मी, बस पाँच मिनट और गेम!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "sad",
+   "pp2": "brave",
+   "texts": [
+    {
+     "text": "5 MINUTE AUR",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Paanch minute? Teen ghante ho gaye!",
+   "speak": "पाँच मिनट? तीन घंटे हो गए!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "angry",
+   "pm2": "no"
+  },
+  {
+   "say": "Please mummy, last level hai!",
+   "speak": "प्लीज़ मम्मी, लास्ट लेवल है!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "sad",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Theek hai. Controller idhar de.",
+   "speak": "ठीक है। कंट्रोलर इधर दे।",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "think",
+   "pm2": "brave"
+  },
+  {
+   "say": "Mummy, aap khelogi?!",
+   "speak": "मम्मी, आप खेलोगी?!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "shock",
+   "pp2": "point",
+   "texts": [
+    {
+     "text": "MUMMY KHELEGI?",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "say": "Chal, dekhte hain kaun jeetta hai.",
+   "speak": "चल, देखते हैं कौन जीतता है।",
+   "voice": "hf_alpha",
+   "shot": "two",
+   "show": [
+    "m",
+    "p"
+   ],
+   "pm": "hold",
+   "pp": "hold",
+   "pp2": "think",
+   "texts": [
+    {
+     "text": "MUMMY VS PAPPU",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "whoosh",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Arre! Mera character kahan gaya?!",
+   "speak": "अरे! मेरा करैक्टर कहाँ गया?!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "scared",
+   "pp2": "shock"
+  },
+  {
+   "say": "Ek, do, teen... game over!",
+   "speak": "एक, दो, तीन... गेम ओवर!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "cheer",
+   "pm2": "brave",
+   "texts": [
+    {
+     "text": "GAME OVER",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Mummy, yeh aapne kab seekha?!",
+   "speak": "मम्मी, यह आपने कब सीखा?!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "shock",
+   "pp2": "point"
+  },
+  {
+   "say": "Jab tu school mein hota hai!",
+   "speak": "जब तू स्कूल में होता है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "brave",
+   "pm2": "stand",
+   "texts": [
+    {
+     "text": "MUMMY KA SECRET",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "say": "Mummy! Mere account se khelti ho?!",
+   "speak": "मम्मी! मेरे अकाउंट से खेलती हो?!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "pa": "shock",
+   "pa2": "angry",
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Haan! Tumhara rank meri wajah se hai!",
+   "speak": "हाँ! तुम्हारा रैंक मेरी वजह से है!",
+   "voice": "hf_alpha",
+   "shot": "two_ma",
+   "show": [
+    "m",
+    "a"
+   ],
+   "pm": "cheer",
+   "pa": "shock",
+   "pa2": "sad",
+   "texts": [
+    {
+     "text": "RANK KISKA?",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tag karo us dost ko, jiski mummy gamer hai!",
+   "speak": "टैग करो उस दोस्त को, जिसकी मम्मी गेमर है!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "wave",
+   "pp2": "cheer",
+   "texts": [
+    {
+     "text": "TAG KARO US DOST KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
