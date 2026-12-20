@@ -1,7 +1,7 @@
 {
- "label": "the centre of one sunflower",
- "kind": "colour",
- "pick": 12,
+ "label": "the exhaust pipe on the tractor",
+ "kind": "missing",
+ "pick": 10,
  "n_candidates": 16,
  "all": [
   "one bird in the sky",

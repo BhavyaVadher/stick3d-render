@@ -1,2 +1,2 @@
-SPOT DONE the centre of one sunflower
-SPOT FAIL [] | 0 regions (need exactly 1)
+SPOT DONE the exhaust pipe on the tractor
+SPOT OK [{"area": 1948, "box": [135, 425, 190, 499]}]
