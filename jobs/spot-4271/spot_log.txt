@@ -1,2 +1,2 @@
-SPOT DONE a black spot on a cow
+SPOT DONE the centre of one sunflower
 SPOT FAIL [] | 0 regions (need exactly 1)

@@ -1,7 +1,7 @@
 {
- "label": "a black spot on a cow",
- "kind": "missing",
- "pick": 5,
+ "label": "the centre of one sunflower",
+ "kind": "colour",
+ "pick": 12,
  "n_candidates": 16,
  "all": [
   "one bird in the sky",
