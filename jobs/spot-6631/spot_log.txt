@@ -1,0 +1,2 @@
+SPOT DONE a seashell on the sand
+SPOT OK [{"area": 1186, "box": [216, 710, 267, 742]}]
