@@ -10,8 +10,9 @@ cube((60, 24, 0.1), (0, -4, 0.05), col((0.72, 0.58, 0.45), 0.5), room)          
 cube((40, 0.3, 20), (0, 6, 10), col((0.93, 0.72, 0.42), 0.9), room)                     # back wall (warm mustard, mid-tone)
 cube((40, 0.3, 0.35), (0, 5.8, 0.18), col((0.55, 0.38, 0.25), 0.8), room)
 # TV centred on the wall: screens are switched per scene (field "tv": play | over | rank)
-cube((3.0, 0.2, 1.8), (0, 5.6, 3.8), col((0.08, 0.08, 0.1), 0.4), room)
-scr_play = empty("scr_play", (0, 0, 0)); scr_over = empty("scr_over", (0, 0, 0)); scr_rank = empty("scr_rank", (0, 0, 0))
+tvroot = empty("tvroot", (0, 0, 0), room)
+cube((3.0, 0.2, 1.8), (0, 5.6, 3.8), col((0.08, 0.08, 0.1), 0.4), tvroot)
+scr_play = empty("scr_play", (0, 0, 0), tvroot); scr_over = empty("scr_over", (0, 0, 0), tvroot); scr_rank = empty("scr_rank", (0, 0, 0), tvroot)
 cube((2.7, 0.05, 1.5), (0, 5.48, 3.8), col((0.3, 0.75, 0.95), 0.3, emit=0.9), scr_play)
 cube((0.45, 0.04, 0.45), (-0.7, 5.44, 3.5), col((0.2, 0.45, 0.85), 0.4, emit=0.8), scr_play)
 cube((0.45, 0.04, 0.45), (0.5, 5.44, 3.5), col((0.85, 0.2, 0.35), 0.4, emit=0.8), scr_play)
@@ -64,6 +65,7 @@ POS = {"p": (pappu, PP, "pp"), "m": (mummy, PM, "pm"), "a": (papa, PA, "pa")}
 CTRL = {"p": (ctrl_p, "cp"), "m": (ctrl_m, "cm")}
 for i, s in each_scene():
     shot(s["shot"], SHOTS)
+    _tx = {"cu_p": PP[0], "cu_p2": PP[0], "cu_m": PM[0], "cu_m2": PM[0], "cu_a": PA[0]}.get(s["shot"], 0.0); place(tvroot, S.f0, (_tx, 0, 0)); place(tvroot, S.f1, (_tx, 0, 0))
     cam.data.lens = 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for k, (d, xy, pk) in POS.items():
@@ -76,4 +78,4 @@ for i, s in each_scene():
         showg(c, S.f0, v[0] == "1"); showg(c, S.at(0.5), v[-1] == "1"); showg(c, S.f1, v[-1] == "1")
     for nm, o in SCREENS.items():
         for f in (S.f0, S.f1): showg(o, f, nm == s.get("tv", "play"))
-finish()
+finish(constant=("tvroot",))
