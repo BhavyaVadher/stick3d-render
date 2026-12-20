@@ -8,10 +8,10 @@ s03_25 mummy        ok
 s03_80 mummy        ok
 s04_25 pappu        ok
 s04_80 pappu        ok
-s05_25 mummy        BAD cut by side edge (x 0.66-0.99)
-s05_25 pappu        BAD cut by side edge (x 0.02-0.32)
-s05_80 mummy        BAD cut by side edge (x 0.67-1.02)
-s05_80 pappu        BAD cut by side edge (x 0.02-0.32)
+s05_25 mummy        ok
+s05_25 pappu        ok
+s05_80 mummy        ok
+s05_80 pappu        ok
 s06_25 pappu        ok
 s06_80 pappu        ok
 s07_25 mummy        ok
@@ -22,10 +22,10 @@ s09_25 mummy        ok
 s09_80 mummy        ok
 s10_25 papa         ok
 s10_80 papa         ok
-s11_25 mummy        BAD cut by side edge (x 0.60-1.03)
-s11_25 papa         BAD cut by side edge (x -0.03-0.41)
-s11_80 mummy        BAD cut by side edge (x 0.59-1.01)
+s11_25 mummy        ok
+s11_25 papa         ok
+s11_80 mummy        ok
 s11_80 papa         ok
 s12_25 pappu        ok
 s12_80 pappu        ok
-FRAMING: 7 BAD
+FRAMING: OK
