@@ -23,8 +23,8 @@
    "show": [
     "p"
    ],
-   "pp": "sad",
-   "pp2": "brave",
+   "pp": "hold_sad",
+   "pp2": "hold_sad",
    "texts": [
     {
      "text": "5 MINUTE AUR",
@@ -33,7 +33,9 @@
     }
    ],
    "sfx": "pop",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "cp": "11",
+   "tv": "play"
   },
   {
    "say": "Paanch minute? Teen ghante ho gaye!",
@@ -44,7 +46,8 @@
     "m"
    ],
    "pm": "angry",
-   "pm2": "no"
+   "pm2": "no",
+   "tv": "play"
   },
   {
    "say": "Please mummy, last level hai!",
@@ -54,8 +57,10 @@
    "show": [
     "p"
    ],
-   "pp": "sad",
-   "pp2": "cheer"
+   "pp": "hold_sad",
+   "pp2": "hold_cheer",
+   "cp": "11",
+   "tv": "play"
   },
   {
    "say": "Theek hai. Controller idhar de.",
@@ -66,7 +71,9 @@
     "m"
    ],
    "pm": "think",
-   "pm2": "brave"
+   "pm2": "hold_smug",
+   "cm": "01",
+   "tv": "play"
   },
   {
    "say": "Mummy, aap khelogi?!",
@@ -76,15 +83,17 @@
    "show": [
     "p"
    ],
-   "pp": "shock",
-   "pp2": "point",
+   "pp": "hold_shock",
+   "pp2": "hold_shock",
    "texts": [
     {
      "text": "MUMMY KHELEGI?",
      "y": 0.12,
      "at": 0.0
     }
-   ]
+   ],
+   "cp": "11",
+   "tv": "play"
   },
   {
    "say": "Chal, dekhte hain kaun jeetta hai.",
@@ -97,7 +106,7 @@
    ],
    "pm": "hold",
    "pp": "hold",
-   "pp2": "think",
+   "pp2": "hold_think",
    "texts": [
     {
      "text": "MUMMY VS PAPPU",
@@ -106,7 +115,10 @@
     }
    ],
    "sfx": "whoosh",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "cm": "11",
+   "cp": "11",
+   "tv": "play"
   },
   {
    "say": "Arre! Mera character kahan gaya?!",
@@ -116,8 +128,10 @@
    "show": [
     "p"
    ],
-   "pp": "scared",
-   "pp2": "shock"
+   "pp": "hold_scared",
+   "pp2": "hold_shock",
+   "cp": "11",
+   "tv": "over"
   },
   {
    "say": "Ek, do, teen... game over!",
@@ -127,8 +141,8 @@
    "show": [
     "m"
    ],
-   "pm": "cheer",
-   "pm2": "brave",
+   "pm": "hold_cheer",
+   "pm2": "hold_smug",
    "texts": [
     {
      "text": "GAME OVER",
@@ -137,7 +151,9 @@
     }
    ],
    "sfx": "boing",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "cm": "11",
+   "tv": "over"
   },
   {
    "say": "Mummy, yeh aapne kab seekha?!",
@@ -147,8 +163,10 @@
    "show": [
     "p"
    ],
-   "pp": "shock",
-   "pp2": "point"
+   "pp": "hold_shock",
+   "pp2": "hold_sad",
+   "cp": "11",
+   "tv": "over"
   },
   {
    "say": "Jab tu school mein hota hai!",
@@ -158,15 +176,17 @@
    "show": [
     "m"
    ],
-   "pm": "brave",
-   "pm2": "stand",
+   "pm": "hold_smug",
+   "pm2": "hold_smug",
    "texts": [
     {
      "text": "MUMMY KA SECRET",
      "y": 0.12,
      "at": 0.0
     }
-   ]
+   ],
+   "cm": "11",
+   "tv": "over"
   },
   {
    "say": "Mummy! Mere account se khelti ho?!",
@@ -179,7 +199,8 @@
    "pa": "shock",
    "pa2": "angry",
    "sfx": "pop",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "tv": "rank"
   },
   {
    "say": "Haan! Tumhara rank meri wajah se hai!",
@@ -190,7 +211,7 @@
     "m",
     "a"
    ],
-   "pm": "cheer",
+   "pm": "hold_cheer",
    "pa": "shock",
    "pa2": "sad",
    "texts": [
@@ -201,7 +222,10 @@
     }
    ],
    "sfx": "boing",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "pm2": "hold_smug",
+   "cm": "11",
+   "tv": "rank"
   },
   {
    "say": "Tag karo us dost ko, jiski mummy gamer hai!",
@@ -219,7 +243,8 @@
      "y": 0.12,
      "at": 0.0
     }
-   ]
+   ],
+   "tv": "play"
   }
  ]
 }
