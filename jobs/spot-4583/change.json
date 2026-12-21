@@ -1,7 +1,7 @@
 {
- "label": "a shirt button on one person",
- "kind": "missing",
- "pick": 11,
+ "label": "one ornament on a tree",
+ "kind": "colour",
+ "pick": 4,
  "n_candidates": 15,
  "all": [
   "the smoke from a chimney",

@@ -1,2 +1,2 @@
-SPOT DONE a shirt button on one person
-SPOT OK [{"area": 218, "box": [256, 466, 273, 484]}]
+SPOT DONE one ornament on a tree
+SPOT FAIL [] | 0 regions (need exactly 1)
