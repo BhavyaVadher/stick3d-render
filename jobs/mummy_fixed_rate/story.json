@@ -1,0 +1,257 @@
+{
+ "title": "Mummy Ne Dukaan Sambhali: Fixed Rate! Bhaav-Taav Nahi Hota",
+ "slug": "mummy_fixed_rate",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/mummy_fixed_rate.py",
+ "premise": "Mummy bargains the sabziwala so hard he tells her to run the shop herself; as the new shopkeeper she refuses Pappu any discount: 'Fixed rate! Bhaav-taav nahi hota!' - 'Madam, ye toh meri line hai!'",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Bhaiya, tamatar sirf bees rupaye kilo lagao!",
+   "speak": "भैया, टमाटर सिर्फ़ बीस रुपये किलो लगाओ!",
+   "voice": "hf_alpha",
+   "shot": "cu_mf",
+   "show": [
+    "m",
+    "v"
+   ],
+   "pm": "angry",
+   "pm2": "no",
+   "pv": "stand",
+   "ph": 0,
+   "texts": [
+    {
+     "text": "BHAAV-TAAV",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Madam, saath rupaye kilo hain!",
+   "speak": "मैडम, साठ रुपये किलो हैं!",
+   "voice": "hm_omega",
+   "shot": "cu_vb",
+   "show": [
+    "m",
+    "v"
+   ],
+   "pv": "shock",
+   "pv2": "no",
+   "pm": "angry",
+   "ph": 0
+  },
+  {
+   "say": "Bees nahi? Toh pachees! Bas, aakhri bhaav!",
+   "speak": "बीस नहीं? तो पच्चीस! बस, आख़िरी भाव!",
+   "voice": "hf_alpha",
+   "shot": "cu_mf2",
+   "show": [
+    "m",
+    "v"
+   ],
+   "pm": "brave",
+   "pm2": "point",
+   "pv": "shock",
+   "ph": 0
+  },
+  {
+   "say": "Madam, aap hi dukaan chalao!",
+   "speak": "मैडम, आप ही दुकान चलाओ!",
+   "voice": "hm_omega",
+   "shot": "cu_vb2",
+   "show": [
+    "m",
+    "v"
+   ],
+   "pv": "sad",
+   "pv2": "angry",
+   "pm": "brave",
+   "ph": 0,
+   "texts": [
+    {
+     "text": "AAP HI CHALAO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Haan haan, hatiye! Dukaan ab meri!",
+   "speak": "हाँ हाँ, हटिए! दुकान अब मेरी!",
+   "voice": "hf_alpha",
+   "shot": "wide",
+   "show": [
+    "m",
+    "v"
+   ],
+   "pm": "cheer",
+   "pm2": "brave",
+   "pv": "shock",
+   "ph": 1,
+   "texts": [
+    {
+     "text": "DUKAAN MUMMY KI",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "whoosh",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Mummy, tamatar kya bhaav?",
+   "speak": "मम्मी, टमाटर क्या भाव?",
+   "voice": "hm_psi",
+   "shot": "cu_pf",
+   "show": [
+    "p",
+    "m"
+   ],
+   "pp": "stand",
+   "pp2": "think",
+   "pm": "hold",
+   "ph": 1
+  },
+  {
+   "say": "Saath rupaye kilo, beta.",
+   "speak": "साठ रुपये किलो, बेटा।",
+   "voice": "hf_alpha",
+   "shot": "cu_mb",
+   "show": [
+    "p",
+    "m"
+   ],
+   "pm": "brave",
+   "pm2": "hold",
+   "pp": "think",
+   "ph": 1
+  },
+  {
+   "say": "Mummy, thoda kam karo na!",
+   "speak": "मम्मी, थोड़ा कम करो ना!",
+   "voice": "hm_psi",
+   "shot": "cu_pf2",
+   "show": [
+    "p",
+    "m"
+   ],
+   "pp": "sad",
+   "pp2": "no",
+   "pm": "hold",
+   "ph": 1
+  },
+  {
+   "say": "Fixed rate! Bhaav-taav nahi hota!",
+   "speak": "फ़िक्स्ड रेट! भाव-ताव नहीं होता!",
+   "voice": "hf_alpha",
+   "shot": "three",
+   "show": [
+    "p",
+    "m",
+    "v"
+   ],
+   "pm": "angry",
+   "pm2": "no",
+   "pp": "shock",
+   "pv": "shock",
+   "ph": 1,
+   "texts": [
+    {
+     "text": "FIXED RATE!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Madam, ye toh meri line hai!",
+   "speak": "मैडम, ये तो मेरी लाइन है!",
+   "voice": "hm_omega",
+   "shot": "cu_vf",
+   "show": [
+    "v",
+    "m"
+   ],
+   "pv": "shock",
+   "pv2": "point",
+   "pm": "brave",
+   "ph": 1,
+   "texts": [
+    {
+     "text": "MERI LINE HAI!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Mummy, aap toh khud bhaav-taav karti ho!",
+   "speak": "मम्मी, आप तो ख़ुद भाव-ताव करती हो!",
+   "voice": "hm_psi",
+   "shot": "cu_pf",
+   "show": [
+    "p",
+    "m"
+   ],
+   "pp": "point",
+   "pp2": "shock",
+   "pm": "stand",
+   "ph": 1
+  },
+  {
+   "say": "Woh customer ka haq hai. Ab main dukaandaar hoon!",
+   "speak": "वो ग्राहक का हक़ है। अब मैं दुकानदार हूँ!",
+   "voice": "hf_alpha",
+   "shot": "cu_mb2",
+   "show": [
+    "p",
+    "m"
+   ],
+   "pm": "cheer",
+   "pm2": "brave",
+   "pp": "shock",
+   "ph": 1,
+   "sfx": "chime",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tag karo mummy jaisa bhaav-taav karne wala dost!",
+   "speak": "टैग करो मम्मी जैसा भाव-ताव करने वाला दोस्त!",
+   "voice": "hm_psi",
+   "shot": "cu_pf2",
+   "show": [
+    "p",
+    "m"
+   ],
+   "pp": "wave",
+   "pp2": "cheer",
+   "pm": "stand",
+   "ph": 1,
+   "texts": [
+    {
+     "text": "TAG KARO US DOST KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
