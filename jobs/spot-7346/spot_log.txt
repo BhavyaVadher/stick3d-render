@@ -1,2 +1,2 @@
-SPOT DONE a shirt button on one person
-SPOT OK [{"area": 199, "box": [61, 460, 78, 477]}]
+SPOT DONE the sled's rope
+SPOT OK [{"area": 3274, "box": [619, 653, 710, 704]}]
