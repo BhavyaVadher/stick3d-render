@@ -48,13 +48,14 @@ SHOTS = {
  "cu_pf": cu(FL, 5.6, 5.0), "cu_pf2": cu(FL, 5.0, 5.6, 0.3),
  "cu_vf": cu(FR, 5.6, 5.0),
  "wide": ((0.6, -8.6, 2.9), (0.6, 2.0, 2.2), (0.6, -8.0, 2.9), (0.6, 2.0, 2.2)),
- "three": ((1.0, -9.5, 3.0), (1.0, 1.8, 2.2), (1.0, -8.8, 3.0), (1.0, 1.8, 2.2)),
+ "three": ((1.2, -11.0, 3.0), (1.2, 1.8, 2.2), (1.2, -10.4, 3.0), (1.2, 1.8, 2.2)),
 }
 WHO = {"m": (mummy, "pm"), "p": (pappu, "pp"), "v": (veg, "pv")}
 for i, s in each_scene():
     shot(s["shot"], SHOTS)
-    cam.data.lens = 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
+    cam.data.lens = 28 if s["shot"] == "three" else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", []); lay = LAY[s.get("ph", 0)]
+    if s["shot"].startswith("cu_"): show_ = [{"m": "m", "p": "p", "v": "v"}[s["shot"][3]]]   # close-up: only the speaker is in the scene
     for k, (d, pk) in WHO.items():
         if k not in show_ or k not in lay: hide(d); continue
         put_person(d, lay[k], "-y", s.get(pk, "stand"))
