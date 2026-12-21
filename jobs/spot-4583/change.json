@@ -1,0 +1,25 @@
+{
+ "label": "a shirt button on one person",
+ "kind": "missing",
+ "pick": 11,
+ "n_candidates": 15,
+ "all": [
+  "the smoke from a chimney",
+  "a window light is off",
+  "the wreath on a door",
+  "one light bulb colour",
+  "one ornament on a tree",
+  "one ornament on a tree",
+  "the snowman's carrot nose",
+  "a snowman button",
+  "the snowman's scarf colour",
+  "the ribbon colour on a present",
+  "the sled's rope",
+  "a shirt button on one person",
+  "a shirt button on one person",
+  "the dog's collar colour",
+  "the dog's tail"
+ ],
+ "seed": 4583,
+ "theme": "snow"
+}
