@@ -62,7 +62,7 @@
     "v"
    ],
    "pm": "brave",
-   "pm2": "point",
+   "pm2": "angry",
    "pv": "shock",
    "ph": 0
   },
@@ -93,7 +93,7 @@
    "say": "Haan haan, hatiye! Dukaan ab meri!",
    "speak": "हाँ हाँ, हटिए! दुकान अब मेरी!",
    "voice": "hf_alpha",
-   "shot": "wide",
+   "shot": "two_a",
    "show": [
     "m",
     "v"
@@ -158,16 +158,14 @@
    "say": "Fixed rate! Bhaav-taav nahi hota!",
    "speak": "फ़िक्स्ड रेट! भाव-ताव नहीं होता!",
    "voice": "hf_alpha",
-   "shot": "three",
+   "shot": "two_b",
    "show": [
     "p",
-    "m",
-    "v"
+    "m"
    ],
    "pm": "angry",
    "pm2": "no",
    "pp": "shock",
-   "pv": "shock",
    "ph": 1,
    "texts": [
     {
@@ -189,7 +187,7 @@
     "m"
    ],
    "pv": "shock",
-   "pv2": "point",
+   "pv2": "no",
    "pm": "brave",
    "ph": 1,
    "texts": [
@@ -225,7 +223,7 @@
     "p",
     "m"
    ],
-   "pm": "cheer",
+   "pm": "brave",
    "pm2": "brave",
    "pp": "shock",
    "ph": 1,

@@ -9,24 +9,22 @@ ground((0.62, 0.55, 0.45), bump=0.05)
 mk = empty("market", (0, 0, 0))
 cube((60, 0.3, 22), (0, 9.0, 11), col((0.35, 0.62, 0.66), 0.9), mk)                       # pastel teal building wall (mid-tone)
 cube((60, 0.32, 0.5), (0, 8.9, 0.25), col((0.28, 0.45, 0.5), 0.8), mk)
-for wx in (-9, 9): cube((2.2, 0.1, 2.6), (wx, 8.8, 5.0), col((0.95, 0.85, 0.5), 0.5, emit=0.3), mk); cube((2.4, 0.08, 0.12), (wx, 8.75, 6.35), col((0.4, 0.28, 0.2)), mk)
+for wx in (-14, 14): cube((2.2, 0.1, 2.6), (wx, 8.8, 5.0), col((0.95, 0.85, 0.5), 0.5, emit=0.3), mk); cube((2.4, 0.08, 0.12), (wx, 8.75, 6.35), col((0.4, 0.28, 0.2)), mk)
 cube((2.2, 0.2, 3.4), (-16, 8.8, 1.7), col((0.55, 0.35, 0.25), 0.8), mk)
 # stall: table (z top 1.4) at y 2.6, striped awning high above, price board hanging at the front edge
 tb = empty("stall", (0, 2.6, 0), mk)
-cube((9.0, 1.6, 0.15), (0, 0, 1.4), col((0.55, 0.36, 0.22), 0.7), tb)
+cube((9.0, 1.6, 0.15), (0, 0, 1.1), col((0.55, 0.36, 0.22), 0.7), tb)
 for tx in (-4.2, 4.2):
-    for ty in (-0.7, 0.7): cube((0.15, 0.15, 1.4), (tx, ty, 0.7), col((0.4, 0.26, 0.16), 0.7), tb)
-cube((9.0, 0.1, 1.2), (0, -0.82, 0.8), col((0.9, 0.75, 0.3), 0.6), tb)
+    for ty in (-0.7, 0.7): cube((0.15, 0.15, 1.1), (tx, ty, 0.55), col((0.4, 0.26, 0.16), 0.7), tb)
+cube((9.0, 0.1, 1.0), (0, -0.82, 0.6), col((0.9, 0.75, 0.3), 0.6), tb)
 bt = col((0.1, 0.1, 0.1), 0.5)
-text("TAMATAR Rs 60", (0, -0.9, 0.55), 0.38, bt, tb)
-for k, bx in enumerate((-3.6, -2.0, -2.8, 3.9)):   # piles stay off the centre so no face is hidden                                           # piles of produce
-    cube((1.5, 1.0, 0.3), (bx, 0.0, 1.62), col((0.6, 0.45, 0.25), 0.8), tb)
-    c = [(0.85, 0.15, 0.1), (0.75, 0.55, 0.25), (0.35, 0.6, 0.2), (0.85, 0.15, 0.1)][k]
-    for a in range(6): sph(0.27, (bx - 0.45 + (a % 3) * 0.45, -0.18 + (a // 3) * 0.4, 1.95), col(c, 0.5), tb, seg=12)
-    sph(0.27, (bx, 0.1, 2.25), col(c, 0.5), tb, seg=12)
-for k in range(7):
-    cube((1.4, 0.04, 0.9), (-4.2 + k * 1.4, 0.2, 7.1 - k * 0.0), col([(0.9, 0.35, 0.2), (0.96, 0.9, 0.7)][k % 2], 0.8), mk).rotation_euler = (R(-20), 0, 0)
-cube((0.1, 0.1, 6.4), (-5.6, 4.9, 3.2), col((0.4, 0.28, 0.2)), mk); cube((0.1, 0.1, 6.4), (5.6, 4.9, 3.2), col((0.4, 0.28, 0.2)), mk)
+text("Rs 60", (1.4, -0.9, 0.42), 0.45, bt, tb)
+for k, bx in enumerate((-3.9, -2.3)):   # piles stay off the centre so no face is hidden                                           # piles of produce
+    cube((1.5, 1.0, 0.3), (bx, 0.0, 1.32), col((0.6, 0.45, 0.25), 0.8), tb)
+    c = [(0.85, 0.15, 0.1), (0.75, 0.55, 0.25), (0.85, 0.15, 0.1)][k]
+    for a in range(6): sph(0.27, (bx - 0.45 + (a % 3) * 0.45, -0.18 + (a // 3) * 0.4, 1.65), col(c, 0.5), tb, seg=12)
+    sph(0.27, (bx, 0.1, 1.95), col(c, 0.5), tb, seg=12)
+cube((0.1, 0.1, 6.4), (-5.6, 4.0, 3.2), col((0.4, 0.28, 0.2)), mk); cube((0.1, 0.1, 6.4), (5.6, 4.0, 3.2), col((0.4, 0.28, 0.2)), mk)
 # awning (stripes) behind and above the heads
 for k in range(9):
     cube((1.3, 3.2, 0.06), (-5.2 + k * 1.3, 4.0, 6.3 - 0.0), col([(0.9, 0.35, 0.2), (0.96, 0.9, 0.7)][k % 2], 0.8), mk).rotation_euler = (R(12), 0, 0)
@@ -48,12 +46,14 @@ SHOTS = {
  "cu_pf": cu(FL, 5.6, 5.0), "cu_pf2": cu(FL, 6.2, 5.8),
  "cu_vf": cu(FR, 5.6, 5.0),
  "wide": ((1.3, -10.4, 3.0), (1.3, 1.8, 2.2), (1.3, -11.0, 3.0), (1.3, 1.8, 2.2)),
+ "two_a": ((2.6, -9.0, 3.0), (2.6, 1.8, 2.2), (2.6, -8.4, 3.0), (2.6, 1.8, 2.2)),
+ "two_b": ((0.1, -9.0, 3.0), (0.1, 1.8, 2.2), (0.1, -8.4, 3.0), (0.1, 1.8, 2.2)),
  "three": ((1.3, -11.0, 3.0), (1.3, 1.8, 2.2), (1.3, -10.4, 3.0), (1.3, 1.8, 2.2)),
 }
 WHO = {"m": (mummy, "pm"), "p": (pappu, "pp"), "v": (veg, "pv")}
 for i, s in each_scene():
     shot(s["shot"], SHOTS)
-    cam.data.lens = 26 if s["shot"] in ("three", "wide") else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
+    cam.data.lens = 26 if s["shot"] in ("three", "wide") else 32 if s["shot"].startswith("two_") else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", []); lay = LAY[s.get("ph", 0)]
     if s["shot"].startswith("cu_"): show_ = [{"m": "m", "p": "p", "v": "v"}[s["shot"][3]]]   # close-up: only the speaker is in the scene
     for k, (d, pk) in WHO.items():
