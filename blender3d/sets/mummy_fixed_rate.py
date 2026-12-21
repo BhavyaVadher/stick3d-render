@@ -36,7 +36,7 @@ mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8)
 pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8), hair=(0.1, 0.07, 0.05))
 veg = person("sabziwala", col((0.9, 0.55, 0.15), 0.8), col((0.45, 0.4, 0.26), 0.8), hair=(0.1, 0.08, 0.06), moustache=True)
 cube((0.36, 0.06, 0.06), (0, -0.535, 0.345), col((0.12, 0.08, 0.05), 0.7), veg["neck"])
-FL, BK, FR = (-1.4, 0.2), (1.4, 3.6), (4.2, 0.2)
+FL, BK, FR = (-1.2, 0.2), (1.4, 3.6), (3.8, 0.2)
 def cu(p, d0, d1, dx=0.0, z=1.9, tz=1.7):
     x, y = p; return ((x + dx, y - d0, z), (x, y, tz), (x + dx * 0.3, y - d1, z), (x, y, tz))
 # positions per phase
@@ -44,16 +44,16 @@ LAY = {0: {"m": FL, "v": (1.4, 3.6)}, 1: {"m": BK, "p": FL, "v": FR}}
 SHOTS = {
  "cu_mf": cu(FL, 5.6, 5.0), "cu_mf2": cu(FL, 5.0, 5.6, 0.3),
  "cu_vb": cu((1.4, 3.6), 5.6, 5.0), "cu_vb2": cu((1.4, 3.6), 5.0, 5.6, -0.3),
- "cu_mb": cu(BK, 5.6, 5.0), "cu_mb2": cu(BK, 5.0, 5.6, -0.3),
- "cu_pf": cu(FL, 5.6, 5.0), "cu_pf2": cu(FL, 5.0, 5.6, 0.3),
+ "cu_mb": cu(BK, 5.6, 5.0), "cu_mb2": cu(BK, 6.2, 5.8),
+ "cu_pf": cu(FL, 5.6, 5.0), "cu_pf2": cu(FL, 6.2, 5.8),
  "cu_vf": cu(FR, 5.6, 5.0),
  "wide": ((0.6, -8.6, 2.9), (0.6, 2.0, 2.2), (0.6, -8.0, 2.9), (0.6, 2.0, 2.2)),
- "three": ((1.2, -11.0, 3.0), (1.2, 1.8, 2.2), (1.2, -10.4, 3.0), (1.2, 1.8, 2.2)),
+ "three": ((1.3, -11.0, 3.0), (1.3, 1.8, 2.2), (1.3, -10.4, 3.0), (1.3, 1.8, 2.2)),
 }
 WHO = {"m": (mummy, "pm"), "p": (pappu, "pp"), "v": (veg, "pv")}
 for i, s in each_scene():
     shot(s["shot"], SHOTS)
-    cam.data.lens = 28 if s["shot"] == "three" else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
+    cam.data.lens = 26 if s["shot"] == "three" else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", []); lay = LAY[s.get("ph", 0)]
     if s["shot"].startswith("cu_"): show_ = [{"m": "m", "p": "p", "v": "v"}[s["shot"][3]]]   # close-up: only the speaker is in the scene
     for k, (d, pk) in WHO.items():
