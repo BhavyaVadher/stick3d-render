@@ -23,8 +23,8 @@
    "show": [
     "m"
    ],
-   "pm": "angry",
-   "pm2": "no",
+   "pm": "point",
+   "pm2": "shock",
    "texts": [
     {
      "text": "EK JHOOTH LIKHIYE",
@@ -54,8 +54,8 @@
    "show": [
     "m"
    ],
-   "pm": "angry",
-   "pm2": "point"
+   "pm": "point",
+   "pm2": "shock"
   },
   {
    "say": "Haan mummy, yeh sabse bada jhooth hai!",
@@ -76,7 +76,7 @@
    "show": [
     "m"
    ],
-   "pm": "angry",
+   "pm": "point",
    "pm2": "shock",
    "texts": [
     {
@@ -119,7 +119,7 @@
     "m",
     "d"
    ],
-   "pm": "angry",
+   "pm": "point",
    "pd": "scared",
    "pd2": "shock"
   },
@@ -132,7 +132,7 @@
     "d"
    ],
    "pd": "scared",
-   "pd2": "no"
+   "pd2": "point"
   },
   {
    "say": "Papa ne bhi pakka jhooth bol diya!",
@@ -153,8 +153,8 @@
    "show": [
     "m"
    ],
-   "pm": "angry",
-   "pm2": "no",
+   "pm": "point",
+   "pm2": "shock",
    "texts": [
     {
      "text": "KHANA KHUD BANAO",
