@@ -1,0 +1,187 @@
+{
+ "title": "Mummy Kabhi Gussa Nahi Hoti? 😂 | Pappu Ki Duniya",
+ "slug": "mummy_gussa_nahi",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/mummy_gussa_nahi.py",
+ "premise": "Pappu's exam answer to 'write a lie' is 'Mummy never gets angry'; Mummy shouts 'Main gussa nahi hoon!' proving it is a perfect lie, then sends Papa and Pappu to cook dinner while insisting she is not angry.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Pappu! Yeh copy mein kya likha hai?!",
+   "speak": "पप्पू! यह कॉपी में क्या लिखा है?!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "angry",
+   "pm2": "no",
+   "texts": [
+    {
+     "text": "EK JHOOTH LIKHIYE",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Mummy, sawal tha: ek jhooth likhiye!",
+   "speak": "मम्मी, सवाल था: एक झूठ लिखिए!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "shock",
+   "pp2": "point"
+  },
+  {
+   "say": "Aur tune likha: Mummy kabhi gussa nahi hoti?!",
+   "speak": "और तूने लिखा: मम्मी कभी गुस्सा नहीं होती?!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "angry",
+   "pm2": "point"
+  },
+  {
+   "say": "Haan mummy, yeh sabse bada jhooth hai!",
+   "speak": "हाँ मम्मी, यह सबसे बड़ा झूठ है!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "brave",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Main gussa nahi hoon!!",
+   "speak": "मैं गुस्सा नहीं हूँ!!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "pm": "angry",
+   "pm2": "shock",
+   "texts": [
+    {
+     "text": "MAIN GUSSA NAHI HOON!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Dekho mummy, mera jawab ekdum sahi!",
+   "speak": "देखो मम्मी, मेरा जवाब एकदम सही!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "scared",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Shabaash Pappu! Full marks milenge!",
+   "speak": "शाबाश पप्पू! फुल मार्क्स मिलेंगे!",
+   "voice": "hm_omega",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "pd": "cheer",
+   "pd2": "stand"
+  },
+  {
+   "say": "Aur aap Pappu ki tareef kar rahe hain?!",
+   "speak": "और आप पप्पू की तारीफ़ कर रहे हैं?!",
+   "voice": "hf_alpha",
+   "shot": "two",
+   "show": [
+    "m",
+    "d"
+   ],
+   "pm": "angry",
+   "pd": "scared",
+   "pd2": "shock"
+  },
+  {
+   "say": "Nahi nahi! Mummy kabhi gussa nahi hoti!",
+   "speak": "नहीं नहीं! मम्मी कभी गुस्सा नहीं होती!",
+   "voice": "hm_omega",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "pd": "scared",
+   "pd2": "no"
+  },
+  {
+   "say": "Papa ne bhi pakka jhooth bol diya!",
+   "speak": "पापा ने भी पक्का झूठ बोल दिया!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "pp": "cheer",
+   "pp2": "point"
+  },
+  {
+   "say": "Dono aaj khana khud banao! Main gussa nahi hoon!",
+   "speak": "दोनों आज खाना खुद बनाओ! मैं गुस्सा नहीं हूँ!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "pm": "angry",
+   "pm2": "no",
+   "texts": [
+    {
+     "text": "KHANA KHUD BANAO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tag karo us dost ko, jiski mummy kabhi gussa nahi hoti!",
+   "speak": "टैग करो उस दोस्त को, जिसकी मम्मी कभी गुस्सा नहीं होती!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "pp": "wave",
+   "pp2": "cheer",
+   "texts": [
+    {
+     "text": "TAG KARO US DOST KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
