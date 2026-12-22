@@ -1,2 +1,2 @@
-SPOT DONE one flower in a pot
-SPOT FAIL [] | 0 regions (need exactly 1)
+SPOT DONE one duck's beak colour
+SPOT OK [{"area": 164, "box": [485, 467, 501, 482]}]
