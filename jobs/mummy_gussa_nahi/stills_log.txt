@@ -1,5 +1,5 @@
 BLENDER DONE 902 frames
-00:50.637  render           | Saved: 'work/stills/s11_80.png'
+02:00.185  render           | Saved: 'work/stills/s11_80.png'
 BLENDER DONE 902 frames
 Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:18)
 
