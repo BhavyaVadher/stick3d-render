@@ -1,7 +1,7 @@
 {
- "label": "the dog's tail",
- "kind": "missing",
- "pick": 20,
+ "label": "one flower in a pot",
+ "kind": "colour",
+ "pick": 13,
  "n_candidates": 21,
  "all": [
   "one bird in the sky",
