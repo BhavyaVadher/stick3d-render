@@ -1,0 +1,2 @@
+SPOT DONE the band around the drum
+SPOT FAIL [{"area": 619, "box": [977, 803, 999, 839]}] | touches the border
