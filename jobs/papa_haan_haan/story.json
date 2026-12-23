@@ -33,7 +33,7 @@
    ],
    "sfx": "pop",
    "sfx_at": 0.0,
-   "pa": "point",
+   "pa": "stand",
    "pa2": "hold"
   },
   {
@@ -45,8 +45,8 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "point",
-   "pp2": "hold"
+   "pp": "hold",
+   "pp2": "stand"
   },
   {
    "say": "Haan haan haan! Jo marzi!",
@@ -58,7 +58,7 @@
    ],
    "say_by": "papa",
    "pa": "hold",
-   "pa2": "point"
+   "pa2": "stand"
   },
   {
    "say": "Papa, meri ice cream bhi?",
@@ -69,8 +69,8 @@
     "c"
    ],
    "say_by": "chintu",
-   "pc": "point",
-   "pc2": "hold"
+   "pc": "hold",
+   "pc2": "stand"
   },
   {
    "say": "Haan haan, saari ice cream!",
@@ -81,7 +81,7 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "point",
+   "pa": "stand",
    "pa2": "hold"
   },
   {
@@ -93,8 +93,8 @@
     "m"
    ],
    "say_by": "mummy",
-   "pm": "think",
-   "pm2": "point"
+   "pm": "stand",
+   "pm2": "hold"
   },
   {
    "say": "Haan haan, saree bhi!",
@@ -108,7 +108,7 @@
    "sfx": "boing",
    "sfx_at": 0.0,
    "pa": "hold",
-   "pa2": "point"
+   "pa2": "stand"
   },
   {
    "say": "Papa! Sab record ho gaya!",
@@ -128,8 +128,8 @@
    ],
    "sfx": "pop",
    "sfx_at": 0.0,
-   "pc": "hold",
-   "pc2": "point"
+   "pc": "stand",
+   "pc2": "hold"
   },
   {
    "say": "Record?! Main toh match dekh raha tha!",
@@ -140,8 +140,8 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "scared",
-   "pa2": "point"
+   "pa": "sad",
+   "pa2": "sad"
   },
   {
    "say": "Teen cheezein! Bat, ice cream, saree!",
@@ -167,8 +167,8 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "point",
-   "pa2": "think"
+   "pa": "sad",
+   "pa2": "stand"
   },
   {
    "say": "Arre nahi nahi nahi! Wicket gir gaya!",
@@ -188,8 +188,8 @@
    ],
    "sfx": "boing",
    "sfx_at": 0.0,
-   "pa": "scared",
-   "pa2": "point"
+   "pa": "sad",
+   "pa2": "sad"
   },
   {
    "say": "Papa, yeh 'nahi nahi' bhi record ho gaya!",
@@ -209,8 +209,8 @@
    ],
    "sfx": "pop",
    "sfx_at": 0.0,
-   "pc": "point",
-   "pc2": "hold"
+   "pc": "hold",
+   "pc2": "stand"
   },
   {
    "say": "Tag karo us dost ko, jiske Papa haan haan bolte hain!",
@@ -228,8 +228,8 @@
      "at": 0.0
     }
    ],
-   "pm": "point",
-   "pm2": "hold"
+   "pm": "hold",
+   "pm2": "stand"
   }
  ]
 }
