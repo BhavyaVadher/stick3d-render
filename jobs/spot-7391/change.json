@@ -1,7 +1,7 @@
 {
- "label": "one street lamp is off",
- "kind": "colour",
- "pick": 19,
+ "label": "a pumpkin stem",
+ "kind": "missing",
+ "pick": 27,
  "n_candidates": 31,
  "all": [
   "one bird in the sky",

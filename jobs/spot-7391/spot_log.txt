@@ -1,2 +1,2 @@
-SPOT DONE one street lamp is off
-SPOT OK [{"area": 1005, "box": [360, 298, 396, 336]}]
+SPOT DONE a pumpkin stem
+SPOT OK [{"area": 418, "box": [327, 622, 351, 646]}]
