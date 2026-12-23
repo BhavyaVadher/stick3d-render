@@ -29,6 +29,10 @@ papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), 
 pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8), hair=(0.1, 0.07, 0.05))
 mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8), hair=(0.08, 0.05, 0.04), bun=True, dress=True)
 chintu = person("chintu", col((0.95, 0.75, 0.1), 0.8), col((0.2, 0.3, 0.55), 0.8), hair=(0.1, 0.07, 0.05))
+# Chintu's phone (recording): held in front of his chest in the scenes with "phone": true
+phone = empty("phone", (0, -0.78, 1.28), chintu["root"])
+cube((0.36, 0.05, 0.62), (0, 0, 0), col((0.08, 0.08, 0.1), 0.3), phone); cube((0.31, 0.02, 0.54), (0, -0.035, 0), col((0.3, 0.55, 0.9), 0.3, emit=0.8), phone)
+sph(0.045, (0.0, -0.05, 0.2), col((0.95, 0.1, 0.1), 0.3, emit=2.0), phone, seg=12)
 PA, PP, PC, PM = (-1.4, 0.0), (1.4, 0.0), (1.4, 0.0), (1.4, 0.0)
 
 def cu(x, y, tz, d0, d1):
@@ -48,6 +52,7 @@ for i, s in each_scene():
     shot(s["shot"], SHOTS)
     cam.data.lens = 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
+    showg(phone, S.f0, bool(s.get("phone") and "c" in show_)); showg(phone, S.f1, bool(s.get("phone") and "c" in show_))
     for k, (d, xy, pk, sz) in WHO.items():
         if k not in show_: hide(d); continue
         pos = xy

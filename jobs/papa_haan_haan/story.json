@@ -128,8 +128,9 @@
    ],
    "sfx": "pop",
    "sfx_at": 0.0,
-   "pc": "stand",
-   "pc2": "hold"
+   "pc": "hold",
+   "pc2": "hold",
+   "phone": true
   },
   {
    "say": "Record?! Main toh match dekh raha tha!",
@@ -210,7 +211,8 @@
    "sfx": "pop",
    "sfx_at": 0.0,
    "pc": "hold",
-   "pc2": "stand"
+   "pc2": "hold",
+   "phone": true
   },
   {
    "say": "Tag karo us dost ko, jiske Papa haan haan bolte hain!",
