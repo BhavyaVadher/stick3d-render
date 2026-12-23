@@ -5,6 +5,10 @@ import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from kit3d import *
 
 world(sky=(0.8, 0.88, 0.95), strength=0.45, sun=1.8, sun_rot=(50, 0, -20))
+for _l in bpy.data.lights:
+    if _l.type == 'SUN':
+        _l.angle = 0.35   # soft shadow edges: the head shadow on Papa's shirt looked stair-stepped
+        if hasattr(_l, 'use_contact_shadow'): _l.use_contact_shadow = False
 ground((0.8, 0.72, 0.6), bump=0.05)
 room = empty("room", (0, 0, 0))
 cube((60, 24, 0.1), (0, -4, 0.05), col((0.8, 0.62, 0.48), 0.5), room)                   # floor
