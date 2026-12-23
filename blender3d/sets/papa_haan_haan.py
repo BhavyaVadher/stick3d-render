@@ -30,7 +30,7 @@ pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8)
 mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8), hair=(0.08, 0.05, 0.04), bun=True, dress=True)
 chintu = person("chintu", col((0.95, 0.75, 0.1), 0.8), col((0.2, 0.3, 0.55), 0.8), hair=(0.1, 0.07, 0.05))
 # Chintu's phone (recording): held in front of his chest in the scenes with "phone": true
-phone = empty("phone", (-0.34, -0.12, -0.72), chintu["sh"]["R"]); phone.rotation_euler = (R(60), R(-15), 0); phone.scale = (0.8, 0.8, 0.8)
+phone = empty("phone", (-0.13, -0.12, -0.62), chintu["sh"]["R"]); phone.rotation_euler = (R(60), R(-12), 0); phone.scale = (0.75, 0.75, 0.75)
 cube((0.36, 0.05, 0.62), (0, 0, 0), col((0.08, 0.08, 0.1), 0.3), phone); cube((0.31, 0.02, 0.54), (0, -0.035, 0), col((0.12, 0.25, 0.55), 0.3, emit=0.5), phone)
 sph(0.045, (0.0, -0.05, 0.2), col((0.95, 0.1, 0.1), 0.3, emit=2.0), phone, seg=12)
 PA, PP, PC, PM = (-1.4, 0.0), (1.4, 0.0), (1.4, 0.0), (1.4, 0.0)
