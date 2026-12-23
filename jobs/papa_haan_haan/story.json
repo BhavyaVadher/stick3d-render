@@ -1,0 +1,234 @@
+{
+ "title": "Papa Ka Haan Haan Record Ho Gaya 😂 | Pappu Ki Duniya",
+ "slug": "papa_haan_haan",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/papa_haan_haan.py",
+ "premise": "Papa watches cricket and says 'haan haan' to everything; Chintu records him promising a bat, ice cream and a saree, then Papa's wicket-shout 'nahi nahi nahi' gets recorded too.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Haan haan, dila dunga! Ab chup raho!",
+   "speak": "हाँ हाँ, दिला दूँगा! अब चुप रहो!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "point",
+   "pa2": "no",
+   "texts": [
+    {
+     "text": "MATCH CHAL RAHA HAI",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Papa, pakka? Naya bat dilaoge?!",
+   "speak": "पापा, पक्का? नया बैट दिलाओगे?!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Haan haan haan! Jo marzi!",
+   "speak": "हाँ हाँ हाँ! जो मर्ज़ी!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "no",
+   "pa2": "point"
+  },
+  {
+   "say": "Papa, meri ice cream bhi?",
+   "speak": "पापा, मेरी आइस क्रीम भी?",
+   "voice": "hf_beta",
+   "shot": "cu_c",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "cheer",
+   "pc2": "point"
+  },
+  {
+   "say": "Haan haan, saari ice cream!",
+   "speak": "हाँ हाँ, सारी आइस क्रीम!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "point",
+   "pa2": "no"
+  },
+  {
+   "say": "Aur meri nayi saree?",
+   "speak": "और मेरी नई साड़ी?",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "think",
+   "pm2": "point"
+  },
+  {
+   "say": "Haan haan, saree bhi!",
+   "speak": "हाँ हाँ, साड़ी भी!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "point",
+   "pa2": "no",
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Papa! Sab record ho gaya!",
+   "speak": "पापा! सब रिकॉर्ड हो गया!",
+   "voice": "hf_beta",
+   "shot": "cu_c2",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "cheer",
+   "pc2": "point",
+   "texts": [
+    {
+     "text": "RECORDING ON",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Record?! Main toh match dekh raha tha!",
+   "speak": "रिकॉर्ड?! मैं तो मैच देख रहा था!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "shock",
+   "pa2": "scared"
+  },
+  {
+   "say": "Teen cheezein! Bat, ice cream, saree!",
+   "speak": "तीन चीज़ें! बैट, आइस क्रीम, साड़ी!",
+   "voice": "hf_alpha",
+   "shot": "two_am",
+   "show": [
+    "m",
+    "a"
+   ],
+   "say_by": "mummy",
+   "pm": "point",
+   "pa": "scared",
+   "pa2": "sad"
+  },
+  {
+   "say": "Woh toh main India ke liye bola tha!",
+   "speak": "वो तो मैं इंडिया के लिए बोला था!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "point",
+   "pa2": "shock"
+  },
+  {
+   "say": "Arre nahi nahi nahi! Wicket gir gaya!",
+   "speak": "अरे नहीं नहीं नहीं! विकेट गिर गया!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "scared",
+   "pa2": "shock",
+   "texts": [
+    {
+     "text": "WICKET!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Papa, yeh 'nahi nahi' bhi record ho gaya!",
+   "speak": "पापा, ये नहीं नहीं भी रिकॉर्ड हो गया!",
+   "voice": "hf_beta",
+   "shot": "cu_c",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "point",
+   "pc2": "cheer",
+   "texts": [
+    {
+     "text": "YEH BHI RECORD!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tag karo us dost ko, jiske Papa haan haan bolte hain!",
+   "speak": "टैग करो उस दोस्त को जिसके पापा हाँ हाँ बोलते हैं!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "cheer",
+   "pm2": "point",
+   "texts": [
+    {
+     "text": "TAG KARO US DOST KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
