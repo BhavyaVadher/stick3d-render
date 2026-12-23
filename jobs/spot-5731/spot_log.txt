@@ -1,2 +1,2 @@
-SPOT DONE one fridge magnet
-SPOT FAIL [{"area": 471, "box": [22, 275, 47, 301]}] | touches the border
+SPOT DONE the teapot lid knob
+SPOT OK [{"area": 623, "box": [528, 484, 558, 511]}]
