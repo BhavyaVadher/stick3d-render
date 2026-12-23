@@ -1,2 +1,2 @@
-SPOT DONE one jar lid colour
-SPOT OK [{"area": 766, "box": [335, 145, 378, 167]}]
+SPOT DONE one fridge magnet
+SPOT FAIL [{"area": 471, "box": [22, 275, 47, 301]}] | touches the border
