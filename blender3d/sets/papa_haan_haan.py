@@ -40,7 +40,7 @@ SHOTS = {
     "cu_p": cu(PP[0], PP[1], FZ, 3.8, 3.4), "cu_p2": cu(PP[0], PP[1], FZ, 3.4, 3.8),
     "cu_m": cu(PM[0], PM[1], FZ, 3.8, 3.4), "cu_m2": cu(PM[0], PM[1], FZ, 3.4, 3.8),
     "cu_c": cu(PC[0], PC[1], FC, 3.1, 2.7), "cu_c2": cu(PC[0], PC[1], FC, 2.7, 3.1),
-    "two_am": ((0, -10.0, 2.9), (0, 0, 1.3), (0, -9.2, 2.8), (0, 0, 1.3)),
+    "two_am": ((0, -10.8, 3.0), (0, 0, 1.3), (0, -10.0, 2.9), (0, 0, 1.3)),
 }
 WHO = {"a": (papa, PA, "pa", 1.0), "p": (pappu, PP, "pp", 1.0), "c": (chintu, PC, "pc", 0.75), "m": (mummy, PM, "pm", 1.0)}
 NAMES = {"papa": "a", "pappu": "p", "chintu": "c", "mummy": "m"}
@@ -51,7 +51,7 @@ for i, s in each_scene():
     for k, (d, xy, pk, sz) in WHO.items():
         if k not in show_: hide(d); continue
         pos = xy
-        if s["shot"] == "two_am": pos = {"a": (-1.5, 0.0), "m": (1.5, 0.0)}[k]
+        if s["shot"] == "two_am": pos = {"a": (-1.3, 0.0), "m": (1.3, 0.0)}[k]
         face = "-y" if s["shot"] != "two_am" else {"a": "+x-y", "m": "-x-y"}[k]
         pose = s.get(pk, "stand")
         put_person(d, pos, face, pose, scale=sz)
