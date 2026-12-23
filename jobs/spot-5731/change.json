@@ -1,7 +1,7 @@
 {
- "label": "a drawer knob",
- "kind": "missing",
- "pick": 5,
+ "label": "one jar lid colour",
+ "kind": "colour",
+ "pick": 10,
  "n_candidates": 25,
  "all": [
   "one wall tile colour",

@@ -1,2 +1,2 @@
-SPOT DONE a drawer knob
-SPOT OK [{"area": 343, "box": [671, 487, 694, 509]}]
+SPOT DONE one jar lid colour
+SPOT OK [{"area": 766, "box": [335, 145, 378, 167]}]
