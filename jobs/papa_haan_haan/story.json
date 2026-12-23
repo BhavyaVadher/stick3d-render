@@ -24,8 +24,6 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "point",
-   "pa2": "no",
    "texts": [
     {
      "text": "MATCH CHAL RAHA HAI",
@@ -34,7 +32,9 @@
     }
    ],
    "sfx": "pop",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "pa": "point",
+   "pa2": "hold"
   },
   {
    "say": "Papa, pakka? Naya bat dilaoge?!",
@@ -45,8 +45,8 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "shock",
-   "pp2": "cheer"
+   "pp": "point",
+   "pp2": "hold"
   },
   {
    "say": "Haan haan haan! Jo marzi!",
@@ -57,7 +57,7 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "no",
+   "pa": "hold",
    "pa2": "point"
   },
   {
@@ -69,8 +69,8 @@
     "c"
    ],
    "say_by": "chintu",
-   "pc": "cheer",
-   "pc2": "point"
+   "pc": "point",
+   "pc2": "hold"
   },
   {
    "say": "Haan haan, saari ice cream!",
@@ -82,7 +82,7 @@
    ],
    "say_by": "papa",
    "pa": "point",
-   "pa2": "no"
+   "pa2": "hold"
   },
   {
    "say": "Aur meri nayi saree?",
@@ -105,10 +105,10 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "point",
-   "pa2": "no",
    "sfx": "boing",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "pa": "hold",
+   "pa2": "point"
   },
   {
    "say": "Papa! Sab record ho gaya!",
@@ -119,8 +119,6 @@
     "c"
    ],
    "say_by": "chintu",
-   "pc": "cheer",
-   "pc2": "point",
    "texts": [
     {
      "text": "RECORDING ON",
@@ -129,7 +127,9 @@
     }
    ],
    "sfx": "pop",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "pc": "hold",
+   "pc2": "point"
   },
   {
    "say": "Record?! Main toh match dekh raha tha!",
@@ -140,8 +140,8 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "shock",
-   "pa2": "scared"
+   "pa": "scared",
+   "pa2": "point"
   },
   {
    "say": "Teen cheezein! Bat, ice cream, saree!",
@@ -154,6 +154,7 @@
    ],
    "say_by": "mummy",
    "pm": "point",
+   "pm2": "hold",
    "pa": "scared",
    "pa2": "sad"
   },
@@ -167,7 +168,7 @@
    ],
    "say_by": "papa",
    "pa": "point",
-   "pa2": "shock"
+   "pa2": "think"
   },
   {
    "say": "Arre nahi nahi nahi! Wicket gir gaya!",
@@ -178,8 +179,6 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "scared",
-   "pa2": "shock",
    "texts": [
     {
      "text": "WICKET!",
@@ -188,7 +187,9 @@
     }
    ],
    "sfx": "boing",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "pa": "scared",
+   "pa2": "point"
   },
   {
    "say": "Papa, yeh 'nahi nahi' bhi record ho gaya!",
@@ -199,8 +200,6 @@
     "c"
    ],
    "say_by": "chintu",
-   "pc": "point",
-   "pc2": "cheer",
    "texts": [
     {
      "text": "YEH BHI RECORD!",
@@ -209,7 +208,9 @@
     }
    ],
    "sfx": "pop",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "pc": "point",
+   "pc2": "hold"
   },
   {
    "say": "Tag karo us dost ko, jiske Papa haan haan bolte hain!",
@@ -220,15 +221,15 @@
     "m"
    ],
    "say_by": "mummy",
-   "pm": "cheer",
-   "pm2": "point",
    "texts": [
     {
      "text": "TAG KARO US DOST KO",
      "y": 0.12,
      "at": 0.0
     }
-   ]
+   ],
+   "pm": "point",
+   "pm2": "hold"
   }
  ]
 }

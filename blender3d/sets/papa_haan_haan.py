@@ -31,15 +31,15 @@ mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8)
 chintu = person("chintu", col((0.95, 0.75, 0.1), 0.8), col((0.2, 0.3, 0.55), 0.8), hair=(0.1, 0.07, 0.05))
 PA, PP, PC, PM = (-1.4, 0.0), (1.4, 0.0), (1.4, 0.0), (1.4, 0.0)
 
-def cu(x, y, fz, d0, d1):
-    """Head-and-shoulders close-up: camera d0 -> d1 in front of the face, face in the upper part of the frame."""
-    return ((x, y - d0, fz - 0.15), (x, y, fz - 0.7), (x, y - d1, fz - 0.15), (x, y, fz - 0.7))
-FZ, FC = 2.17, 1.63      # face height (normal person, Chintu at scale 0.75)
+def cu(x, y, tz, d0, d1):
+    """Waist-up close-up (a 9:16 frame at lens 40 is 0.9*d tall): camera d0 -> d1 in front, level, looking at height tz."""
+    return ((x, y - d0, tz + 0.05), (x, y, tz), (x, y - d1, tz + 0.05), (x, y, tz))
+FZ, FC = 1.5, 1.15      # look-at height (normal person, Chintu at scale 0.75)
 SHOTS = {
-    "cu_a": cu(PA[0], PA[1], FZ, 3.9, 3.4), "cu_a2": cu(PA[0], PA[1], FZ, 3.3, 3.8),
-    "cu_p": cu(PP[0], PP[1], FZ, 3.9, 3.4), "cu_p2": cu(PP[0], PP[1], FZ, 3.3, 3.8),
-    "cu_m": cu(PM[0], PM[1], FZ, 3.9, 3.4), "cu_m2": cu(PM[0], PM[1], FZ, 3.3, 3.8),
-    "cu_c": cu(PC[0], PC[1], FC, 3.0, 2.6), "cu_c2": cu(PC[0], PC[1], FC, 2.5, 2.9),
+    "cu_a": cu(PA[0], PA[1], FZ, 3.8, 3.4), "cu_a2": cu(PA[0], PA[1], FZ, 3.4, 3.8),
+    "cu_p": cu(PP[0], PP[1], FZ, 3.8, 3.4), "cu_p2": cu(PP[0], PP[1], FZ, 3.4, 3.8),
+    "cu_m": cu(PM[0], PM[1], FZ, 3.8, 3.4), "cu_m2": cu(PM[0], PM[1], FZ, 3.4, 3.8),
+    "cu_c": cu(PC[0], PC[1], FC, 3.1, 2.7), "cu_c2": cu(PC[0], PC[1], FC, 2.7, 3.1),
     "two_am": ((0, -7.4, 2.7), (0, 0, 1.2), (0, -6.8, 2.6), (0, 0, 1.2)),
 }
 WHO = {"a": (papa, PA, "pa", 1.0), "p": (pappu, PP, "pp", 1.0), "c": (chintu, PC, "pc", 0.75), "m": (mummy, PM, "pm", 1.0)}
