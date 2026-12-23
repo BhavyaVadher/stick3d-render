@@ -1,2 +1,2 @@
-SPOT DONE the teapot lid knob
-SPOT OK [{"area": 623, "box": [528, 484, 558, 511]}]
+SPOT DONE the coloured rim on one plate
+SPOT FAIL [] | 0 regions (need exactly 1)

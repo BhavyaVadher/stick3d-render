@@ -1,7 +1,7 @@
 {
- "label": "the teapot lid knob",
- "kind": "missing",
- "pick": 18,
+ "label": "the coloured rim on one plate",
+ "kind": "colour",
+ "pick": 17,
  "n_candidates": 25,
  "all": [
   "one wall tile colour",
