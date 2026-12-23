@@ -1,0 +1,2 @@
+SPOT DONE one street lamp is off
+SPOT OK [{"area": 1005, "box": [360, 298, 396, 336]}]
