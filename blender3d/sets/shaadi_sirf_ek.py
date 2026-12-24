@@ -94,11 +94,11 @@ for i, s in each_scene():
         px = posd["p"][0]; PL_SMALL.scale = (0.8, 0.8, 0.8); key(PL_SMALL, S.f0, "scale")
         for f in (S.f0, S.f1): place(PL_SMALL, f, (px, -0.62, 1.2))
     if "m" in pl and "m" in show_:
-        mx = posd["m"][0] - 1.12
-        arm(mummy, "L", 70); arm(mummy, "R", -10)
-        for f in (S.f0, S.f1): place(PL_M, f, (mx, -0.05, 1.3))
+        mx = posd["m"][0] - 1.02
+        arm(mummy, "L", 55); arm(mummy, "R", -10)
+        for f in (S.f0, S.f1): place(PL_M, f, (mx, 0.4, 1.27))
     if "a" in pl and "a" in show_:
-        ax = posd["a"][0] + 1.12
-        arm(papa, "R", -70); arm(papa, "L", 10)
-        for f in (S.f0, S.f1): place(PL_A, f, (ax, -0.05, 1.3))
+        ax = posd["a"][0] + 1.02
+        arm(papa, "R", -55); arm(papa, "L", 10)
+        for f in (S.f0, S.f1): place(PL_A, f, (ax, 0.4, 1.27))
 finish(linear=("papa", "pappu", "mummy", "pl_"))
