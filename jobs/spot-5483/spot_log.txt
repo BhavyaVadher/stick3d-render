@@ -1,2 +1,2 @@
-SPOT DONE the small loft window on the barn
-SPOT OK [{"area": 637, "box": [729, 322, 780, 335]}]
+SPOT DONE the centre of one sunflower
+SPOT FAIL [{"area": 492, "box": [981, 511, 999, 548]}] | touches the border

@@ -1,15 +1,17 @@
 {
- "ok": true,
+ "ok": false,
  "regions": [
   {
-   "area": 637,
+   "area": 492,
    "box": [
-    729,
-    322,
-    780,
-    335
+    981,
+    511,
+    999,
+    548
    ]
   }
  ],
- "why": []
+ "why": [
+  "touches the border"
+ ]
 }
