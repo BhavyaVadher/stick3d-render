@@ -1,0 +1,2 @@
+SPOT DONE a shirt button on one person
+SPOT OK [{"area": 219, "box": [63, 490, 80, 509]}]
