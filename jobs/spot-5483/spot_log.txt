@@ -1,0 +1,2 @@
+SPOT DONE the small loft window on the barn
+SPOT OK [{"area": 637, "box": [729, 322, 780, 335]}]
