@@ -158,8 +158,7 @@
    "pp2": "cheer",
    "sfx": "pop",
    "sfx_at": 0.0,
-   "plate": "",
-   "plate_pb": true
+   "plate": ""
   },
   {
    "say": "Haan haan, bhar lo! Shaadi mein sab chalta hai!",
@@ -181,7 +180,7 @@
    ],
    "sfx": "boing",
    "sfx_at": 0.0,
-   "plate": "m"
+   "plate": ""
   },
   {
    "say": "Log kya kahenge? Khana accha tha!",
@@ -194,7 +193,7 @@
    "say_by": "papa",
    "pa": "cheer",
    "pa2": "cheer",
-   "plate": "a"
+   "plate": ""
   },
   {
    "say": "Tag karo us dost ko jo 'sirf ek' bolke teen plate khaye!",
@@ -214,8 +213,7 @@
      "at": 0.0
     }
    ],
-   "plate": "",
-   "plate_pb": true
+   "plate": ""
   }
  ]
 }

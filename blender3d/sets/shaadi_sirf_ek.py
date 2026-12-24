@@ -12,7 +12,7 @@ for _l in bpy.data.lights:
 ground((0.7, 0.55, 0.45), bump=0.05)
 hall = empty("hall", (0, 0, 0))
 cube((60, 24, 0.1), (0, -4, 0.05), col((0.78, 0.6, 0.45), 0.5), hall)                      # floor
-cube((40, 0.3, 20), (0, 6, 10), col((0.62, 0.18, 0.25), 0.9), hall)                        # back wall maroon
+cube((40, 0.3, 20), (0, 6, 10), col((0.5, 0.12, 0.2), 0.9), hall)                        # back wall maroon
 for gx in range(-12, 13, 3): cube((0.5, 0.1, 20), (gx, 5.8, 10), col((0.85, 0.65, 0.2), 0.5), hall)   # gold stripes
 cube((40, 0.3, 0.35), (0, 5.8, 0.18), col((0.45, 0.25, 0.15), 0.8), hall)
 # marigold garlands (orange/yellow beads on swags) and balloons
@@ -56,25 +56,25 @@ PL_SMALL, PL_M, PL_A, PL_PB = plates[("p", False)], plates[("m", True)], plates[
 def cu(x, tz, d0, d1, side=0.0):
     """Head-and-shoulders close-up: camera d0 -> d1 in front of the face, looking at height tz (side shifts the camera sideways)."""
     return ((x + side, -d0, tz + 0.1), (x, 0, tz), (x + side, -d1, tz + 0.1), (x, 0, tz))
-FZ = 1.95
+FZ = 1.6
 XM, XA, XP = 1.4, -1.4, 0.0
 SHOTS = {
-    "cu_m": cu(XM, FZ, 3.6, 3.2), "cu_m2": cu(XM, FZ, 3.2, 3.6, 0.3),
-    "cu_p": cu(XP, FZ, 3.6, 3.2), "cu_p2": cu(XP, FZ, 3.2, 3.6, -0.3),
-    "cu_a": cu(XA, FZ, 3.6, 3.2), "cu_a2": cu(XA, FZ, 3.2, 3.6, 0.3),
+    "cu_m": cu(XM, FZ, 5.3, 4.8), "cu_m2": cu(XM, FZ, 4.8, 5.3, 0.3),
+    "cu_p": cu(XP, FZ, 5.3, 4.8), "cu_p2": cu(XP, FZ, 4.8, 5.3, -0.3),
+    "cu_a": cu(XA, FZ, 5.3, 4.8), "cu_a2": cu(XA, FZ, 4.8, 5.3, 0.3),
     "med_m": ((XM - 0.6, -6.6, 2.5), (XM, 0, 1.8), (XM - 0.5, -6.0, 2.5), (XM, 0, 1.8)),
     "med_a": ((XA + 0.6, -6.6, 2.5), (XA, 0, 1.8), (XA + 0.5, -6.0, 2.5), (XA, 0, 1.8)),
-    "three": ((0, -12.5, 3.2), (0, 0, 1.6), (0, -11.6, 3.1), (0, 0, 1.6)),
+    "three": ((0, -9.6, 3.0), (0, 0, 1.6), (0, -9.0, 2.9), (0, 0, 1.6)),
 }
 WHO = {"m": (mummy, "pm"), "a": (papa, "pa"), "p": (pappu, "pp")}
 NAMES = {"mummy": "m", "papa": "a", "pappu": "p"}
 for i, s in each_scene():
     shot(s["shot"], SHOTS)
-    cam.data.lens = 32 if s["shot"] == "three" else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
+    cam.data.lens = 26 if s["shot"] == "three" else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", []); sh = s["shot"]; pl = s.get("plate", "")
     three = sh == "three"
     posd = {"m": (2.7, 0.0), "a": (-2.7, 0.0), "p": (0.0, 0.0)} if three else {"m": (XM, 0.0), "a": (XA, 0.0), "p": (XP, 0.0)}
-    if three: posd = {"p": (-2.7, 0.0), "m": (0.0, 0.0), "a": (2.7, 0.0)}
+    if three: posd = {"p": (-2.6, 0.0), "m": (0.0, 0.0), "a": (2.6, 0.0)}
     for k, (d, pk) in WHO.items():
         if k not in show_: hide(d); continue
         put_person(d, posd[k], "-y", s.get(pk, "stand"))
