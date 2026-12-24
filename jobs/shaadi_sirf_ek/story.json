@@ -25,7 +25,7 @@
    ],
    "say_by": "mummy",
    "pm": "angry",
-   "pm2": "point",
+   "pm2": "angry",
    "texts": [
     {
      "text": "SHAADI BUFFET",
@@ -46,9 +46,9 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "no",
-   "pp2": "no",
-   "plate": "p"
+   "pp": "scared",
+   "pp2": "scared",
+   "plate": ""
   },
   {
    "say": "Ghar ghar hai, shaadi shaadi hai!",
@@ -71,8 +71,8 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "sad",
-   "pp2": "sad",
+   "pp": "hold",
+   "pp2": "hold",
    "texts": [
     {
      "text": "SIRF EK GULAB JAMUN",
@@ -106,8 +106,8 @@
     "a"
    ],
    "say_by": "pappu",
-   "pp": "scared",
-   "pp2": "point",
+   "pp": "hold",
+   "pp2": "hold",
    "texts": [
     {
      "text": "PLATE YA PAHAAD?",

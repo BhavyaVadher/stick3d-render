@@ -23,7 +23,7 @@ for gx in range(-12, 13, 4):
 for bx, bz, bc in ((-6.5, 5.2, (0.9, 0.3, 0.5)), (-5.7, 5.6, (0.3, 0.7, 0.9)), (6.0, 5.4, (0.95, 0.75, 0.2)), (6.8, 5.0, (0.4, 0.8, 0.4))):
     sph(0.5, (bx, 5.3, bz), col(bc, 0.3), hall, scale=(1, 0.8, 1.15), seg=12)
 # buffet table (left, behind) with food bowls; mandap arch (right, behind)
-buf = empty("buffet", (-5.5, 3.6, 0), hall)
+buf = empty("buffet", (-8.0, 3.6, 0), hall)
 cube((5.0, 1.3, 1.1), (0, 0, 0.55), col((0.95, 0.9, 0.8), 0.8), buf); cube((5.2, 1.5, 0.12), (0, 0, 1.12), col((0.7, 0.2, 0.2), 0.7), buf)
 for bx, bc in ((-1.8, (0.45, 0.2, 0.1)), (-0.6, (1.0, 0.6, 0.1)), (0.6, (0.3, 0.55, 0.25)), (1.8, (0.9, 0.7, 0.2))):
     cyl(0.4, 0.3, (bx, 0, 1.33), col((0.8, 0.8, 0.82), 0.3, metal=0.5), buf); sph(0.33, (bx, 0, 1.5), col(bc, 0.5), buf, scale=(1, 1, 0.55), seg=12)
@@ -56,25 +56,25 @@ PL_SMALL, PL_M, PL_A, PL_PB = plates[("p", False)], plates[("m", True)], plates[
 def cu(x, tz, d0, d1, side=0.0):
     """Head-and-shoulders close-up: camera d0 -> d1 in front of the face, looking at height tz (side shifts the camera sideways)."""
     return ((x + side, -d0, tz + 0.1), (x, 0, tz), (x + side, -d1, tz + 0.1), (x, 0, tz))
-FZ = 1.6
+FZ = 1.55
 XM, XA, XP = 1.4, -1.4, 0.0
 SHOTS = {
-    "cu_m": cu(XM, FZ, 5.3, 4.8), "cu_m2": cu(XM, FZ, 4.8, 5.3, 0.3),
-    "cu_p": cu(XP, FZ, 5.3, 4.8), "cu_p2": cu(XP, FZ, 4.8, 5.3, -0.3),
-    "cu_a": cu(XA, FZ, 5.3, 4.8), "cu_a2": cu(XA, FZ, 4.8, 5.3, 0.3),
-    "med_m": ((XM - 0.6, -6.6, 2.5), (XM, 0, 1.8), (XM - 0.5, -6.0, 2.5), (XM, 0, 1.8)),
-    "med_a": ((XA + 0.6, -6.6, 2.5), (XA, 0, 1.8), (XA + 0.5, -6.0, 2.5), (XA, 0, 1.8)),
-    "three": ((0, -10.0, 3.0), (0, 0, 1.6), (0, -9.4, 2.9), (0, 0, 1.6)),
+    "cu_m": cu(XM, FZ, 4.0, 3.6), "cu_m2": cu(XM, FZ, 3.6, 4.0, 0.2),
+    "cu_p": cu(XP, FZ, 4.0, 3.6), "cu_p2": cu(XP, FZ, 3.6, 4.0, -0.2),
+    "cu_a": cu(XA, FZ, 4.0, 3.6), "cu_a2": cu(XA, FZ, 3.6, 4.0, 0.2),
+    "med_m": ((XM - 1.0, -8.6, 2.6), (XM - 1.0, 0, 1.8), (XM - 1.0, -7.8, 2.6), (XM - 1.0, 0, 1.8)),
+    "med_a": ((XA + 1.0, -8.6, 2.6), (XA + 1.0, 0, 1.8), (XA + 1.0, -7.8, 2.6), (XA + 1.0, 0, 1.8)),
+    "three": ((0.3, -11.0, 3.0), (0.3, 0, 1.6), (0.3, -10.2, 2.9), (0.3, 0, 1.6)),
 }
 WHO = {"m": (mummy, "pm"), "a": (papa, "pa"), "p": (pappu, "pp")}
 NAMES = {"mummy": "m", "papa": "a", "pappu": "p"}
 for i, s in each_scene():
     shot(s["shot"], SHOTS)
-    cam.data.lens = 26 if s["shot"] == "three" else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
+    cam.data.lens = 24 if s["shot"] == "three" else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", []); sh = s["shot"]; pl = s.get("plate", "")
     three = sh == "three"
     posd = {"m": (2.7, 0.0), "a": (-2.7, 0.0), "p": (0.0, 0.0)} if three else {"m": (XM, 0.0), "a": (XA, 0.0), "p": (XP, 0.0)}
-    if three: posd = {"p": (-2.35, 0.0), "m": (0.0, 0.0), "a": (2.5, 0.0)}
+    if three: posd = {"p": (-3.0, 0.0), "m": (0.0, 0.0), "a": (3.0, 0.0)}
     for k, (d, pk) in WHO.items():
         if k not in show_: hide(d); continue
         put_person(d, posd[k], "-y", s.get(pk, "stand"))
@@ -85,17 +85,20 @@ for i, s in each_scene():
                 for mk, o in d["mouth"].items(): show(o, f, mk == ("o" if n % 2 == 0 else "flat"))
             endm = POSES[s.get(pk + "2", s.get(pk, "stand"))][3]
             for mk, o in d["mouth"].items(): show(o, min(S.f1, S.f0 + nvoice), mk == endm)
-    # plates: small one for Pappu, mountains for Mummy / Papa (held beside the body so faces stay visible)
+    # plates: Pappu holds his small plate with both hands in front; Mummy holds her mountain in her LEFT hand (screen left), Papa in his RIGHT hand
     for o in plates.values(): place(o, S.f0, HIDE); place(o, S.f1, HIDE)
+    def arm(d, side, deg):
+        e = d["sh"][side]; e.rotation_euler = (0, R(deg), 0)
+        for f in (S.f0, S.at(0.5), S.f1): key(e, f, "rotation_euler")
     if "p" in pl and "p" in show_:
-        px = posd["p"][0]; big = three and False
-        place(PL_SMALL, S.f0, (px + 0.0, -0.95, 1.05)); place(PL_SMALL, S.f1, (px + 0.0, -0.95, 1.05))
+        px = posd["p"][0]; PL_SMALL.scale = (0.8, 0.8, 0.8); key(PL_SMALL, S.f0, "scale")
+        for f in (S.f0, S.f1): place(PL_SMALL, f, (px, -0.62, 1.2))
     if "m" in pl and "m" in show_:
-        mx = posd["m"][0] + (0.0 if three else -0.9); y = -1.0
-        place(PL_M, S.f0, (mx, y, 0.95)); place(PL_M, S.f1, (mx, y, 0.95))
+        mx = posd["m"][0] - 1.12
+        arm(mummy, "L", 70); arm(mummy, "R", -10)
+        for f in (S.f0, S.f1): place(PL_M, f, (mx, -0.05, 1.3))
     if "a" in pl and "a" in show_:
-        ax = posd["a"][0] + (0.0 if three else 0.9); y = -1.0
-        place(PL_A, S.f0, (ax, y, 0.95)); place(PL_A, S.f1, (ax, y, 0.95))
-    if s.get("plate_pb"):
-        place(PL_PB, S.f0, (posd["p"][0], -0.95, 1.05)); place(PL_PB, S.f1, (posd["p"][0], -0.95, 1.05))
+        ax = posd["a"][0] + 1.12
+        arm(papa, "R", -70); arm(papa, "L", 10)
+        for f in (S.f0, S.f1): place(PL_A, f, (ax, -0.05, 1.3))
 finish(linear=("papa", "pappu", "mummy", "pl_"))
