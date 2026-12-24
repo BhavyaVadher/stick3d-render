@@ -1,0 +1,221 @@
+{
+ "title": "Shaadi Mein 'Sirf Ek' Gulab Jamun 😂 | Pappu Ki Duniya",
+ "slug": "shaadi_sirf_ek",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/shaadi_sirf_ek.py",
+ "premise": "At a wedding buffet Mummy orders Pappu to take only one gulab jamun ('log kya kahenge') while both she and Papa carry mountain-sized plates 'for the other'; Pappu then fills a plate 'for Dadi' and Mummy instantly says 'shaadi mein sab chalta hai'.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Pappu, sirf ek gulab jamun! Log kya kahenge!",
+   "speak": "पप्पू, सिर्फ़ एक गुलाब जामुन! लोग क्या कहेंगे!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "angry",
+   "pm2": "point",
+   "texts": [
+    {
+     "text": "SHAADI BUFFET",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0,
+   "plate": ""
+  },
+  {
+   "say": "Ek?! Ghar pe toh chaar roti khilati ho!",
+   "speak": "एक?! घर पे तो चार रोटी खिलाती हो!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "shock",
+   "plate": "p"
+  },
+  {
+   "say": "Ghar ghar hai, shaadi shaadi hai!",
+   "speak": "घर घर है, शादी शादी है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "point",
+   "pm2": "angry"
+  },
+  {
+   "say": "Theek hai... sirf ek.",
+   "speak": "ठीक है... सिर्फ़ एक।",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "sad",
+   "pp2": "sad",
+   "texts": [
+    {
+     "text": "SIRF EK GULAB JAMUN",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "plate": "p"
+  },
+  {
+   "say": "Shabaash! Main bhi sirf ek papdi lunga.",
+   "speak": "शाबाश! मैं भी सिर्फ़ एक पापड़ी लूँगा।",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "hold",
+   "pa2": "stand",
+   "plate": ""
+  },
+  {
+   "say": "Mummy! Papa! Plate hai ya pahaad?!",
+   "speak": "मम्मी! पापा! प्लेट है या पहाड़?!",
+   "voice": "hm_psi",
+   "shot": "three",
+   "show": [
+    "p",
+    "m",
+    "a"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "point",
+   "texts": [
+    {
+     "text": "PLATE YA PAHAAD?",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0,
+   "plate": "pma"
+  },
+  {
+   "say": "Arre! Yeh toh Papa ke liye hai!",
+   "speak": "अरे! ये तो पापा के लिए है!",
+   "voice": "hf_alpha",
+   "shot": "med_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "scared",
+   "pm2": "hold",
+   "plate": "m"
+  },
+  {
+   "say": "Aur yeh Mummy ke liye hai!",
+   "speak": "और ये मम्मी के लिए है!",
+   "voice": "hm_omega",
+   "shot": "med_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "scared",
+   "pa2": "hold",
+   "plate": "a"
+  },
+  {
+   "say": "Achha? Main bhi Dadi ke liye bharta hoon!",
+   "speak": "अच्छा? मैं भी दादी के लिए भरता हूँ!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "cheer",
+   "pp2": "cheer",
+   "sfx": "pop",
+   "sfx_at": 0.0,
+   "plate": "",
+   "plate_pb": true
+  },
+  {
+   "say": "Haan haan, bhar lo! Shaadi mein sab chalta hai!",
+   "speak": "हाँ हाँ, भर लो! शादी में सब चलता है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "cheer",
+   "pm2": "cheer",
+   "texts": [
+    {
+     "text": "SHAADI MEIN SAB CHALTA!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0,
+   "plate": "m"
+  },
+  {
+   "say": "Log kya kahenge? Khana accha tha!",
+   "speak": "लोग क्या कहेंगे? खाना अच्छा था!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "cheer",
+   "pa2": "cheer",
+   "plate": "a"
+  },
+  {
+   "say": "Tag karo us dost ko jo 'sirf ek' bolke teen plate khaye!",
+   "speak": "टैग करो उस दोस्त को जो सिर्फ़ एक बोलके तीन प्लेट खाए!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "cheer",
+   "pp2": "wave",
+   "texts": [
+    {
+     "text": "TAG KARO US DOST KO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "plate": "",
+   "plate_pb": true
+  }
+ ]
+}
