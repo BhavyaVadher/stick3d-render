@@ -64,7 +64,7 @@ SHOTS = {
     "cu_a": cu(XA, FZ, 5.3, 4.8), "cu_a2": cu(XA, FZ, 4.8, 5.3, 0.3),
     "med_m": ((XM - 0.6, -6.6, 2.5), (XM, 0, 1.8), (XM - 0.5, -6.0, 2.5), (XM, 0, 1.8)),
     "med_a": ((XA + 0.6, -6.6, 2.5), (XA, 0, 1.8), (XA + 0.5, -6.0, 2.5), (XA, 0, 1.8)),
-    "three": ((0, -9.6, 3.0), (0, 0, 1.6), (0, -9.0, 2.9), (0, 0, 1.6)),
+    "three": ((0, -10.0, 3.0), (0, 0, 1.6), (0, -9.4, 2.9), (0, 0, 1.6)),
 }
 WHO = {"m": (mummy, "pm"), "a": (papa, "pa"), "p": (pappu, "pp")}
 NAMES = {"mummy": "m", "papa": "a", "pappu": "p"}
@@ -74,7 +74,7 @@ for i, s in each_scene():
     show_ = s.get("show", []); sh = s["shot"]; pl = s.get("plate", "")
     three = sh == "three"
     posd = {"m": (2.7, 0.0), "a": (-2.7, 0.0), "p": (0.0, 0.0)} if three else {"m": (XM, 0.0), "a": (XA, 0.0), "p": (XP, 0.0)}
-    if three: posd = {"p": (-2.6, 0.0), "m": (0.0, 0.0), "a": (2.6, 0.0)}
+    if three: posd = {"p": (-2.35, 0.0), "m": (0.0, 0.0), "a": (2.5, 0.0)}
     for k, (d, pk) in WHO.items():
         if k not in show_: hide(d); continue
         put_person(d, posd[k], "-y", s.get(pk, "stand"))

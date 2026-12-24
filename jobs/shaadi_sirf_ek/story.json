@@ -46,8 +46,8 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "shock",
-   "pp2": "shock",
+   "pp": "no",
+   "pp2": "no",
    "plate": "p"
   },
   {
@@ -106,7 +106,7 @@
     "a"
    ],
    "say_by": "pappu",
-   "pp": "shock",
+   "pp": "scared",
    "pp2": "point",
    "texts": [
     {
@@ -183,7 +183,7 @@
    "plate": ""
   },
   {
-   "say": "Log kya kahenge? Khana accha tha!",
+   "say": "Log kya kahenge? Khana achha tha!",
    "speak": "लोग क्या कहेंगे? खाना अच्छा था!",
    "voice": "hm_omega",
    "shot": "cu_a2",
@@ -204,7 +204,7 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "cheer",
+   "pp": "wave",
    "pp2": "wave",
    "texts": [
     {
