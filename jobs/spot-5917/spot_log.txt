@@ -1,2 +1,2 @@
-SPOT DONE the small loft window on the barn
-SPOT OK [{"area": 616, "box": [705, 324, 754, 337]}]
+SPOT DONE the red comb on a hen
+SPOT OK [{"area": 563, "box": [69, 618, 100, 641]}]
