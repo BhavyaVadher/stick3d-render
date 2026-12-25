@@ -1,0 +1,2 @@
+SPOT DONE one light bulb colour
+SPOT OK [{"area": 387, "box": [550, 344, 573, 367]}]
