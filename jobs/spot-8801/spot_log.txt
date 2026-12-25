@@ -1,2 +1,2 @@
-SPOT DONE one light bulb colour
-SPOT OK [{"area": 387, "box": [550, 344, 573, 367]}]
+SPOT DONE the snowman's carrot nose
+SPOT OK [{"area": 600, "box": [345, 387, 376, 424]}]

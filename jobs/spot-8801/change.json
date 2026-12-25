@@ -1,7 +1,7 @@
 {
- "label": "one light bulb colour",
- "kind": "colour",
- "pick": 3,
+ "label": "the snowman's carrot nose",
+ "kind": "missing",
+ "pick": 6,
  "n_candidates": 15,
  "all": [
   "the smoke from a chimney",
