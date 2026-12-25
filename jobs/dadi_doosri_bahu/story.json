@@ -1,0 +1,205 @@
+{
+ "title": "Dadi Ne Speaker Ko 'Doosri Bahu' Bana Liya 😂 | Pappu Ki Duniya",
+ "slug": "dadi_doosri_bahu",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/dadi_doosri_bahu.py",
+ "premise": "Dadi scolds the new smart speaker as her 'doosri bahu' for never answering; Mummy overhears and gets jealous, challenges the speaker to remember Dadi's medicine time, then Dadi calms her: 'Tu toh number ek hai, ye toh sirf gaana sunati hai' - Mummy melts and goes to make chai; Dadi tells the dabba 'Isko kehte hain number ek!'",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Bahu! Jawab do! Kab se pooch rahi hoon!",
+   "speak": "बहू! जवाब दो! कब से पूछ रही हूँ!",
+   "voice": "hf_beta",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "say_by": "dadi",
+   "pd": "angry",
+   "pd2": "point",
+   "texts": [
+    {
+     "text": "DADI VS DABBA",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0,
+   "spk": 1
+  },
+  {
+   "say": "Dadi, aap speaker se baat kar rahi ho?",
+   "speak": "दादी, आप स्पीकर से बात कर रही हो?",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "think"
+  },
+  {
+   "say": "Speaker nahi! Ye meri doosri bahu hai!",
+   "speak": "स्पीकर नहीं! ये मेरी दूसरी बहू है!",
+   "voice": "hf_beta",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "say_by": "dadi",
+   "pd": "point",
+   "pd2": "hold",
+   "spk": 1
+  },
+  {
+   "say": "Doosri bahu?!",
+   "speak": "दूसरी बहू?!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "shock",
+   "pm2": "angry",
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Haan! Par jawab hi nahi deti!",
+   "speak": "हाँ! पर जवाब ही नहीं देती!",
+   "voice": "hf_beta",
+   "shot": "two_dm",
+   "show": [
+    "d",
+    "m"
+   ],
+   "say_by": "dadi",
+   "pd": "hold",
+   "pd2": "no",
+   "spk": 2
+  },
+  {
+   "say": "Main kya hoon phir?! Ruko, isse poochti hoon!",
+   "speak": "मैं क्या हूँ फिर?! रुको, इससे पूछती हूँ!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "angry",
+   "pm2": "point"
+  },
+  {
+   "say": "Dabba! Dadi ki dawai ka time yaad hai? Bol!",
+   "speak": "डब्बा! दादी की दवाई का टाइम याद है? बोल!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "point",
+   "pm2": "angry",
+   "spk": 1
+  },
+  {
+   "say": "Dekha! Chup!",
+   "speak": "देखा! चुप!",
+   "voice": "hf_alpha",
+   "shot": "two_dm",
+   "show": [
+    "d",
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "cheer",
+   "pm2": "hold",
+   "spk": 2,
+   "pd": "hold",
+   "pd2": "hold"
+  },
+  {
+   "say": "Arre bahu! Tu number ek hai. Ye toh sirf gaana sunati hai.",
+   "speak": "अरे बहू! तू नंबर एक है। ये तो सिर्फ़ गाना सुनाती है।",
+   "voice": "hf_beta",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "say_by": "dadi",
+   "pd": "hold",
+   "pd2": "stand",
+   "sfx": "chime",
+   "sfx_at": 0.0,
+   "spk": 1
+  },
+  {
+   "say": "Sach, Dadi? Ruko, aapke liye abhi chai laati hoon!",
+   "speak": "सच, दादी? रुको, आपके लिए अभी चाय लाती हूँ!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "cheer",
+   "pm2": "cheer"
+  },
+  {
+   "say": "Dekha dabba? Ek 'number ek' bola, chai pakki!",
+   "speak": "देखा डब्बा? एक 'नंबर एक' बोला, चाय पक्की!",
+   "voice": "hf_beta",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "say_by": "dadi",
+   "pd": "point",
+   "pd2": "cheer",
+   "texts": [
+    {
+     "text": "NUMBER EK!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0,
+   "spk": 1
+  },
+  {
+   "say": "Aapki Dadi bhi aisi hain? Tag karo!",
+   "speak": "आपकी दादी भी ऐसी हैं? टैग करो!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "cheer",
+   "pp2": "wave",
+   "texts": [
+    {
+     "text": "TAG KARO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  }
+ ]
+}
