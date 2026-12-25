@@ -1,29 +1,29 @@
-s00_25 dadi         BAD cut by side edge (x -0.15-0.77)
-s00_80 dadi         BAD cut by side edge (x -0.13-0.72)
-s01_25 pappu        BAD cut by side edge (x -0.07-0.98)
+s00_25 dadi         BAD cut by side edge (x 0.01-0.64)
+s00_80 dadi         ok
+s01_25 pappu        ok
 s01_80 pappu        ok
-s02_25 dadi         BAD cut by side edge (x -0.16-0.70)
-s02_80 dadi         BAD cut by side edge (x -0.14-0.73)
-s03_25 mummy        BAD cut by side edge (x -0.12-1.12)
-s03_80 mummy        BAD cut by side edge (x -0.08-1.08)
+s02_25 dadi         BAD cut by side edge (x 0.01-0.60)
+s02_80 dadi         ok
+s03_25 mummy        ok
+s03_80 mummy        ok
 s04_25 dadi         ok
 s04_25 mummy        ok
-s04_80 dadi         BAD cut by side edge (x 0.01-0.39)
-s04_80 mummy        BAD cut by side edge (x 0.64-0.99)
-s05_25 mummy        BAD cut by side edge (x 0.00-1.01)
+s04_80 dadi         ok
+s04_80 mummy        ok
+s05_25 mummy        ok
 s05_80 mummy        ok
-s06_25 mummy        BAD cut by side edge (x -0.15-0.77)
-s06_80 mummy        BAD cut by side edge (x -0.28-0.89)
+s06_25 mummy        BAD cut by side edge (x 0.01-0.64)
+s06_80 mummy        BAD cut by side edge (x -0.07-0.73)
 s07_25 dadi         ok
 s07_25 mummy        ok
-s07_80 dadi         BAD cut by side edge (x 0.01-0.38)
-s07_80 mummy        BAD cut by side edge (x 0.62-0.99)
-s08_25 dadi         BAD cut by side edge (x -0.11-0.74)
-s08_80 dadi         BAD cut by side edge (x -0.13-0.73)
-s09_25 mummy        BAD cut by side edge (x -0.02-1.02)
-s09_80 mummy        BAD cut by side edge (x -0.06-1.06)
-s10_25 dadi         BAD cut by side edge (x -0.40-1.02)
-s10_80 dadi         BAD cut by side edge (x -0.18-0.86)
-s11_25 pappu        BAD cut by side edge (x -0.23-1.06)
-s11_80 pappu        BAD cut by side edge (x 0.12-1.02)
-FRAMING: 22 BAD
+s07_80 dadi         ok
+s07_80 mummy        ok
+s08_25 dadi         ok
+s08_80 dadi         ok
+s09_25 mummy        ok
+s09_80 mummy        ok
+s10_25 dadi         BAD cut by side edge (x -0.18-0.81)
+s10_80 dadi         BAD cut by side edge (x -0.02-0.71)
+s11_25 pappu        BAD cut by side edge (x -0.02-0.89)
+s11_80 pappu        ok
+FRAMING: 7 BAD
