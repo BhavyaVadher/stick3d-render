@@ -13,7 +13,7 @@ s04_80 mummy        ok
 s05_25 mummy        ok
 s05_80 mummy        ok
 s06_25 mummy        ok
-s06_80 mummy        BAD cut by side edge (x 0.01-0.69)
+s06_80 mummy        ok
 s07_25 dadi         ok
 s07_25 mummy        ok
 s07_80 dadi         ok
@@ -26,4 +26,4 @@ s10_25 dadi         ok
 s10_80 dadi         ok
 s11_25 pappu        ok
 s11_80 pappu        ok
-FRAMING: 1 BAD
+FRAMING: OK
