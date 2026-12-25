@@ -27,9 +27,10 @@ cyl(0.45, 0.6, (6.4, 4.8, 0.3), col((0.75, 0.4, 0.3), 0.7), room); sph(0.7, (6.4
 spk = empty("spk", HIDE)
 cyl(0.07, 1.3, (0, 0, 0.65), col((0.45, 0.3, 0.18), 0.7), spk, v=10); cyl(0.4, 0.08, (0, 0, 0.04), col((0.45, 0.3, 0.18), 0.7), spk)
 cyl(0.5, 0.1, (0, 0, 1.33), col((0.55, 0.38, 0.22), 0.6), spk, v=24)
-cyl(0.3, 0.62, (0, 0, 1.7), col((0.32, 0.34, 0.4), 0.9), spk, v=24)
-torus(0.3, 0.035, (0, 0, 2.02), col((0.2, 0.9, 1.0), 0.3, emit=2.5), spk)
-cyl(0.27, 0.03, (0, 0, 2.02), col((0.2, 0.22, 0.26), 0.5), spk, v=24)
+cyl(0.3, 0.55, (0, 0, 1.65), col((0.3, 0.32, 0.38), 0.9), spk, v=24)
+cyl(0.315, 0.07, (0, 0, 1.78), col((0.2, 0.9, 1.0), 0.3, emit=3.0), spk, v=24)       # glowing ring band
+cyl(0.29, 0.04, (0, 0, 1.94), col((0.85, 0.85, 0.88), 0.4), spk, v=24)
+sph(0.035, (0, -0.31, 1.58), col((1, 1, 1), 0.3, emit=3.0), spk, seg=8)
 
 dadi = person("dadi", col((0.96, 0.96, 0.94), 0.8), col((0.96, 0.96, 0.94), 0.8), hair=(0.85, 0.85, 0.85), bun=True, dress=True)
 mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8), hair=(0.08, 0.05, 0.04), bun=True, dress=True)
@@ -41,10 +42,10 @@ def cu(side, d0, d1, lx):
     """Head-and-shoulders close-up: camera d0 -> d1 in front of the person at x=0, looking at (lx, 0, TZ)."""
     return ((lx + side, -d0, TZ + 0.05), (lx, 0, TZ), (lx + side, -d1, TZ + 0.05), (lx, 0, TZ))
 SHOTS = {}
-for nm, (side, d0, d1) in {"cu_d": (0, 3.8, 3.4), "cu_d2": (0.15, 3.4, 3.8), "cu_m": (0, 3.8, 3.4), "cu_m2": (-0.15, 3.4, 3.8),
-                           "cu_p": (0, 3.8, 3.4), "cu_p2": (0.15, 3.4, 3.8), "cu_a": (0, 3.8, 3.4)}.items():
-    SHOTS[nm] = cu(side, d0, d1, 0.0); SHOTS[nm + "_s"] = cu(side, d0, d1, 0.3)
-SHOTS["two_dm"] = ((0, -10.5, 3.0), (0, 0, 1.6), (0, -9.8, 2.9), (0, 0, 1.6))
+for nm, (side, d0, d1) in {"cu_d": (0, 5.3, 4.8), "cu_d2": (0.1, 4.8, 5.3), "cu_m": (0, 5.3, 4.8), "cu_m2": (-0.1, 4.8, 5.3),
+                           "cu_p": (0, 5.3, 4.8), "cu_p2": (0.1, 4.8, 5.3), "cu_a": (0, 5.3, 4.8)}.items():
+    SHOTS[nm] = cu(side, d0, d1, 0.0); SHOTS[nm + "_s"] = cu(side, d0, d1, 0.4)
+SHOTS["two_dm"] = ((0, -11.8, 3.0), (0, 0, 1.6), (0, -11.0, 2.9), (0, 0, 1.6))
 WHO = {"d": (dadi, "pd"), "m": (mummy, "pm"), "p": (pappu, "pp"), "a": (papa, "pa")}
 NAMES = {"dadi": "d", "mummy": "m", "pappu": "p", "papa": "a"}
 for i, s in each_scene():
@@ -59,7 +60,7 @@ for i, s in each_scene():
     for k, (d, pk) in WHO.items():
         if k not in show_: hide(d); continue
         pos, face = (0.0, 0.0), "-y"
-        if sh == "two_dm": pos, face = ((-1.6, 0.0), "+x-y") if k == "d" else ((1.6, 0.0), "-x-y")
+        if sh == "two_dm": pos, face = ((-1.5, 0.0), "+x-y") if k == "d" else ((1.5, 0.0), "-x-y")
         pose = s.get(pk, "stand")
         put_person(d, pos, face, pose)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])

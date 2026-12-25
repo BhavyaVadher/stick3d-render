@@ -132,8 +132,8 @@
    "pd2": "hold"
   },
   {
-   "say": "Arre bahu! Tu number ek hai. Ye toh sirf gaana sunati hai.",
-   "speak": "अरे बहू! तू नंबर एक है। ये तो सिर्फ़ गाना सुनाती है।",
+   "say": "Arre bahu! Tu number ek hai. Ye toh sirf gaana bajati hai.",
+   "speak": "अरे बहू! तू नंबर एक है। ये तो सिर्फ़ गाना बजाती है।",
    "voice": "hf_beta",
    "shot": "cu_d",
    "show": [
@@ -147,8 +147,8 @@
    "spk": 1
   },
   {
-   "say": "Sach, Dadi? Ruko, aapke liye abhi chai laati hoon!",
-   "speak": "सच, दादी? रुको, आपके लिए अभी चाय लाती हूँ!",
+   "say": "Sach, Dadi? Aap baithiye, abhi aapke liye chai laati hoon!",
+   "speak": "सच, दादी? आप बैठिए, अभी आपके लिए चाय लाती हूँ!",
    "voice": "hf_alpha",
    "shot": "cu_m",
    "show": [
