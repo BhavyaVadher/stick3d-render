@@ -22,7 +22,7 @@ s08_25 dadi         ok
 s08_80 dadi         ok
 s09_25 mummy        ok
 s09_80 mummy        ok
-s10_25 dadi         BAD cut by side edge (x -0.09-0.89)
+s10_25 dadi         BAD cut by side edge (x -0.03-0.85)
 s10_80 dadi         ok
 s11_25 pappu        ok
 s11_80 pappu        ok
