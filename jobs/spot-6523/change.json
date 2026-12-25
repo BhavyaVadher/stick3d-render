@@ -1,0 +1,22 @@
+{
+ "label": "the paddle in the canoe",
+ "kind": "missing",
+ "pick": 2,
+ "n_candidates": 12,
+ "all": [
+  "one star in the sky",
+  "an extra star in the sky",
+  "the paddle in the canoe",
+  "one of the owl's eyes",
+  "the flag on a tent",
+  "one tent colour",
+  "one lantern is off",
+  "a shirt button on one person",
+  "a shirt button on one person",
+  "a marshmallow on a stick",
+  "the sound hole on the guitar",
+  "the pocket on the backpack"
+ ],
+ "seed": 6523,
+ "theme": "camp"
+}

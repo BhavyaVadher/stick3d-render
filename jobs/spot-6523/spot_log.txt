@@ -1,0 +1,2 @@
+SPOT DONE the paddle in the canoe
+SPOT OK [{"area": 926, "box": [482, 362, 519, 441]}]
