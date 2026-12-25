@@ -44,8 +44,8 @@ def cu(side, d0, d1, lx):
 SHOTS = {}
 for nm, (side, d0, d1) in {"cu_d": (0, 6.0, 5.6), "cu_d2": (0, 5.6, 6.0), "cu_m": (0, 6.0, 5.6), "cu_m2": (0, 5.6, 6.0),
                            "cu_p": (0, 5.6, 5.3), "cu_p2": (0, 5.3, 5.6), "cu_a": (0, 6.0, 5.6)}.items():
-    SHOTS[nm] = cu(side, d0, d1, 0.0); SHOTS[nm + "_s"] = cu(side, d0, d1, 0.55)
-SHOTS["two_dm"] = ((0, -9.2, 2.6), (0, 0, 1.0), (0, -8.6, 2.5), (0, 0, 1.0))
+    SHOTS[nm] = cu(side, d0, d1, 0.0); SHOTS[nm + "_s"] = cu(side, d0, d1, 0.4)
+SHOTS["two_dm"] = ((0, -10.4, 2.8), (0, 0, 1.2), (0, -9.8, 2.7), (0, 0, 1.2))
 WHO = {"d": (dadi, "pd"), "m": (mummy, "pm"), "p": (pappu, "pp"), "a": (papa, "pa")}
 NAMES = {"dadi": "d", "mummy": "m", "pappu": "p", "papa": "a"}
 for i, s in each_scene():
