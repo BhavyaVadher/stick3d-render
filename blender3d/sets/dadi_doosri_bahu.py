@@ -42,9 +42,9 @@ def cu(side, d0, d1, lx):
     """Head-and-shoulders close-up: camera d0 -> d1 in front of the person at x=0, looking at (lx, 0, TZ)."""
     return ((lx + side, -d0, TZ + 0.05), (lx, 0, TZ), (lx + side, -d1, TZ + 0.05), (lx, 0, TZ))
 SHOTS = {}
-for nm, (side, d0, d1) in {"cu_d": (0, 5.3, 4.8), "cu_d2": (0.1, 4.8, 5.3), "cu_m": (0, 5.3, 4.8), "cu_m2": (-0.1, 4.8, 5.3),
-                           "cu_p": (0, 5.3, 4.8), "cu_p2": (0.1, 4.8, 5.3), "cu_a": (0, 5.3, 4.8)}.items():
-    SHOTS[nm] = cu(side, d0, d1, 0.0); SHOTS[nm + "_s"] = cu(side, d0, d1, 0.4)
+for nm, (side, d0, d1) in {"cu_d": (0, 5.4, 5.0), "cu_d2": (0, 4.9, 5.4), "cu_m": (0, 5.4, 5.0), "cu_m2": (0, 4.9, 5.4),
+                           "cu_p": (0, 5.3, 4.8), "cu_p2": (0, 5.4, 5.8), "cu_a": (0, 5.3, 4.8)}.items():
+    SHOTS[nm] = cu(side, d0, d1, 0.0); SHOTS[nm + "_s"] = cu(side, d0, d1, 0.2)
 SHOTS["two_dm"] = ((0, -11.8, 3.0), (0, 0, 1.6), (0, -11.0, 2.9), (0, 0, 1.6))
 WHO = {"d": (dadi, "pd"), "m": (mummy, "pm"), "p": (pappu, "pp"), "a": (papa, "pa")}
 NAMES = {"dadi": "d", "mummy": "m", "pappu": "p", "papa": "a"}
@@ -54,7 +54,7 @@ for i, s in each_scene():
     cam.data.lens = 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for f in (S.f0, S.f1): showg(spk, f, bool(sk))
-    if sk == 1: place(spk, S.f0, (0.85, 0.3, 0)); place(spk, S.f1, (0.85, 0.3, 0))
+    if sk == 1: place(spk, S.f0, (0.7, 0.3, 0)); place(spk, S.f1, (0.7, 0.3, 0))
     elif sk == 2: place(spk, S.f0, (0, 0.3, 0)); place(spk, S.f1, (0, 0.3, 0))
     else: place(spk, S.f0, HIDE); place(spk, S.f1, HIDE)
     for k, (d, pk) in WHO.items():
