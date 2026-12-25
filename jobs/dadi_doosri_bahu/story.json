@@ -47,7 +47,8 @@
    ],
    "say_by": "pappu",
    "pp": "shock",
-   "pp2": "think"
+   "pp2": "think",
+   "spk": 1
   },
   {
    "say": "Speaker nahi! Ye meri doosri bahu hai!",
@@ -88,7 +89,9 @@
    "say_by": "dadi",
    "pd": "hold",
    "pd2": "stand",
-   "spk": 2
+   "spk": 2,
+   "pm": "angry",
+   "pm2": "angry"
   },
   {
    "say": "Main kya hoon phir?! Ruko, isse poochti hoon!",
