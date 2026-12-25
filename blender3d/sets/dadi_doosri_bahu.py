@@ -37,14 +37,15 @@ mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8)
 pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8), hair=(0.1, 0.07, 0.05))
 papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), hair=(0.1, 0.08, 0.06), moustache=True)
 
-def cu(side, d0, d1, lx, tz):
-    """Head-and-shoulders close-up: camera d0 -> d1 in front of the person at x=0, looking at (lx, 0, tz)."""
-    return ((lx + side, -d0, tz + 0.05), (lx, 0, tz), (lx + side, -d1, tz + 0.05), (lx, 0, tz))
+TZ = 1.7
+def cu(side, d0, d1, lx):
+    """Head-and-shoulders close-up: camera d0 -> d1 in front of the person at x=0, looking at (lx, 0, TZ)."""
+    return ((lx + side, -d0, TZ + 0.05), (lx, 0, TZ), (lx + side, -d1, TZ + 0.05), (lx, 0, TZ))
 SHOTS = {}
-for nm, (d0, d1, tz) in {"cu_d": (4.1, 3.8, 2.05), "cu_d2": (3.8, 4.1, 2.05), "cu_m": (4.1, 3.8, 2.05), "cu_m2": (3.8, 4.1, 2.05),
-                         "cu_p": (4.3, 4.0, 2.3), "cu_p2": (4.0, 4.3, 2.3), "cu_a": (4.1, 3.8, 2.1)}.items():
-    SHOTS[nm] = cu(0, d0, d1, 0.0, tz); SHOTS[nm + "_s"] = cu(0, d0, d1, 0.25, tz)
-SHOTS["two_dm"] = ((0, -11.8, 3.0), (0, 0, 1.6), (0, -11.0, 2.9), (0, 0, 1.6))
+for nm, (side, d0, d1) in {"cu_d": (0, 6.0, 5.6), "cu_d2": (0, 5.6, 6.0), "cu_m": (0, 6.0, 5.6), "cu_m2": (0, 5.6, 6.0),
+                           "cu_p": (0, 5.6, 5.3), "cu_p2": (0, 5.3, 5.6), "cu_a": (0, 6.0, 5.6)}.items():
+    SHOTS[nm] = cu(side, d0, d1, 0.0); SHOTS[nm + "_s"] = cu(side, d0, d1, 0.55)
+SHOTS["two_dm"] = ((0, -9.2, 2.6), (0, 0, 1.0), (0, -8.6, 2.5), (0, 0, 1.0))
 WHO = {"d": (dadi, "pd"), "m": (mummy, "pm"), "p": (pappu, "pp"), "a": (papa, "pa")}
 NAMES = {"dadi": "d", "mummy": "m", "pappu": "p", "papa": "a"}
 for i, s in each_scene():
@@ -53,13 +54,13 @@ for i, s in each_scene():
     cam.data.lens = 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for f in (S.f0, S.f1): showg(spk, f, bool(sk))
-    if sk == 1: place(spk, S.f0, (0.68, 0.3, 0)); place(spk, S.f1, (0.68, 0.3, 0))
+    if sk == 1: place(spk, S.f0, (1.15, 0.3, 0)); place(spk, S.f1, (1.15, 0.3, 0))
     elif sk == 2: place(spk, S.f0, (0, 0.3, 0)); place(spk, S.f1, (0, 0.3, 0))
     else: place(spk, S.f0, HIDE); place(spk, S.f1, HIDE)
     for k, (d, pk) in WHO.items():
         if k not in show_: hide(d); continue
         pos, face = (0.0, 0.0), "-y"
-        if sh == "two_dm": pos, face = ((-1.5, 0.0), "+x-y") if k == "d" else ((1.5, 0.0), "-x-y")
+        if sh == "two_dm": pos, face = ((-1.3, 0.0), "+x-y") if k == "d" else ((1.3, 0.0), "-x-y")
         pose = s.get(pk, "stand")
         put_person(d, pos, face, pose)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])

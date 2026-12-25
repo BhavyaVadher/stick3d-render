@@ -46,7 +46,7 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "hold",
+   "pp": "shock",
    "pp2": "think"
   },
   {
@@ -87,7 +87,7 @@
    ],
    "say_by": "dadi",
    "pd": "hold",
-   "pd2": "no",
+   "pd2": "stand",
    "spk": 2
   },
   {
@@ -100,7 +100,8 @@
    ],
    "say_by": "mummy",
    "pm": "angry",
-   "pm2": "point"
+   "pm2": "point",
+   "spk": 1
   },
   {
    "say": "Dabba! Dadi ki dawai ka time yaad hai? Bol!",
@@ -125,11 +126,11 @@
     "m"
    ],
    "say_by": "mummy",
-   "pm": "cheer",
+   "pm": "point",
    "pm2": "hold",
    "spk": 2,
    "pd": "hold",
-   "pd2": "hold"
+   "pd2": "stand"
   },
   {
    "say": "Arre bahu! Tu number ek hai. Ye toh sirf gaana bajati hai.",
@@ -189,7 +190,7 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "wave",
+   "pp": "cheer",
    "pp2": "wave",
    "texts": [
     {
