@@ -1,6 +1,6 @@
 s00_25 dadi         ok
 s00_80 dadi         ok
-s01_25 pappu        BAD cut by side edge (x -0.02-0.63)
+s01_25 pappu        ok
 s01_80 pappu        ok
 s02_25 dadi         ok
 s02_80 dadi         ok
@@ -26,4 +26,4 @@ s10_25 dadi         ok
 s10_80 dadi         ok
 s11_25 pappu        ok
 s11_80 pappu        ok
-FRAMING: 1 BAD
+FRAMING: OK
