@@ -14,11 +14,11 @@ cube((60, 24, 0.1), (0, -4, 0.05), col((0.62, 0.45, 0.32), 0.5), room)          
 cube((40, 0.3, 20), (0, 4.0, 10), col((0.35, 0.58, 0.6), 0.9), room)                      # teal back wall
 cube((40, 0.3, 0.35), (0, 3.8, 0.18), col((0.9, 0.9, 0.85), 0.8), room)                   # skirting
 # window with curtains (left of centre, behind Papa) and a framed picture (right, behind Mummy)
-cube((2.6, 0.1, 3.0), (-3.6, 3.8, 3.6), col((0.7, 0.85, 0.98), 0.2, emit=0.4), room)
-cube((0.2, 0.12, 3.2), (-5.1, 3.75, 3.6), col((0.9, 0.7, 0.25), 0.6), room); cube((0.2, 0.12, 3.2), (-2.1, 3.75, 3.6), col((0.9, 0.7, 0.25), 0.6), room)
-cube((1.8, 0.1, 1.3), (4.2, 3.8, 3.8), col((0.45, 0.28, 0.18), 0.7), room); cube((1.5, 0.12, 1.0), (4.2, 3.75, 3.8), col((0.95, 0.75, 0.4), 0.6), room)
+cube((2.6, 0.1, 3.0), (-4.5, 3.8, 3.6), col((0.7, 0.85, 0.98), 0.2, emit=0.4), room)
+cube((0.2, 0.12, 3.2), (-6.0, 3.75, 3.6), col((0.9, 0.7, 0.25), 0.6), room); cube((0.2, 0.12, 3.2), (-3.0, 3.75, 3.6), col((0.9, 0.7, 0.25), 0.6), room)
+cube((1.8, 0.1, 1.3), (4.8, 3.8, 3.8), col((0.45, 0.28, 0.18), 0.7), room); cube((1.5, 0.12, 1.0), (4.8, 3.75, 3.8), col((0.95, 0.75, 0.4), 0.6), room)
 # wall clock above the bed showing 5:00
-clk = empty("clock", (0, 3.7, 6.2), room)
+clk = empty("clock", (0, 3.7, 7.8), room)
 cyl(0.9, 0.12, (0, 0, 0), col((0.95, 0.95, 0.92), 0.4), clk, rot=(R(90), 0, 0), v=32)
 h5 = empty("h5", (0, -0.1, 0), clk); h5.rotation_euler = (0, R(150), 0); cube((0.09, 0.05, 0.45), (0, 0, 0.22), col((0.1, 0.1, 0.1), 0.5), h5)
 h12 = empty("h12", (0, -0.12, 0), clk); cube((0.06, 0.05, 0.7), (0, 0, 0.35), col((0.1, 0.1, 0.1), 0.5), h12)
@@ -26,8 +26,8 @@ h12 = empty("h12", (0, -0.12, 0), clk); cube((0.06, 0.05, 0.7), (0, 0, 0.35), co
 bed = empty("bed", (0, 0, 0), room)
 cube((3.4, 0.25, 3.0), (0, 0.9, 1.5), col((0.45, 0.28, 0.15), 0.7), bed)                    # headboard
 cube((3.2, 2.6, 0.7), (0, -0.4, 0.45), col((0.9, 0.9, 0.85), 0.8), bed)                    # mattress
-cube((3.3, 1.6, 0.55), (0, -1.0, 1.0), col((0.85, 0.35, 0.2), 0.9), bed)                   # blanket (orange)
-cube((3.3, 0.15, 0.65), (0, -1.82, 0.95), col((0.95, 0.75, 0.3), 0.9), bed)                # blanket fold
+cube((3.3, 1.6, 0.55), (0, -1.0, 1.0), col((0.8, 0.3, 0.25), 0.9), bed)                   # blanket (red)
+cube((3.3, 0.15, 0.65), (0, -1.82, 0.95), col((0.62, 0.22, 0.2), 0.9), bed)                # blanket fold
 for px in (-0.8, 0.8): sph(0.5, (px, 0.45, 1.25), col((0.97, 0.97, 0.95), 0.9), bed, scale=(1.1, 0.5, 0.6))   # pillows
 # bedside table with the phone (right of bed)
 tab = empty("table", (2.7, 0.2, 0), room)
@@ -40,22 +40,26 @@ mummy = person("mummy", col((0.85, 0.2, 0.35), 0.8), col((0.85, 0.2, 0.35), 0.8)
 papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), hair=(0.1, 0.08, 0.06), moustache=True)
 pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8), hair=(0.1, 0.07, 0.05))
 
-def cu(x, tz, d0, d1, side=0.0):
+def cu(x, tz, d0, d1, side=0.0, k=1.0):
+    d0, d1 = d0 * k, d1 * k
     return ((x + side, -d0, tz + 0.1), (x, 0, tz), (x + side, -d1, tz + 0.1), (x, 0, tz))
 FZ = 1.55
-XM, XA, XP = 3.6, -3.6, 0.0
-SHOTS = {
-    "cu_m": cu(XM, FZ, 5.0, 4.6), "cu_m2": cu(XM, FZ, 4.6, 5.0, 0.2),
-    "cu_p": cu(XP, FZ, 5.0, 4.6), "cu_p2": cu(XP, FZ, 4.6, 5.0, -0.2),
-    "cu_a": cu(XA, FZ, 5.0, 4.6), "cu_a2": cu(XA, FZ, 4.6, 5.0, 0.2),
+XM, XA, XP = 4.8, -4.5, 0.0
+def make_shots(k):
+    return {
+    "cu_m": cu(XM, FZ, 5.0, 4.6, 0, k), "cu_m2": cu(XM, FZ, 4.6, 5.0, 0.2, k),
+    "cu_p": cu(XP, FZ, 5.0, 4.6, 0, k), "cu_p2": cu(XP, FZ, 4.6, 5.0, -0.2, k),
+    "cu_a": cu(XA, FZ, 5.0, 4.6, 0, k), "cu_a2": cu(XA, FZ, 4.6, 5.0, 0.2, k),
     "bed": ((0.8, -9.0, 3.4), (0.8, 0, 2.4), (0.8, -8.0, 3.2), (0.8, 0, 2.4)),
-    "two": ((-1.5, -13.0, 3.4), (-1.8, 0, 2.0), (-1.5, -12.0, 3.3), (-1.8, 0, 2.0)),
+    "two": ((-2.2, -11.0, 3.4), (-2.2, 0, 2.0), (-2.2, -10.0, 3.3), (-2.2, 0, 2.0)),
 }
+WIDEPOSE = ("shock", "cheer", "scared", "think", "point", "no")
 WIDE = ("bed", "two")
 WHO = {"m": (mummy, "pm", XM), "a": (papa, "pa", XA), "p": (pappu, "pp", XP)}
 NAMES = {"mummy": "m", "papa": "a", "pappu": "p", "": ""}
 for i, s in each_scene():
-    shot(s["shot"], SHOTS)
+    _pz = [s.get(q) for q in ('pm','pm2','pp','pp2','pa','pa2')]
+    shot(s["shot"], make_shots(1.3 if any(q in WIDEPOSE for q in _pz) else 1.12))
     cam.data.lens = 24 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for k, (d, pk, x) in WHO.items():
