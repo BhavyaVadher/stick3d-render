@@ -1,0 +1,2 @@
+SPOT DONE one book in the pile on the floor
+SPOT OK [{"area": 2139, "box": [670, 566, 757, 609]}]
