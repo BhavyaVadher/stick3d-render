@@ -1,0 +1,2 @@
+SPOT DONE a shirt button on one person
+SPOT FAIL [{"area": 317, "box": [15, 541, 37, 561]}] | touches the border
