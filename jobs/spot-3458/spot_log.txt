@@ -1,0 +1,2 @@
+SPOT DONE one wheel colour on the toy train
+SPOT OK [{"area": 2121, "box": [653, 749, 707, 797]}]
