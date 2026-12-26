@@ -1,0 +1,31 @@
+{
+ "label": "one flower in a pot",
+ "kind": "colour",
+ "pick": 16,
+ "n_candidates": 21,
+ "all": [
+  "one bird in the sky",
+  "one bird in the sky",
+  "one bow on a kite tail",
+  "one kite colour",
+  "a rung on the slide ladder",
+  "the roof colour on the slide",
+  "one swing seat colour",
+  "the water spray on top of the fountain",
+  "one duck's beak colour",
+  "one ice-cream scoop colour",
+  "the stripe on the ice-cream cart",
+  "one balloon colour",
+  "one flower in a pot",
+  "one flower in a pot",
+  "one flower in a pot",
+  "one flower in a pot",
+  "one flower in a pot",
+  "a shirt button on one person",
+  "a shirt button on one person",
+  "the dog's collar colour",
+  "the dog's tail"
+ ],
+ "seed": 4821,
+ "theme": "playground"
+}

@@ -1,0 +1,2 @@
+SPOT DONE one flower in a pot
+SPOT OK [{"area": 337, "box": [905, 454, 928, 476]}]
