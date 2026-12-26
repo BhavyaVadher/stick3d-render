@@ -1,0 +1,2 @@
+SPOT DONE the toy box lid colour
+SPOT OK [{"area": 5513, "box": [617, 470, 764, 515]}]
