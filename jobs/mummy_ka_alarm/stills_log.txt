@@ -1,9 +1,6 @@
-Traceback (most recent call last):
-  File "/home/runner/work/stick3d-render/stick3d-render/blender3d/sets/mummy_ka_alarm.py", line 4, in <module>
-  File "/home/runner/work/stick3d-render/stick3d-render/blender3d/kit3d.py", line 30, in <module>
-FileNotFoundError: [Errno 2] No such file or directory: 'jobs/mummy_ka_alarm/story.json'
-                      ~~~~^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: 'jobs/mummy_ka_alarm/story.json'
+BLENDER DONE 927 frames
+00:54.739  render           | Saved: 'work/stills/s11_80.png'
+BLENDER DONE 927 frames
 Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:18)
 
 Blender quit
