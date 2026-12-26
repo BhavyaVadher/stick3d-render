@@ -1,0 +1,2 @@
+SPOT DONE one book colour on the shelf
+SPOT OK [{"area": 1774, "box": [225, 377, 259, 435]}]
