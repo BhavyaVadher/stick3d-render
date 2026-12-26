@@ -1,0 +1,2 @@
+SPOT DONE one paper shape on the wall
+SPOT OK [{"area": 575, "box": [555, 105, 586, 136]}]
