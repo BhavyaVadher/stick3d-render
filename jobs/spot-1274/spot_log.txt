@@ -1,0 +1,2 @@
+SPOT DONE one toy block colour
+SPOT OK [{"area": 4420, "box": [310, 579, 377, 663]}]
