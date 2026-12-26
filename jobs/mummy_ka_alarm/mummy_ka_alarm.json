@@ -1,0 +1,218 @@
+{
+ "title": "Mummy Ka Alarm Papa Pe Chal Gaya 😂 | Pappu Ki Duniya",
+ "slug": "mummy_ka_alarm",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/mummy_ka_alarm.py",
+ "premise": "Pappu never wakes up, so Mummy records herself shouting 'Pappu uth ja, warna chappal!' as his alarm; next morning Pappu sleeps through it but Papa leaps out of bed, 'Uth gaya!', and says he has heard that alarm for twenty years.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Pappu! Ab tera alarm main hoon!",
+   "speak": "पप्पू! अब तेरा अलार्म मैं हूँ!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "angry",
+   "pm2": "angry",
+   "texts": [
+    {
+     "text": "MUMMY KA ALARM",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Mummy... sirf paanch minute aur!",
+   "speak": "मम्मी... सिर्फ़ पाँच मिनट और!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "sad",
+   "pp2": "sad"
+  },
+  {
+   "say": "Record karo! Pappuuu uth ja, warna chappal!",
+   "speak": "रिकॉर्ड करो! पप्पू उठ जा, वरना चप्पल!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "point",
+   "pm2": "angry",
+   "texts": [
+    {
+     "text": "RECORDING...",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Ye alarm hai ya dhamki?!",
+   "speak": "ये अलार्म है या धमकी?!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "scared",
+   "pp2": "scared"
+  },
+  {
+   "say": "Ho gaya set! Kal subah paanch baje!",
+   "speak": "हो गया सेट! कल सुबह पाँच बजे!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "point",
+   "pm2": "hold"
+  },
+  {
+   "say": "Pappuuu uth ja, warna chappal!!",
+   "speak": "पप्पू उठ जा, वरना चप्पल!",
+   "voice": "hf_alpha",
+   "shot": "bed",
+   "show": [
+    "p"
+   ],
+   "say_by": "",
+   "pp": "sad",
+   "pp2": "sad",
+   "texts": [
+    {
+     "text": "SUBAH 5 BAJE",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "rattle",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Haan haan! Uth gaya! Uth gaya!",
+   "speak": "हाँ हाँ! उठ गया! उठ गया!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "scared",
+   "pa2": "shock",
+   "texts": [
+    {
+     "text": "PAPA UTH GAYE?!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Main uth gaya! Chai banata hoon!",
+   "speak": "मैं उठ गया! चाय बनाता हूँ!",
+   "voice": "hm_omega",
+   "shot": "two",
+   "show": [
+    "a",
+    "p"
+   ],
+   "say_by": "papa",
+   "pa": "cheer",
+   "pa2": "cheer",
+   "pp": "sad",
+   "pp2": "sad"
+  },
+  {
+   "say": "Papa? Ye alarm toh Pappu ke liye tha!",
+   "speak": "पापा? ये अलार्म तो पप्पू के लिए था!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "shock",
+   "pm2": "shock"
+  },
+  {
+   "say": "Bees saal se yehi chappal wala alarm sun raha hoon!",
+   "speak": "बीस साल से यही चप्पल वाला अलार्म सुन रहा हूँ!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "sad",
+   "pa2": "hold",
+   "texts": [
+    {
+     "text": "BEES SAAL KA ALARM",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Matlab alarm Papa pe chalta hai, mujh pe nahi!",
+   "speak": "मतलब अलार्म पापा पे चलता है, मुझ पे नहीं!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "think",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Ghar mein kaun darr ke uthta hai? Comment karo!",
+   "speak": "घर में कौन डर के उठता है? कमेंट करो!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "cheer",
+   "pm2": "cheer",
+   "texts": [
+    {
+     "text": "COMMENT KARO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
