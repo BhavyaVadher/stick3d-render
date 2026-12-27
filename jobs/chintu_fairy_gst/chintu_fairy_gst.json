@@ -53,7 +53,7 @@
   },
   {
    "say": "Maine likha tha: paanch sau, GST alag!",
-   "speak": "मैंने लिखा था: पाँच सौ, जीएसटी अलग!",
+   "speak": "मैंने लिखा था, पाँच सौ, जीएसटी अलग!",
    "voice": "hf_beta",
    "shot": "cu_c2",
    "show": [
@@ -122,7 +122,7 @@
   },
   {
    "say": "Manager main hoon, beta. Complaint reject!",
-   "speak": "मैनेजर मैं हूँ, बेटा। शिकायत रद्द!",
+   "speak": "मैनेजर मैं हूँ, बेटा। शिकायत रिजेक्ट!",
    "voice": "hf_alpha",
    "shot": "two_m",
    "show": [
@@ -190,8 +190,8 @@
    "pc2": "cheer"
   },
   {
-   "say": "Tag karo us dost ko jo GST alag maangta hai!",
-   "speak": "टैग करो उस दोस्त को जो जीएसटी अलग माँगता है!",
+   "say": "Tag karo wo dost, jo GST alag maange!",
+   "speak": "टैग करो वो दोस्त, जो जीएसटी अलग माँगे!",
    "voice": "hf_alpha",
    "shot": "cu_m",
    "show": [
