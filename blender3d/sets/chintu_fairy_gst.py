@@ -53,8 +53,8 @@ def make_shots(k):
     "cu_m": cu(XM, FZ, 5.0, 4.6, 0, k), "cu_m2": cu(XM, FZ, 4.6, 5.0, 0.2, k),
     "cu_p": cu(XP, FZ, 5.0, 4.6, 0, k), "cu_a": cu(XA, FZ, 5.0, 4.6, 0, k),
     "cu_c": cu(XC, FZC, 5.0, 4.6, 0, kc), "cu_c2": cu(XC, FZC, 4.6, 5.0, 0.2, kc),
-    "two_a": ((-1.6, -6.0 + YP, 2.5), (-1.6, YP, 1.9), (-1.6, -5.5 + YP, 2.4), (-1.6, YP, 1.9)),
-    "two_m": ((1.4, -6.0 + YP, 2.5), (1.4, YP, 1.9), (1.4, -5.5 + YP, 2.4), (1.4, YP, 1.9)),
+    "two_a": ((-1.6, -7.0 + YP, 2.6), (-1.6, YP, 1.9), (-1.6, -6.5 + YP, 2.5), (-1.6, YP, 1.9)),
+    "two_m": ((1.4, -7.0 + YP, 2.6), (1.4, YP, 1.9), (1.4, -6.5 + YP, 2.5), (1.4, YP, 1.9)),
 }
 def shifty(sh):   # cu() puts the camera at y=-d; move everything to the people's row (y=YP)
     return {n: tuple((p[0], p[1] + (YP if n.startswith("cu") else 0), p[2]) for p in v) for n, v in sh.items()}
