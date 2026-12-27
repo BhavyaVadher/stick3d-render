@@ -64,7 +64,7 @@ WHO = {"m": (mummy, "pm", XM, 1.0), "a": (papa, "pa", XA, 1.0), "p": (pappu, "pp
 NAMES = {"mummy": "m", "papa": "a", "pappu": "p", "chintu": "c", "": ""}
 for i, s in each_scene():
     _pz = [s.get(q) for q in ('pm','pm2','pp','pp2','pa','pa2','pc','pc2')]
-    shot(s["shot"], shifty(make_shots(0.74 if any(q in WIDEPOSE for q in _pz) else 0.64)))
+    shot(s["shot"], shifty(make_shots(1.02 if any(q in WIDEPOSE for q in _pz) else 0.88)))
     cam.data.lens = 24 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for k, (d, pk, x, sc_) in WHO.items():
