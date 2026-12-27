@@ -106,7 +106,7 @@
    ],
    "say_by": "mummy",
    "pm": "shock",
-   "pm2": "think"
+   "pm2": "hold"
   },
   {
    "say": "Chintu, chhod na beta, mat poochh!",
@@ -117,8 +117,8 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "scared",
-   "pa2": "scared"
+   "pa": "no",
+   "pa2": "no"
   },
   {
    "say": "Manager main hoon, beta. Complaint reject!",
