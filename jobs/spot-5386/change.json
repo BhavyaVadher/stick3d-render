@@ -1,7 +1,7 @@
 {
- "label": "one fridge magnet colour",
+ "label": "one jar lid colour",
  "kind": "colour",
- "pick": 14,
+ "pick": 10,
  "n_candidates": 25,
  "all": [
   "one wall tile colour",

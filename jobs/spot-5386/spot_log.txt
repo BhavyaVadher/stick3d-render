@@ -1,2 +1,2 @@
-SPOT DONE one fridge magnet colour
-SPOT FAIL [{"area": 491, "box": [24, 314, 50, 339]}] | touches the border
+SPOT DONE one jar lid colour
+SPOT FAIL [] | 0 regions (need exactly 1)
