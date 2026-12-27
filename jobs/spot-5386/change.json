@@ -1,7 +1,7 @@
 {
- "label": "the clock's hour hand points somewhere else",
- "kind": "turned",
- "pick": 16,
+ "label": "one fridge magnet colour",
+ "kind": "colour",
+ "pick": 14,
  "n_candidates": 25,
  "all": [
   "one wall tile colour",

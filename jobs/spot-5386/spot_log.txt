@@ -1,2 +1,2 @@
-SPOT DONE the clock's hour hand points somewhere else
-SPOT OK [{"area": 595, "box": [797, 179, 833, 208]}]
+SPOT DONE one fridge magnet colour
+SPOT FAIL [{"area": 491, "box": [24, 314, 50, 339]}] | touches the border
