@@ -1,7 +1,7 @@
 {
- "label": "one jar lid colour",
+ "label": "the coloured rim on one plate",
  "kind": "colour",
- "pick": 10,
+ "pick": 17,
  "n_candidates": 25,
  "all": [
   "one wall tile colour",

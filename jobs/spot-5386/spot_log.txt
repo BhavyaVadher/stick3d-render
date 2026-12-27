@@ -1,2 +1,2 @@
-SPOT DONE one jar lid colour
-SPOT FAIL [] | 0 regions (need exactly 1)
+SPOT DONE the coloured rim on one plate
+SPOT OK [{"area": 1150, "box": [423, 506, 477, 534]}]
