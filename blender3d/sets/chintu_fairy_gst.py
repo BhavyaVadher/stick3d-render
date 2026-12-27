@@ -70,7 +70,7 @@ for i, s in each_scene():
     for k, (d, pk, x, sc_) in WHO.items():
         if k not in show_: hide(d); continue
         px_ = x
-        if s["shot"] == "two_a": px_ = {"a": -3.4, "c": 0.0}.get(k, x)
+        if s["shot"] == "two_a": px_ = {"a": -3.0, "c": 0.0}.get(k, x)
         if s["shot"] == "two_m": px_ = {"m": 3.0, "c": -0.2}.get(k, x)
         put_person(d, (px_, YP), "-y", s.get(pk, "stand"), scale=sc_)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
