@@ -53,8 +53,8 @@ def make_shots(k):
     "cu_m": cu(XM, FZ, 5.0, 4.6, 0, k), "cu_m2": cu(XM, FZ, 4.6, 5.0, 0.2, k),
     "cu_p": cu(XP, FZ, 5.0, 4.6, 0, k), "cu_a": cu(XA, FZ, 5.0, 4.6, 0, k),
     "cu_c": cu(XC, FZC, 5.0, 4.6, 0, kc), "cu_c2": cu(XC, FZC, 4.6, 5.0, 0.2, kc),
-    "two_a": ((-1.6, -7.2 + YP, 2.7), (-1.6, YP, 1.9), (-1.6, -6.6 + YP, 2.6), (-1.6, YP, 1.9)),
-    "two_m": ((1.7, -7.2 + YP, 2.7), (1.7, YP, 1.9), (1.7, -6.6 + YP, 2.6), (1.7, YP, 1.9)),
+    "two_a": ((-1.6, -6.0 + YP, 2.5), (-1.6, YP, 1.9), (-1.6, -5.5 + YP, 2.4), (-1.6, YP, 1.9)),
+    "two_m": ((1.4, -6.0 + YP, 2.5), (1.4, YP, 1.9), (1.4, -5.5 + YP, 2.4), (1.4, YP, 1.9)),
 }
 def shifty(sh):   # cu() puts the camera at y=-d; move everything to the people's row (y=YP)
     return {n: tuple((p[0], p[1] + (YP if n.startswith("cu") else 0), p[2]) for p in v) for n, v in sh.items()}
@@ -71,7 +71,7 @@ for i, s in each_scene():
         if k not in show_: hide(d); continue
         px_ = x
         if s["shot"] == "two_a": px_ = {"a": -3.4, "c": 0.0}.get(k, x)
-        if s["shot"] == "two_m": px_ = {"m": 3.4, "c": 0.0}.get(k, x)
+        if s["shot"] == "two_m": px_ = {"m": 3.0, "c": -0.2}.get(k, x)
         put_person(d, (px_, YP), "-y", s.get(pk, "stand"), scale=sc_)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
         if NAMES[s.get("say_by", "")] == k:

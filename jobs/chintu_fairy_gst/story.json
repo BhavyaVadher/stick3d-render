@@ -106,7 +106,7 @@
    ],
    "say_by": "mummy",
    "pm": "shock",
-   "pm2": "hold"
+   "pm2": "shock"
   },
   {
    "say": "Chintu, chhod na beta, mat poochh!",
@@ -130,8 +130,8 @@
     "m"
    ],
    "say_by": "mummy",
-   "pm": "point",
-   "pm2": "hold",
+   "pm": "angry",
+   "pm2": "point",
    "pc": "angry",
    "pc2": "shock",
    "texts": [
