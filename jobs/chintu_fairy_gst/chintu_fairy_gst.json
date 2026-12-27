@@ -1,0 +1,212 @@
+{
+ "title": "Chintu Ko Tooth Fairy Ka GST Kat Gaya 😂 | Pappu Ki Duniya",
+ "slug": "chintu_fairy_gst",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/chintu_fairy_gst.py",
+ "premise": "Chintu is furious the tooth fairy left only 10 rupees instead of his 500 + GST note; he demands the fairy's manager, and Mummy reveals she is the manager and deducted a 'service charge' for cleaning his teeth; Chintu plans to sell the next tooth in the market.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Fairy ne sirf das rupaye diye?!",
+   "speak": "फेयरी ने सिर्फ़ दस रुपये दिए?!",
+   "voice": "hf_beta",
+   "shot": "cu_c",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "angry",
+   "pc2": "angry",
+   "texts": [
+    {
+     "text": "TOOTH FAIRY",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Arre... fairy ka budget tight hai, beta!",
+   "speak": "अरे... फेयरी का बजट टाइट है, बेटा!",
+   "voice": "hm_omega",
+   "shot": "two_a",
+   "show": [
+    "c",
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "scared",
+   "pa2": "hold",
+   "pc": "angry",
+   "pc2": "angry"
+  },
+  {
+   "say": "Maine likha tha: paanch sau, GST alag!",
+   "speak": "मैंने लिखा था: पाँच सौ, जीएसटी अलग!",
+   "voice": "hf_beta",
+   "shot": "cu_c2",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "point",
+   "pc2": "angry",
+   "texts": [
+    {
+     "text": "500 + GST",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "GST? Tu aath saal ka hai na?!",
+   "speak": "जीएसटी? तू आठ साल का है ना?!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "shock"
+  },
+  {
+   "say": "Mummy! Fairy ke manager se baat karni hai!",
+   "speak": "मम्मी! फेयरी के मैनेजर से बात करनी है!",
+   "voice": "hf_beta",
+   "shot": "cu_c",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "point",
+   "pc2": "angry"
+  },
+  {
+   "say": "Manager? Kaun sa manager?",
+   "speak": "मैनेजर? कौन सा मैनेजर?",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "shock",
+   "pm2": "think"
+  },
+  {
+   "say": "Chintu, chhod na beta, mat poochh!",
+   "speak": "चिंटू, छोड़ ना बेटा, मत पूछ!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "scared",
+   "pa2": "scared"
+  },
+  {
+   "say": "Manager main hoon, beta. Complaint reject!",
+   "speak": "मैनेजर मैं हूँ, बेटा। शिकायत रद्द!",
+   "voice": "hf_alpha",
+   "shot": "two_m",
+   "show": [
+    "c",
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "point",
+   "pm2": "hold",
+   "pc": "angry",
+   "pc2": "shock",
+   "texts": [
+    {
+     "text": "COMPLAINT REJECT",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Aap?! Mera daant ka paisa aapne rakha?!",
+   "speak": "आप?! मेरे दाँत का पैसा आपने रखा?!",
+   "voice": "hf_beta",
+   "shot": "cu_c2",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "shock",
+   "pc2": "shock"
+  },
+  {
+   "say": "Haan! Daant saaf karne ka service charge!",
+   "speak": "हाँ! दाँत साफ़ करने का सर्विस चार्ज!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "cheer",
+   "pm2": "cheer",
+   "texts": [
+    {
+     "text": "SERVICE CHARGE",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Theek hai... agla daant main market mein bechunga!",
+   "speak": "ठीक है... अगला दाँत मैं मार्केट में बेचूँगा!",
+   "voice": "hf_beta",
+   "shot": "cu_c",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "think",
+   "pc2": "cheer"
+  },
+  {
+   "say": "Tag karo us dost ko jo GST alag maangta hai!",
+   "speak": "टैग करो उस दोस्त को जो जीएसटी अलग माँगता है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "cheer",
+   "pm2": "cheer",
+   "texts": [
+    {
+     "text": "TAG KARO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
