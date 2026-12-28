@@ -1,0 +1,2 @@
+SPOT DONE the red comb on a hen
+SPOT OK [{"area": 719, "box": [194, 573, 273, 626]}]
