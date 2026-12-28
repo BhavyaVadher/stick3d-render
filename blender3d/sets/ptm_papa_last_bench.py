@@ -26,7 +26,7 @@ h2 = empty("h2", (0, -0.12, 0), clk); cube((0.06, 0.05, 0.6), (0, 0, 0.3), col((
 cube((2.2, 0.1, 2.8), (-9.0, 3.8, 4.2), col((0.7, 0.85, 0.98), 0.2, emit=0.4), room)
 cube((2.2, 0.1, 2.8), (9.2, 3.8, 4.4), col((0.9, 0.55, 0.3), 0.8), room); cube((1.7, 0.12, 2.3), (9.2, 3.75, 4.4), col((0.95, 0.85, 0.55), 0.8), room)
 # teacher's desk (in front of the teacher) with a register and a pen stand
-desk = empty("desk", (-5.4, -1.6, 0), room)
+desk = empty("desk", (-5.4, 1.9, 0), room)
 cube((3.4, 1.4, 0.2), (0, 0, 1.55), col((0.5, 0.33, 0.2), 0.6), desk)
 for dx in (-1.5, 1.5): cube((0.2, 1.2, 1.5), (dx, 0, 0.75), col((0.45, 0.3, 0.18), 0.7), desk)
 cube((0.9, 0.7, 0.12), (-0.7, 0, 1.7), col((0.7, 0.2, 0.2), 0.7), desk)
@@ -43,16 +43,16 @@ XT, XA, XM, XP = -5.4, -1.8, 1.8, 5.4
 def cu(x, tz, d0, d1, side=0.0, k=1.0):
     d0, d1 = d0 * k, d1 * k
     return ((x + side, -d0, tz + 0.1), (x, 0, tz), (x + side, -d1, tz + 0.1), (x, 0, tz))
-FZ = 1.55
+FZ = 1.75
 def make_shots(k):
     return {
-    "cu_t": cu(XT, FZ, 5.0, 4.6, 0, k), "cu_t2": cu(XT, FZ, 4.6, 5.0, 0.2, k),
-    "cu_a": cu(XA, FZ, 5.0, 4.6, 0, k), "cu_a2": cu(XA, FZ, 4.6, 5.0, -0.2, k),
-    "cu_m": cu(XM, FZ, 5.0, 4.6, 0, k),
-    "cu_p": cu(XP, FZ, 5.0, 4.6, 0, k), "cu_p2": cu(XP, FZ, 4.6, 5.0, 0.2, k),
-    "two_ta": ((XT + 1.8, -9.5, 3.0), (XT + 1.8, 0, 2.0), (XT + 1.8, -8.6, 2.9), (XT + 1.8, 0, 2.0)),
-    "two_am": ((0.0, -9.5, 3.0), (0.0, 0, 2.0), (0.0, -8.6, 2.9), (0.0, 0, 2.0)),
-    "two_mp": ((XM + 1.8, -9.5, 3.0), (XM + 1.8, 0, 2.0), (XM + 1.8, -8.6, 2.9), (XM + 1.8, 0, 2.0)),
+    "cu_t": cu(XT, FZ, 3.9, 3.5, 0, k), "cu_t2": cu(XT, FZ, 3.5, 3.9, 0.2, k),
+    "cu_a": cu(XA, FZ, 3.9, 3.5, 0, k), "cu_a2": cu(XA, FZ, 3.5, 3.9, -0.2, k),
+    "cu_m": cu(XM, FZ, 3.9, 3.5, 0, k),
+    "cu_p": cu(XP, FZ, 3.9, 3.5, 0, k), "cu_p2": cu(XP, FZ, 3.5, 3.9, 0.2, k),
+    "two_ta": ((XT + 1.8, -7.4, 2.9), (XT + 1.8, 0, 2.0), (XT + 1.8, -6.8, 2.8), (XT + 1.8, 0, 2.0)),
+    "two_am": ((0.0, -7.4, 2.9), (0.0, 0, 2.0), (0.0, -6.8, 2.8), (0.0, 0, 2.0)),
+    "two_mp": ((XM + 1.8, -7.4, 2.9), (XM + 1.8, 0, 2.0), (XM + 1.8, -6.8, 2.8), (XM + 1.8, 0, 2.0)),
 }
 WIDEPOSE = ("shock", "cheer", "scared", "think", "point", "no")
 WIDE = ("two_ta", "two_am", "two_mp")
@@ -60,7 +60,7 @@ WHO = {"t": (teacher, "pt", XT), "a": (papa, "pa", XA), "m": (mummy, "pm", XM), 
 NAMES = {"teacher": "t", "mummy": "m", "papa": "a", "pappu": "p", "": ""}
 for i, s in each_scene():
     _pz = [s.get(q) for q in ('pt', 'pt2', 'pm', 'pm2', 'pp', 'pp2', 'pa', 'pa2')]
-    shot(s["shot"], make_shots(1.3 if any(q in WIDEPOSE for q in _pz) else 1.12))
+    shot(s["shot"], make_shots(1.3 if any(q in WIDEPOSE for q in _pz) else 1.0))
     cam.data.lens = 24 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for k, (d, pk, x) in WHO.items():
