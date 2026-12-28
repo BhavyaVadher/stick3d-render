@@ -19,7 +19,7 @@ cube((8.0, 0.12, 3.6), (0, 3.7, 4.6), col((0.12, 0.3, 0.22), 0.9), room)
 text("PTM", (0, 3.6, 4.7), 1.3, col((0.95, 0.95, 0.9), 0.7), room)
 text("Padhai Karo!", (0, 3.6, 3.6), 0.6, col((0.95, 0.9, 0.5), 0.7), room)
 # wall clock + window behind the teacher, poster behind Pappu
-clk = empty("clock", (-5.4, 3.7, 6.6), room)
+clk = empty("clock", (-8.6, 3.7, 6.2), room)
 cyl(0.8, 0.12, (0, 0, 0), col((0.95, 0.95, 0.92), 0.4), clk, rot=(R(90), 0, 0), v=32)
 h1 = empty("h1", (0, -0.1, 0), clk); h1.rotation_euler = (0, R(60), 0); cube((0.08, 0.05, 0.4), (0, 0, 0.2), col((0.1, 0.1, 0.1), 0.5), h1)
 h2 = empty("h2", (0, -0.12, 0), clk); cube((0.06, 0.05, 0.6), (0, 0, 0.3), col((0.1, 0.1, 0.1), 0.5), h2)
@@ -54,7 +54,7 @@ def make_shots(k):
     "two_am": ((0.0, -8.4, 3.0), (0.0, 0, 2.0), (0.0, -7.7, 2.9), (0.0, 0, 2.0)),
     "two_mp": ((XM + 1.8, -8.4, 3.0), (XM + 1.8, 0, 2.0), (XM + 1.8, -7.7, 2.9), (XM + 1.8, 0, 2.0)),
 }
-WIDEPOSE = ("shock", "cheer", "scared", "think", "point", "no")
+WIDEPOSE = ("shock", "cheer", "scared", "think", "point", "no", "sad")
 WIDE = ("two_ta", "two_am", "two_mp")
 WHO = {"t": (teacher, "pt", XT), "a": (papa, "pa", XA), "m": (mummy, "pm", XM), "p": (pappu, "pp", XP)}
 NAMES = {"teacher": "t", "mummy": "m", "papa": "a", "pappu": "p", "": ""}
