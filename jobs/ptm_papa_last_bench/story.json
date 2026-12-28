@@ -1,0 +1,231 @@
+{
+ "title": "Papa Ki PTM Mein Pol Khul Gayi! Teacher Ne Pakad Liya 😂 | Pappu Ki Duniya",
+ "slug": "ptm_papa_last_bench",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/ptm_papa_last_bench.py",
+ "premise": "At PTM the teacher complains Pappu sleeps in class; Papa proudly says it runs in the family; the teacher turns out to be Papa's own old teacher and reveals he slept (and snored) on the last bench too.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Aapka beta class mein roz so jaata hai!",
+   "speak": "आपका बेटा क्लास में रोज़ सो जाता है!",
+   "voice": "hf_beta",
+   "shot": "cu_t",
+   "show": [
+    "t"
+   ],
+   "say_by": "teacher",
+   "pt": "angry",
+   "pt2": "point",
+   "texts": [
+    {
+     "text": "PTM: PAPPU SOTA HAI",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Kya?! Pappu, ye sach hai?!",
+   "speak": "क्या?! पप्पू, ये सच है?!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "shock",
+   "pm2": "angry"
+  },
+  {
+   "say": "Mummy... woh... aankh lag jaati hai!",
+   "speak": "मम्मी... वो... आँख लग जाती है!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "scared",
+   "pp2": "sad"
+  },
+  {
+   "say": "Arre wah! Bilkul mere jaisa!",
+   "speak": "अरे वाह! बिल्कुल मेरे जैसा!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "cheer",
+   "pa2": "cheer",
+   "texts": [
+    {
+     "text": "PAPA KO GARV!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Aapko garv ho raha hai?!",
+   "speak": "आपको गर्व हो रहा है?!",
+   "voice": "hf_alpha",
+   "shot": "two_am",
+   "show": [
+    "a",
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "angry",
+   "pm2": "point",
+   "pa": "brave",
+   "pa2": "cheer"
+  },
+  {
+   "say": "Meri hi aadat hai! Khaandaani neend!",
+   "speak": "मेरी ही आदत है! खानदानी नींद!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "brave",
+   "pa2": "cheer"
+  },
+  {
+   "say": "Ramesh ji, aap bhi last bench pe sote the!",
+   "speak": "रमेश जी, आप भी आख़िरी बेंच पर सोते थे!",
+   "voice": "hf_beta",
+   "shot": "cu_t2",
+   "show": [
+    "t"
+   ],
+   "say_by": "teacher",
+   "pt": "point",
+   "pt2": "hold",
+   "texts": [
+    {
+     "text": "SABKO YAAD HAI!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Aap... Sunita madam?!",
+   "speak": "आप... सुनीता मैडम?!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "shock",
+   "pa2": "scared",
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Haan! Aur khurrate bhi lete the!",
+   "speak": "हाँ! और खर्राटे भी लेते थे!",
+   "voice": "hf_beta",
+   "shot": "two_ta",
+   "show": [
+    "t",
+    "a"
+   ],
+   "say_by": "teacher",
+   "pt": "hold",
+   "pt2": "point",
+   "pa": "scared",
+   "pa2": "sad"
+  },
+  {
+   "say": "Namaste madam...",
+   "speak": "नमस्ते मैडम...",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "sad",
+   "pa2": "sad",
+   "texts": [
+    {
+     "text": "PAPA PAKDE GAYE!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "sad",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Ab samjhi, Pappu ko neend kahan se aayi!",
+   "speak": "अब समझी, पप्पू को नींद कहाँ से आई!",
+   "voice": "hf_alpha",
+   "shot": "two_mp",
+   "show": [
+    "m",
+    "p"
+   ],
+   "say_by": "mummy",
+   "pm": "point",
+   "pm2": "cheer",
+   "pp": "cheer",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Papa, aap toh mere senior nikle!",
+   "speak": "पापा, आप तो मेरे सीनियर निकले!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "cheer",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Tag karo us dost ko jo class mein sota hai!",
+   "speak": "टैग करो उस दोस्त को जो क्लास में सोता है!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "point",
+   "pp2": "cheer",
+   "texts": [
+    {
+     "text": "TAG KARO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  }
+ ]
+}
