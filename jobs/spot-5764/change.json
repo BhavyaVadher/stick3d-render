@@ -1,7 +1,7 @@
 {
- "label": "a black spot on a cow",
- "kind": "missing",
- "pick": 5,
+ "label": "one sheep's face colour",
+ "kind": "colour",
+ "pick": 7,
  "n_candidates": 18,
  "all": [
   "one bird in the sky",
