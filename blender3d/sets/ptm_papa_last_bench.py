@@ -50,9 +50,9 @@ def make_shots(k):
     "cu_a": cu(XA, FZ, 3.9, 3.5, 0, k), "cu_a2": cu(XA, FZ, 3.5, 3.9, -0.2, k),
     "cu_m": cu(XM, FZ, 3.9, 3.5, 0, k),
     "cu_p": cu(XP, FZ, 3.9, 3.5, 0, k), "cu_p2": cu(XP, FZ, 3.5, 3.9, 0.2, k),
-    "two_ta": ((XT + 1.8, -7.4, 2.9), (XT + 1.8, 0, 2.0), (XT + 1.8, -6.8, 2.8), (XT + 1.8, 0, 2.0)),
-    "two_am": ((0.0, -7.4, 2.9), (0.0, 0, 2.0), (0.0, -6.8, 2.8), (0.0, 0, 2.0)),
-    "two_mp": ((XM + 1.8, -7.4, 2.9), (XM + 1.8, 0, 2.0), (XM + 1.8, -6.8, 2.8), (XM + 1.8, 0, 2.0)),
+    "two_ta": ((XT + 1.8, -8.4, 3.0), (XT + 1.8, 0, 2.0), (XT + 1.8, -7.7, 2.9), (XT + 1.8, 0, 2.0)),
+    "two_am": ((0.0, -8.4, 3.0), (0.0, 0, 2.0), (0.0, -7.7, 2.9), (0.0, 0, 2.0)),
+    "two_mp": ((XM + 1.8, -8.4, 3.0), (XM + 1.8, 0, 2.0), (XM + 1.8, -7.7, 2.9), (XM + 1.8, 0, 2.0)),
 }
 WIDEPOSE = ("shock", "cheer", "scared", "think", "point", "no")
 WIDE = ("two_ta", "two_am", "two_mp")
@@ -60,11 +60,14 @@ WHO = {"t": (teacher, "pt", XT), "a": (papa, "pa", XA), "m": (mummy, "pm", XM), 
 NAMES = {"teacher": "t", "mummy": "m", "papa": "a", "pappu": "p", "": ""}
 for i, s in each_scene():
     _pz = [s.get(q) for q in ('pt', 'pt2', 'pm', 'pm2', 'pp', 'pp2', 'pa', 'pa2')]
-    shot(s["shot"], make_shots(1.3 if any(q in WIDEPOSE for q in _pz) else 1.0))
+    shot(s["shot"], make_shots(1.5 if any(q in ('brave','point','shock','scared') for q in _pz) else (1.3 if any(q in WIDEPOSE for q in _pz) else 1.0)))
     cam.data.lens = 24 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for k, (d, pk, x) in WHO.items():
         if k not in show_: hide(d); continue
+        if s["shot"] in WIDE and len(show_) == 2:      # two-shots: pair stands closer so both fit
+            _pair = [q for q in ("t", "a", "m", "p") if q in show_]; _c = (WHO[_pair[0]][2] + WHO[_pair[1]][2]) / 2
+            x = _c - 1.4 if k == _pair[0] else _c + 1.4
         put_person(d, (x, 0.0), "-y", s.get(pk, "stand"))
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
         if NAMES[s.get("say_by", "")] == k:
