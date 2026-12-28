@@ -1,2 +1,2 @@
-SPOT DONE the red comb on a hen
-SPOT OK [{"area": 719, "box": [194, 573, 273, 626]}]
+SPOT DONE a black spot on a cow
+SPOT FAIL [] | 0 regions (need exactly 1)
