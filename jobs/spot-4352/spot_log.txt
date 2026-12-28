@@ -1,2 +1,2 @@
-SPOT DONE the exhaust pipe on the tractor
-SPOT OK [{"area": 2268, "box": [613, 425, 749, 559]}]
+SPOT DONE the bell on a cow
+SPOT OK [{"area": 165, "box": [561, 434, 577, 451]}]
