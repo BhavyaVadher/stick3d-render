@@ -7,10 +7,10 @@ s02_80 pappu        ok
 s03_25 papa         ok
 s03_80 papa         ok
 s04_25 mummy        ok
-s04_25 papa         ok
+s04_25 papa         BAD cut by side edge (x -0.00-0.42)
 s04_80 mummy        ok
 s04_80 papa         ok
-s05_25 papa         ok
+s05_25 papa         BAD cut by side edge (x -0.05-1.04)
 s05_80 papa         ok
 s06_25 teacher      ok
 s06_80 teacher      ok
@@ -22,12 +22,12 @@ s08_80 teacher      ok
 s08_80 papa         ok
 s09_25 papa         ok
 s09_80 papa         ok
-s10_25 mummy        ok
+s10_25 mummy        BAD cut by side edge (x -0.00-0.38)
 s10_25 pappu        ok
 s10_80 mummy        ok
 s10_80 pappu        ok
 s11_25 pappu        ok
 s11_80 pappu        ok
-s12_25 pappu        ok
+s12_25 pappu        BAD cut by side edge (x -0.02-0.99)
 s12_80 pappu        ok
-FRAMING: OK
+FRAMING: 4 BAD
