@@ -1,7 +1,7 @@
 {
- "label": "a window light is off",
+ "label": "one light bulb colour",
  "kind": "colour",
- "pick": 1,
+ "pick": 3,
  "n_candidates": 15,
  "all": [
   "the smoke from a chimney",
