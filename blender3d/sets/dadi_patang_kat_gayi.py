@@ -36,6 +36,14 @@ def line(p0, p1, rgb=(0.95, 0.95, 0.9)):
     p0, p1 = Vector(p0), Vector(p1); d = p1 - p0
     o = cyl(0.012, d.length, tuple((p0 + p1) / 2), col(rgb, 0.4), v=6); o.rotation_euler = d.to_track_quat('Z', 'Y').to_euler(); return o
 
+# close-ups: narrower arm spread so head+shoulders fit the 9:16 frame (arms up/forward instead of wide out)
+def _nv(v, left):
+    y = v[1]
+    if left: y = 172 if y >= 100 else min(y, 14)
+    else: y = -172 if y <= -100 else max(y, -14)
+    return (v[0], y, v[2])
+for _n in list(POSES):
+    _l, _r, _nk, _m, _lf, _t = POSES[_n]; POSES["n_" + _n] = (_nv(_l, True), _nv(_r, False), _nk, _m, _lf, _t)
 XA, XP, XD = -3.6, 0.0, 3.6
 kites = [kite("kite_a", (0.85, 0.15, 0.15), (-3.3, 6.0, 7.6), (0.95, 0.8, 0.2)), kite("kite_p", (0.15, 0.65, 0.3), (-0.4, 6.0, 8.2), (0.95, 0.5, 0.1))]
 strings = [line((-3.2, -0.2, 2.2), (-3.3, 6.0, 7.0)), line((-0.4, -0.2, 2.2), (-0.4, 6.0, 7.6))]
@@ -61,9 +69,11 @@ WHO = {"a": (papa, "pa", XA), "p": (pappu, "pp", XP), "d": (dadi, "pd", XD)}
 NAMES = {"papa": "a", "pappu": "p", "dadi": "d", "": ""}
 for i, s in each_scene():
     _pz = [s.get(q) for q in ('pa', 'pa2', 'pp', 'pp2', 'pd', 'pd2')]
-    shot(s["shot"], make_shots(1.3 if any(q in ('brave', 'point', 'shock', 'scared') for q in _pz) else (1.15 if any(q in WIDEPOSE for q in _pz) else 1.0)))
+    shot(s["shot"], make_shots(1.0))
     cam.data.lens = 24 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
+    _wide = s["shot"] in WIDE
+    s = {k_: ((v_ if _wide or not isinstance(v_, str) or k_ not in ("pa", "pa2", "pp", "pp2", "pd", "pd2") else "n_" + v_)) for k_, v_ in s.items()}
     kv = s["shot"] == "two_ap"
     for o in kites + strings: showg(o, S.f0, kv); showg(o, S.f1, kv)
     for k, (d, pk, x) in WHO.items():
