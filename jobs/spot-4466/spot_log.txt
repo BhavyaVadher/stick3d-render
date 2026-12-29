@@ -1,0 +1,2 @@
+SPOT DONE one star in the sky
+SPOT OK [{"area": 182, "box": [213, 183, 229, 199]}]
