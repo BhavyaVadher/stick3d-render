@@ -1,0 +1,199 @@
+{
+ "title": "Dadi Ne Papa Aur Pappu Ki Patang Kaat Di 😂 | Pappu Ki Duniya",
+ "slug": "dadi_patang_kat_gayi",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/dadi_patang_kat_gayi.py",
+ "premise": "On the roof Papa and Pappu boast who is the better patang-baaz and clash their kites; both strings get cut at once by Dadi, who says she has been cutting Papa's kite since his childhood, then calls everyone for tilgul.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Aaj main tujhe haraunga, Pappu!",
+   "speak": "आज मैं तुझे हराऊँगा, पप्पू!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "angry",
+   "pa2": "brave",
+   "texts": [
+    {
+     "text": "PATANG WAR!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Papa, aapki patang toh zameen par aayegi!",
+   "speak": "पापा, आपकी पतंग तो ज़मीन पर आएगी!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "cheer",
+   "pp2": "point"
+  },
+  {
+   "say": "Chalo! Ek, do, teen... pech laga!",
+   "speak": "चलो! एक, दो, तीन... पेच लगा!",
+   "voice": "hm_psi",
+   "shot": "two_ap",
+   "show": [
+    "a",
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "cheer",
+   "pp2": "point",
+   "pa": "brave",
+   "pa2": "angry",
+   "sfx": "whoosh",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Papa! Meri patang kat gayi!",
+   "speak": "पापा! मेरी पतंग कट गई!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "sad",
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Meri bhi?! Kisne kaata?!",
+   "speak": "मेरी भी?! किसने काटा?!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "shock",
+   "pa2": "angry"
+  },
+  {
+   "say": "Kaai po che!",
+   "speak": "काई पो छे!",
+   "voice": "hf_beta",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "say_by": "dadi",
+   "pd": "cheer",
+   "pd2": "cheer",
+   "texts": [
+    {
+     "text": "DADI KA MANJHA!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Dadi?! Aap chhat par kab aayi?!",
+   "speak": "दादी?! आप छत पर कब आईं?!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "shock"
+  },
+  {
+   "say": "Tere Papa ki patang bachpan se kaatti hoon!",
+   "speak": "तेरे पापा की पतंग बचपन से काटती हूँ!",
+   "voice": "hf_beta",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "say_by": "dadi",
+   "pd": "point",
+   "pd2": "cheer",
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Maa... aaj bhi aapne kaat di?!",
+   "speak": "माँ... आज भी आपने काट दी?!",
+   "voice": "hm_omega",
+   "shot": "two_ad",
+   "show": [
+    "a",
+    "d"
+   ],
+   "say_by": "papa",
+   "pa": "sad",
+   "pa2": "sad",
+   "pd": "cheer",
+   "pd2": "hold",
+   "texts": [
+    {
+     "text": "40 SAAL BAAD BHI!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "sad",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Chalo, ab tilgul khilati hoon!",
+   "speak": "चलो, अब तिलगुल खिलाती हूँ!",
+   "voice": "hf_beta",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "say_by": "dadi",
+   "pd": "hold",
+   "pd2": "cheer"
+  },
+  {
+   "say": "Tag karo us dost ko jo patang kaat deta hai!",
+   "speak": "टैग करो उस दोस्त को जो पतंग काट देता है!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "point",
+   "pp2": "cheer",
+   "texts": [
+    {
+     "text": "TAG KARO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  }
+ ]
+}
