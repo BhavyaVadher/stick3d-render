@@ -24,7 +24,6 @@ for i, (bx, by, bw, bh, bc) in enumerate((
         for wz in (bh * 0.45, bh * 0.75):
             cube((1.0, 0.1, 1.3), (bx + wx, by - 2.55, wz - 7 + 7), col((0.25, 0.3, 0.4), 0.3), roof)
 # spool of manjha next to Dadi's feet
-cyl(0.3, 0.5, (1.9, -1.0, 0.25), col((0.85, 0.2, 0.25), 0.6), roof, v=16)
 
 def kite(name, body, pos, tailc):
     r = empty(name, pos); cube((1.3, 0.03, 1.3), (0, 0, 0), col(body, 0.6), r, rot=(0, R(45), 0))
@@ -45,8 +44,8 @@ def _nv(v, left):
 for _n in list(POSES):
     _l, _r, _nk, _m, _lf, _t = POSES[_n]; POSES["n_" + _n] = (_nv(_l, True), _nv(_r, False), _nk, _m, _lf, _t)
 XA, XP, XD = -3.6, 0.0, 3.6
-kites = [kite("kite_a", (0.85, 0.15, 0.15), (-3.3, 6.0, 7.6), (0.95, 0.8, 0.2)), kite("kite_p", (0.15, 0.65, 0.3), (-0.4, 6.0, 8.2), (0.95, 0.5, 0.1))]
-strings = [line((-3.2, -0.2, 2.2), (-3.3, 6.0, 7.0)), line((-0.4, -0.2, 2.2), (-0.4, 6.0, 7.6))]
+kites = [kite("kite_a", (0.85, 0.15, 0.15), (-2.6, 6.0, 7.4), (0.95, 0.8, 0.2)), kite("kite_p", (0.15, 0.65, 0.3), (-1.7, 6.0, 7.9), (0.95, 0.5, 0.1))]
+strings = [line((-3.2, -0.2, 2.2), (-2.6, 6.0, 6.8)), line((-0.4, -0.2, 2.2), (-1.7, 6.0, 7.3))]
 
 papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), hair=(0.1, 0.08, 0.06), moustache=True)
 pappu = person("pappu", col((0.2, 0.45, 0.85), 0.8), col((0.15, 0.15, 0.2), 0.8), hair=(0.1, 0.07, 0.05))
@@ -83,9 +82,10 @@ for i, s in each_scene():
         put_person(d, (x, 0.0), "-y", s.get(pk, "stand"))
         if s.get(pk + "2"): pose_at(d, S.at(0.38), s.get(pk, "stand")); pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
         if NAMES[s.get("say_by", "")] == k:
+            _happy = POSES[s.get(pk + "2", s.get(pk, "stand"))][3] == "smile"
             nvoice = int(tim["voice_lens"][i] * FPS)
             for n, f in enumerate(range(S.f0, S.f0 + max(2, min(nvoice, S.n)), 3)):
-                for mk, o in d["mouth"].items(): show(o, f, mk == ("o" if n % 2 == 0 else "flat"))
+                for mk, o in d["mouth"].items(): show(o, f, mk == ("o" if n % 2 == 0 else ("smile" if _happy else "flat")))
             endm = POSES[s.get(pk + "2", s.get(pk, "stand"))][3]
             for mk, o in d["mouth"].items(): show(o, min(S.f1, S.f0 + nvoice), mk == endm)
 finish(linear=("papa", "pappu", "dadi"))

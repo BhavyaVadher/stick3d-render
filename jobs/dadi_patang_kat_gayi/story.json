@@ -101,10 +101,10 @@
    ],
    "say_by": "dadi",
    "pd": "cheer",
-   "pd2": "cheer",
+   "pd2": "brave",
    "texts": [
     {
-     "text": "DADI KA MANJHA!",
+     "text": "DADI AA GAYI!",
      "y": 0.12,
      "at": 0.0
     }
@@ -134,7 +134,7 @@
    ],
    "say_by": "dadi",
    "pd": "point",
-   "pd2": "cheer",
+   "pd2": "hold",
    "sfx": "boing",
    "sfx_at": 0.0
   },
@@ -171,8 +171,8 @@
     "d"
    ],
    "say_by": "dadi",
-   "pd": "cheer",
-   "pd2": "cheer"
+   "pd": "brave",
+   "pd2": "hold"
   },
   {
    "say": "Tag karo us dost ko jo patang kaat deta hai!",
@@ -184,7 +184,7 @@
    ],
    "say_by": "pappu",
    "pp": "point",
-   "pp2": "cheer",
+   "pp2": "brave",
    "texts": [
     {
      "text": "TAG KARO!",
