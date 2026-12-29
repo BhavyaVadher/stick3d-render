@@ -81,7 +81,7 @@ for i, s in each_scene():
         if s["shot"] in WIDE and len(show_) == 2:
             _a, _b, _c = TWO[s["shot"]]; x = _c - 1.4 if k == _a else _c + 1.4
         put_person(d, (x, 0.0), "-y", s.get(pk, "stand"))
-        if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
+        if s.get(pk + "2"): pose_at(d, S.at(0.38), s.get(pk, "stand")); pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
         if NAMES[s.get("say_by", "")] == k:
             nvoice = int(tim["voice_lens"][i] * FPS)
             for n, f in enumerate(range(S.f0, S.f0 + max(2, min(nvoice, S.n)), 3)):
