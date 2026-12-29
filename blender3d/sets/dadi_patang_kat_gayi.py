@@ -39,8 +39,8 @@ def line(p0, p1, rgb=(0.95, 0.95, 0.9)):
 # close-ups: narrower arm spread so head+shoulders fit the 9:16 frame (arms up/forward instead of wide out)
 def _nv(v, left):
     y = v[1]
-    if left: y = 172 if y >= 100 else min(y, 14)
-    else: y = -172 if y <= -100 else max(y, -14)
+    if left: y = 172 if y >= 100 else min(y, 6)
+    else: y = -172 if y <= -100 else max(y, -6)
     return (v[0], y, v[2])
 for _n in list(POSES):
     _l, _r, _nk, _m, _lf, _t = POSES[_n]; POSES["n_" + _n] = (_nv(_l, True), _nv(_r, False), _nk, _m, _lf, _t)
@@ -58,9 +58,9 @@ def cu(x, tz, d0, d1, side=0.0, k=1.0):
 FZ = 1.85
 TWO = {"two_ap": ("a", "p", -1.8), "two_ad": ("a", "d", 1.8)}
 def make_shots(k):
-    s = {"cu_a": cu(XA, FZ, 3.4, 3.0, 0, k), "cu_a2": cu(XA, FZ, 3.0, 3.4, 0.2, k),
-         "cu_p": cu(XP, FZ, 3.4, 3.0, 0, k), "cu_p2": cu(XP, FZ, 3.0, 3.4, 0.2, k),
-         "cu_d": cu(XD, FZ, 3.4, 3.0, 0, k), "cu_d2": cu(XD, FZ, 3.0, 3.4, -0.2, k)}
+    s = {"cu_a": cu(XA, FZ, 3.9, 3.5, 0, k), "cu_a2": cu(XA, FZ, 3.5, 3.9, 0.2, k),
+         "cu_p": cu(XP, FZ, 3.9, 3.5, 0, k), "cu_p2": cu(XP, FZ, 3.5, 3.9, 0.2, k),
+         "cu_d": cu(XD, FZ, 3.9, 3.5, 0, k), "cu_d2": cu(XD, FZ, 3.5, 3.9, -0.2, k)}
     for nm, (_a, _b, cx) in TWO.items(): s[nm] = ((cx, -8.4, 3.0), (cx, 0, 2.0), (cx, -7.7, 2.9), (cx, 0, 2.0))
     return s
 WIDEPOSE = ("shock", "cheer", "scared", "think", "point", "no", "sad")
