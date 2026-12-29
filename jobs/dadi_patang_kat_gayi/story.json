@@ -45,8 +45,8 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "cheer",
-   "pp2": "point"
+   "pp": "brave",
+   "pp2": "stand"
   },
   {
    "say": "Chalo! Ek, do, teen... pech laga!",
@@ -100,8 +100,8 @@
     "d"
    ],
    "say_by": "dadi",
-   "pd": "cheer",
-   "pd2": "brave",
+   "pd": "brave",
+   "pd2": "stand",
    "texts": [
     {
      "text": "DADI AA GAYI!",
@@ -133,8 +133,8 @@
     "d"
    ],
    "say_by": "dadi",
-   "pd": "point",
-   "pd2": "hold",
+   "pd": "brave",
+   "pd2": "stand",
    "sfx": "boing",
    "sfx_at": 0.0
   },
@@ -171,8 +171,8 @@
     "d"
    ],
    "say_by": "dadi",
-   "pd": "brave",
-   "pd2": "hold"
+   "pd": "stand",
+   "pd2": "brave"
   },
   {
    "say": "Tag karo us dost ko jo patang kaat deta hai!",
@@ -183,8 +183,8 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "point",
-   "pp2": "brave",
+   "pp": "brave",
+   "pp2": "stand",
    "texts": [
     {
      "text": "TAG KARO!",
