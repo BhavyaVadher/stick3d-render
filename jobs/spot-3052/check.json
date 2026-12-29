@@ -1,15 +1,7 @@
 {
- "ok": true,
- "regions": [
-  {
-   "area": 845,
-   "box": [
-    510,
-    631,
-    547,
-    677
-   ]
-  }
- ],
- "why": []
+ "ok": false,
+ "regions": [],
+ "why": [
+  "0 regions (need exactly 1)"
+ ]
 }

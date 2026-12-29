@@ -1,2 +1,2 @@
-SPOT DONE the dog's tail
-SPOT OK [{"area": 845, "box": [510, 631, 547, 677]}]
+SPOT DONE one ornament on a tree
+SPOT FAIL [] | 0 regions (need exactly 1)

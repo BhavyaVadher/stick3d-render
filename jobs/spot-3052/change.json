@@ -1,7 +1,7 @@
 {
- "label": "the dog's tail",
- "kind": "missing",
- "pick": 14,
+ "label": "one ornament on a tree",
+ "kind": "colour",
+ "pick": 4,
  "n_candidates": 15,
  "all": [
   "the smoke from a chimney",
