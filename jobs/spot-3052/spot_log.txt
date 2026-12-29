@@ -1,2 +1,2 @@
-SPOT DONE the dog's collar colour
-SPOT OK [{"area": 448, "box": [624, 654, 647, 682]}]
+SPOT DONE a window light is off
+SPOT OK [{"area": 1916, "box": [414, 384, 460, 427]}]

@@ -1,7 +1,7 @@
 {
- "label": "the dog's collar colour",
+ "label": "a window light is off",
  "kind": "colour",
- "pick": 13,
+ "pick": 1,
  "n_candidates": 15,
  "all": [
   "the smoke from a chimney",
