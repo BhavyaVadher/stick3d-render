@@ -24,7 +24,7 @@ for i, (bx, by, bw, bh, bc) in enumerate((
         for wz in (bh * 0.45, bh * 0.75):
             cube((1.0, 0.1, 1.3), (bx + wx, by - 2.55, wz - 7 + 7), col((0.25, 0.3, 0.4), 0.3), roof)
 # spool of manjha next to Dadi's feet
-cyl(0.3, 0.5, (4.9, -0.7, 0.25), col((0.85, 0.2, 0.25), 0.6), roof, v=16)
+cyl(0.3, 0.5, (1.9, -1.0, 0.25), col((0.85, 0.2, 0.25), 0.6), roof, v=16)
 
 def kite(name, body, pos, tailc):
     r = empty(name, pos); cube((1.3, 0.03, 1.3), (0, 0, 0), col(body, 0.6), r, rot=(0, R(45), 0))
@@ -47,12 +47,12 @@ dadi = person("dadi", col((0.96, 0.96, 0.94), 0.8), col((0.96, 0.96, 0.94), 0.8)
 def cu(x, tz, d0, d1, side=0.0, k=1.0):
     d0, d1 = d0 * k, d1 * k
     return ((x + side, -d0, tz + 0.1), (x, 0, tz), (x + side, -d1, tz + 0.1), (x, 0, tz))
-FZ = 1.75
+FZ = 1.85
 TWO = {"two_ap": ("a", "p", -1.8), "two_ad": ("a", "d", 1.8)}
 def make_shots(k):
-    s = {"cu_a": cu(XA, FZ, 3.9, 3.5, 0, k), "cu_a2": cu(XA, FZ, 3.5, 3.9, 0.2, k),
-         "cu_p": cu(XP, FZ, 3.9, 3.5, 0, k), "cu_p2": cu(XP, FZ, 3.5, 3.9, 0.2, k),
-         "cu_d": cu(XD, FZ, 3.9, 3.5, 0, k), "cu_d2": cu(XD, FZ, 3.5, 3.9, -0.2, k)}
+    s = {"cu_a": cu(XA, FZ, 3.4, 3.0, 0, k), "cu_a2": cu(XA, FZ, 3.0, 3.4, 0.2, k),
+         "cu_p": cu(XP, FZ, 3.4, 3.0, 0, k), "cu_p2": cu(XP, FZ, 3.0, 3.4, 0.2, k),
+         "cu_d": cu(XD, FZ, 3.4, 3.0, 0, k), "cu_d2": cu(XD, FZ, 3.0, 3.4, -0.2, k)}
     for nm, (_a, _b, cx) in TWO.items(): s[nm] = ((cx, -8.4, 3.0), (cx, 0, 2.0), (cx, -7.7, 2.9), (cx, 0, 2.0))
     return s
 WIDEPOSE = ("shock", "cheer", "scared", "think", "point", "no", "sad")
@@ -61,7 +61,7 @@ WHO = {"a": (papa, "pa", XA), "p": (pappu, "pp", XP), "d": (dadi, "pd", XD)}
 NAMES = {"papa": "a", "pappu": "p", "dadi": "d", "": ""}
 for i, s in each_scene():
     _pz = [s.get(q) for q in ('pa', 'pa2', 'pp', 'pp2', 'pd', 'pd2')]
-    shot(s["shot"], make_shots(1.5 if any(q in ('brave', 'point', 'shock', 'scared') for q in _pz) else (1.3 if any(q in WIDEPOSE for q in _pz) else 1.0)))
+    shot(s["shot"], make_shots(1.3 if any(q in ('brave', 'point', 'shock', 'scared') for q in _pz) else (1.15 if any(q in WIDEPOSE for q in _pz) else 1.0)))
     cam.data.lens = 24 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     kv = s["shot"] == "two_ap"
