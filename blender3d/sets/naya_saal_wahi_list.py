@@ -53,7 +53,7 @@ def shot_for(s):
         a, b = s["show"]; c = (X[a] + X[b]) / 2
         return {"two": ((c, -7.4, 3.0), (c, 0, 2.0), (c, -6.9, 2.9), (c, 0, 2.0))}, 24
     who = nm[3]; side = 0.2 if nm.endswith("2") else 0.0
-    d0, d1 = (5.0, 4.6) if not nm.endswith("2") else (4.6, 5.0)
+    d0, d1 = (5.7, 5.3) if not nm.endswith("2") else (5.3, 5.7)
     return {nm: cu(X[who], SC[who], d0, d1, side)}, 40
 
 for i, s in each_scene():
