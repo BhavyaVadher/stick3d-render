@@ -21,6 +21,8 @@ for dx, c_ in ((-3.2, (0.95, 0.75, 0.2)), (3.4, (0.2, 0.55, 0.6))): cube((1.0, 0
 # banner on the wall, clock, window, calendar
 cube((6.6, 0.1, 1.3), (0, 3.7, 6.6), col((0.9, 0.55, 0.15), 0.8), room)
 text("HAPPY NEW YEAR", (0, 3.6, 6.4), 0.6, col((0.98, 0.95, 0.85), 0.7), room)
+for _o in list(room.children):
+    if _o.location.z > 5.5 and abs(_o.location.x) < 4: _o.visible_shadow = False   # banner must not drop a shadow bar into close-ups
 clk = empty("clock", (-12.5, 3.7, 5.6), room)
 cyl(0.9, 0.12, (0, 0, 0), col((0.95, 0.95, 0.92), 0.4), clk, rot=(R(90), 0, 0), v=32)
 h1 = empty("h1", (0, -0.1, 0), clk); h1.rotation_euler = (0, R(60), 0); cube((0.08, 0.05, 0.45), (0, 0, 0.22), col((0.1, 0.1, 0.1), 0.5), h1)
@@ -51,7 +53,7 @@ def shot_for(s):
     nm = s["shot"]
     if nm == "two":
         c = 0.0   # two-shots are always centred on the wall banner
-        return {"two": ((c, -7.4, 3.0), (c, 0, 2.2), (c, -6.9, 2.9), (c, 0, 2.2))}, 24
+        return {"two": ((c, -6.7, 3.0), (c, 0, 2.2), (c, -6.3, 2.9), (c, 0, 2.2))}, 24
     who = nm[3]; side = 0.2 if nm.endswith("2") else 0.0
     d0, d1 = (4.8, 4.5) if not nm.endswith("2") else (4.5, 4.8)
     return {nm: cu(X[who], SC[who], d0, d1, side)}, 40
