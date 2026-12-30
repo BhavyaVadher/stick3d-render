@@ -1,2 +1,2 @@
-SPOT DONE a ball on the floor
-SPOT FAIL [] | 0 regions (need exactly 1)
+SPOT DONE one wheel colour on the toy train
+SPOT FAIL [{"area": 2094, "box": [654, 769, 709, 816]}] | touches the border
