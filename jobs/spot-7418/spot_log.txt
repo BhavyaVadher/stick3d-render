@@ -1,2 +1,2 @@
-SPOT DONE a star outside the window
-SPOT OK [{"area": 329, "box": [286, 182, 308, 204]}]
+SPOT DONE one dot on the blanket
+SPOT OK [{"area": 738, "box": [96, 474, 139, 496]}]
