@@ -19,14 +19,14 @@ cube((12.5, 0.6, 2.2), (0, 3.5, 1.5), col((0.55, 0.22, 0.2), 0.8), room)
 for dx in (-4.8, 4.8): cube((0.9, 1.7, 1.6), (dx, 2.9, 0.85), col((0.5, 0.2, 0.18), 0.8), room)
 for dx, c_ in ((-3.2, (0.95, 0.75, 0.2)), (3.4, (0.2, 0.55, 0.6))): cube((1.0, 0.4, 1.0), (dx, 2.6, 1.7), col(c_, 0.8), room)
 # banner on the wall, clock, window, calendar
-cube((9.0, 0.1, 1.5), (0, 3.7, 6.6), col((0.9, 0.55, 0.15), 0.8), room)
-text("HAPPY NEW YEAR", (0, 3.6, 6.35), 0.8, col((0.98, 0.95, 0.85), 0.7), room)
-clk = empty("clock", (-8.4, 3.7, 5.6), room)
+cube((6.6, 0.1, 1.3), (0, 3.7, 6.6), col((0.9, 0.55, 0.15), 0.8), room)
+text("HAPPY NEW YEAR", (0, 3.6, 6.4), 0.6, col((0.98, 0.95, 0.85), 0.7), room)
+clk = empty("clock", (-12.5, 3.7, 5.6), room)
 cyl(0.9, 0.12, (0, 0, 0), col((0.95, 0.95, 0.92), 0.4), clk, rot=(R(90), 0, 0), v=32)
 h1 = empty("h1", (0, -0.1, 0), clk); h1.rotation_euler = (0, R(60), 0); cube((0.08, 0.05, 0.45), (0, 0, 0.22), col((0.1, 0.1, 0.1), 0.5), h1)
 h2 = empty("h2", (0, -0.12, 0), clk); cube((0.06, 0.05, 0.65), (0, 0, 0.32), col((0.1, 0.1, 0.1), 0.5), h2)
-cube((2.4, 0.1, 3.0), (8.8, 3.8, 5.0), col((0.7, 0.85, 0.98), 0.2, emit=0.4), room)
-cube((3.0, 0.12, 0.2), (8.8, 3.7, 3.4), col((0.45, 0.32, 0.2), 0.8), room)
+cube((2.4, 0.1, 3.0), (13.0, 3.8, 5.0), col((0.7, 0.85, 0.98), 0.2, emit=0.4), room)
+cube((3.0, 0.12, 0.2), (13.0, 3.7, 3.4), col((0.45, 0.32, 0.2), 0.8), room)
 # marigold rangoli on the floor corner + plant
 for k, (rx, ry, rr, c_) in enumerate([(-9.5, 0.5, 1.2, (0.95, 0.5, 0.1)), (-9.5, 0.5, 0.8, (0.9, 0.2, 0.3)), (-9.5, 0.5, 0.4, (0.98, 0.85, 0.2))]):
     cyl(rr, 0.03, (rx, ry, 0.13 + k * 0.01), col(c_, 0.8), room, v=32)
@@ -50,8 +50,8 @@ def cu(x, k, d0, d1, side=0.0):
 def shot_for(s):
     nm = s["shot"]
     if nm == "two":
-        a, b = s["show"]; c = (X[a] + X[b]) / 2
-        return {"two": ((c, -7.4, 3.0), (c, 0, 2.0), (c, -6.9, 2.9), (c, 0, 2.0))}, 24
+        c = 0.0   # two-shots are always centred on the wall banner
+        return {"two": ((c, -7.4, 3.0), (c, 0, 2.2), (c, -6.9, 2.9), (c, 0, 2.2))}, 24
     who = nm[3]; side = 0.2 if nm.endswith("2") else 0.0
     d0, d1 = (4.8, 4.5) if not nm.endswith("2") else (4.5, 4.8)
     return {nm: cu(X[who], SC[who], d0, d1, side)}, 40
@@ -73,7 +73,7 @@ for i, s in each_scene():
         if k not in show_: hide(d); continue
         x = X[k]
         if s["shot"] == "two":
-            a, b = show_; c = (X[a] + X[b]) / 2; x = c - 1.4 if k == a else c + 1.4
+            a, b = show_; x = -1.4 if k == a else 1.4
         put_person(d, (x, 0.0), "-y", s.get(pk, "stand"), scale=SC[k])
         _cu = s["shot"] != "two"; p1 = s.get(pk, "stand"); p2 = s.get(pk + "2")
         pose2(d, S.f0, p1, _cu); pose2(d, S.f1, p2 or p1, _cu)   # pose change is a quick snap at mid-line (no arm sweep through the frame edge)
