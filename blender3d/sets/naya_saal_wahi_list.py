@@ -44,7 +44,7 @@ NAMES = {"pappu": "p", "chintu": "c", "mummy": "m", "papa": "a", "": ""}
 FZ = 1.75
 
 def cu(x, k, d0, d1, side=0.0):
-    tz = FZ * k; d0, d1 = d0 * k, d1 * k
+    tz = (FZ + 0.4) * k; d0, d1 = d0 * k, d1 * k
     return ((x + side, -d0, tz + 0.1), (x, 0, tz), (x + side, -d1, tz + 0.1), (x, 0, tz))
 
 def shot_for(s):
@@ -53,8 +53,16 @@ def shot_for(s):
         a, b = s["show"]; c = (X[a] + X[b]) / 2
         return {"two": ((c, -7.4, 3.0), (c, 0, 2.0), (c, -6.9, 2.9), (c, 0, 2.0))}, 24
     who = nm[3]; side = 0.2 if nm.endswith("2") else 0.0
-    d0, d1 = (5.7, 5.3) if not nm.endswith("2") else (5.3, 5.7)
+    d0, d1 = (4.2, 3.9) if not nm.endswith("2") else (3.9, 4.2)
     return {nm: cu(X[who], SC[who], d0, d1, side)}, 40
+
+def pose2(d, f, name, cu):
+    pose_at(d, f, name)
+    if not cu: return
+    for side in ("L", "R"):          # close-ups: no sideways arms (they would leave the narrow frame); face + raised arms stay
+        e = d["sh"][side]; x_, y_, z_ = e.rotation_euler; yd = math.degrees(y_)
+        if 40 < abs(yd) < 112:
+            e.rotation_euler = (x_, math.copysign(R(40), yd), z_); key(e, f, "rotation_euler")
 
 for i, s in each_scene():
     SH, ln = shot_for(s)
@@ -67,7 +75,9 @@ for i, s in each_scene():
         if s["shot"] == "two":
             a, b = show_; c = (X[a] + X[b]) / 2; x = c - 1.4 if k == a else c + 1.4
         put_person(d, (x, 0.0), "-y", s.get(pk, "stand"), scale=SC[k])
-        if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
+        _cu = s["shot"] != "two"; p1 = s.get(pk, "stand"); p2 = s.get(pk + "2")
+        pose2(d, S.f0, p1, _cu); pose2(d, S.f1, p2 or p1, _cu)
+        if p2: pose2(d, S.at(0.5), p2, _cu); pose2(d, S.f1, p2, _cu)
         if NAMES[s.get("say_by", "")] == k:
             nvoice = int(tim["voice_lens"][i] * FPS)
             for n, f in enumerate(range(S.f0, S.f0 + max(2, min(nvoice, S.n)), 3)):
