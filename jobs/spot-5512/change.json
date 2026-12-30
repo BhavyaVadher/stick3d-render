@@ -1,7 +1,7 @@
 {
- "label": "one flower in a pot",
- "kind": "colour",
- "pick": 13,
+ "label": "a rung on the slide ladder",
+ "kind": "missing",
+ "pick": 4,
  "n_candidates": 21,
  "all": [
   "one bird in the sky",
