@@ -1,0 +1,247 @@
+{
+ "title": "Naye Saal Ka Resolution: Papa Ki List 1998 Ki Nikli 😂 | Pappu Ki Duniya",
+ "slug": "naya_saal_wahi_list",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.28,
+ "pause": 0.18,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/naya_saal_wahi_list.py",
+ "premise": "On 30-31 Dec Pappu proudly reads his New Year resolutions; Mummy shows last year's identical list (2026 whitened to 2027); Papa tries to escape but Mummy has his list too: 'Kal se subah ki sair', 1998 - 'kal' never came.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Is saal main bilkul badal jaunga!",
+   "speak": "इस साल मैं बिल्कुल बदल जाऊँगा!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "cheer",
+   "pp2": "brave",
+   "texts": [
+    {
+     "text": "RESOLUTION 2027",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Wah beta! Resolution kya hai?",
+   "speak": "वाह बेटा! रेज़ोल्यूशन क्या है?",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "cheer",
+   "pa2": "stand"
+  },
+  {
+   "say": "Padhai, jaldi uthna, phone kam!",
+   "speak": "पढ़ाई, जल्दी उठना, फ़ोन कम!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "brave",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Ek minute. Chintu, purani diary lao!",
+   "speak": "एक मिनट। चिंटू, पुरानी डायरी लाओ!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "think",
+   "pm2": "point"
+  },
+  {
+   "say": "Ye lo Mummy, pichle saal wali!",
+   "speak": "ये लो मम्मी, पिछले साल वाली!",
+   "voice": "hf_beta",
+   "shot": "cu_c",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "cheer",
+   "pc2": "wave"
+  },
+  {
+   "say": "Padhai, uthna, phone kam. Bilkul wahi!",
+   "speak": "पढ़ाई, उठना, फ़ोन कम। बिल्कुल वही!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "shock",
+   "pm2": "angry",
+   "texts": [
+    {
+     "text": "SAME LIST!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "thud",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Nahi Mummy! Maine saal badal diya!",
+   "speak": "नहीं मम्मी! मैंने साल बदल दिया!",
+   "voice": "hm_psi",
+   "shot": "two",
+   "show": [
+    "p",
+    "m"
+   ],
+   "say_by": "pappu",
+   "pp": "scared",
+   "pp2": "no",
+   "pm": "angry",
+   "pm2": "angry"
+  },
+  {
+   "say": "Safedi se 2026 ko 2027 kiya?!",
+   "speak": "सफ़ेदी से 2026 को 2027 किया?!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "angry",
+   "pm2": "point",
+   "texts": [
+    {
+     "text": "2026 SE 2027?!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Main zara chai peeke aata hoon...",
+   "speak": "मैं ज़रा चाय पीके आता हूँ...",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "scared",
+   "pa2": "no"
+  },
+  {
+   "say": "Papa, aapki list bhi mere paas hai!",
+   "speak": "पापा, आपकी लिस्ट भी मेरे पास है!",
+   "voice": "hf_alpha",
+   "shot": "two",
+   "show": [
+    "m",
+    "a"
+   ],
+   "say_by": "mummy",
+   "pm": "point",
+   "pm2": "point",
+   "pa": "scared",
+   "pa2": "scared"
+  },
+  {
+   "say": "Kal se subah ki sair! Saal 1998!",
+   "speak": "कल से सुबह की सैर! साल 1998!",
+   "voice": "hf_beta",
+   "shot": "cu_c2",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "shock",
+   "pc2": "cheer",
+   "texts": [
+    {
+     "text": "SAAL 1998",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Papa, ye list toh 28 saal purani hai!",
+   "speak": "पापा, ये लिस्ट तो 28 साल पुरानी है!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Isiliye toh... kal abhi tak nahi aaya!",
+   "speak": "इसीलिए तो... कल अभी तक नहीं आया!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "think",
+   "pa2": "cheer",
+   "texts": [
+    {
+     "text": "KAL KAB AAYEGA?",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tag karo us dost ko jo har saal wahi list banata hai!",
+   "speak": "टैग करो उस दोस्त को जो हर साल वही लिस्ट बनाता है!",
+   "voice": "hf_beta",
+   "shot": "cu_c",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "point",
+   "pc2": "cheer",
+   "texts": [
+    {
+     "text": "TAG KARO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  }
+ ]
+}
