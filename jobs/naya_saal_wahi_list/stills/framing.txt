@@ -8,7 +8,7 @@ s03_25 mummy        ok
 s03_80 mummy        ok
 s04_25 chintu       ok
 s04_80 chintu       ok
-s05_25 mummy        BAD cut by side edge (x 0.01-0.99)
+s05_25 mummy        ok
 s05_80 mummy        ok
 s06_25 pappu        ok
 s06_25 mummy        ok
@@ -22,7 +22,7 @@ s09_25 mummy        ok
 s09_25 papa         ok
 s09_80 mummy        ok
 s09_80 papa         ok
-s10_25 chintu       BAD cut by side edge (x 0.01-0.99)
+s10_25 chintu       ok
 s10_80 chintu       ok
 s11_25 pappu        ok
 s11_80 pappu        ok
@@ -30,4 +30,4 @@ s12_25 papa         ok
 s12_80 papa         ok
 s13_25 chintu       ok
 s13_80 chintu       ok
-FRAMING: 2 BAD
+FRAMING: OK
