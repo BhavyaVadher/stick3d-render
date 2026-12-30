@@ -1,7 +1,7 @@
 {
- "label": "a rung on the slide ladder",
- "kind": "missing",
- "pick": 4,
+ "label": "one ice-cream scoop colour",
+ "kind": "colour",
+ "pick": 9,
  "n_candidates": 21,
  "all": [
   "one bird in the sky",

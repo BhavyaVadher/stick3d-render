@@ -1,2 +1,2 @@
-SPOT DONE a rung on the slide ladder
-SPOT OK [{"area": 987, "box": [673, 404, 771, 466]}]
+SPOT DONE one ice-cream scoop colour
+SPOT OK [{"area": 536, "box": [732, 442, 760, 467]}]
