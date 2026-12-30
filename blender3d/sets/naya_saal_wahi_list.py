@@ -53,7 +53,7 @@ def shot_for(s):
         a, b = s["show"]; c = (X[a] + X[b]) / 2
         return {"two": ((c, -7.4, 3.0), (c, 0, 2.0), (c, -6.9, 2.9), (c, 0, 2.0))}, 24
     who = nm[3]; side = 0.2 if nm.endswith("2") else 0.0
-    d0, d1 = (4.6, 4.3) if not nm.endswith("2") else (4.3, 4.6)
+    d0, d1 = (4.8, 4.5) if not nm.endswith("2") else (4.5, 4.8)
     return {nm: cu(X[who], SC[who], d0, d1, side)}, 40
 
 def pose2(d, f, name, cu):
@@ -62,7 +62,7 @@ def pose2(d, f, name, cu):
     for side in ("L", "R"):          # close-ups: no sideways arms (they would leave the narrow frame); face + raised arms stay
         e = d["sh"][side]; x_, y_, z_ = e.rotation_euler; yd = math.degrees(y_)
         if 40 < abs(yd) < 125:
-            e.rotation_euler = (x_, math.copysign(R(40), yd), z_); key(e, f, "rotation_euler")
+            e.rotation_euler = (x_, math.copysign(R(30), yd), z_); key(e, f, "rotation_euler")
 
 for i, s in each_scene():
     SH, ln = shot_for(s)
