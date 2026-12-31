@@ -16,7 +16,7 @@ s06_25 didi         ok
 s06_80 didi         ok
 s07_25 pappu        ok
 s07_80 pappu        ok
-s08_25 papa         ok
+s08_25 papa         BAD cut by side edge (x 0.02-0.99)
 s08_80 papa         ok
 s09_25 didi         ok
 s09_80 didi         ok
@@ -24,4 +24,4 @@ s10_25 papa         ok
 s10_80 papa         ok
 s11_25 pappu        ok
 s11_80 pappu        ok
-FRAMING: OK
+FRAMING: 1 BAD
