@@ -24,7 +24,7 @@ for dx in (-1.2, 1.2): cube((0.2, 0.7, 1.3), (-9.5 + dx, 2.0, 0.65), col((0.45, 
 cnt = empty("counter", (1.8, -1.3, 0), st)
 cube((4.2, 1.2, 1.0), (0, 0, 0.5), col((0.75, 0.5, 0.25), 0.6), cnt)
 cube((4.4, 1.4, 0.15), (0, 0, 1.05), col((0.5, 0.33, 0.2), 0.6), cnt)
-for dx in (-0.45, 0.45): cyl(0.16, 0.3, (dx, 0.1, 1.28), col((0.95, 0.95, 0.9), 0.3), cnt)  # glasses
+for dx in (-0.55, 0.55): cyl(0.11, 0.22, (dx, 0.45, 1.19), col((0.95, 0.95, 0.9), 0.3), cnt)  # glasses
 kt = cyl(0.3, 0.5, (1.9, 0.0, 1.4), col((0.6, 0.62, 0.66), 0.7), cnt)                       # matte kettle at the far end
 sph(0.3, (1.9, 0.0, 1.65), col((0.6, 0.62, 0.66), 0.7), cnt, scale=(1, 1, 0.5)); cube((0.5, 0.08, 0.08), (2.25, 0.0, 1.5), col((0.6, 0.62, 0.66), 0.7), cnt, rot=(0, R(25), 0))
 torus(0.22, 0.03, (1.5, 0.0, 1.55), col((0.15, 0.15, 0.15), 0.8), cnt, rot=(R(90), 0, 0))
@@ -51,7 +51,7 @@ def make_shots(k):
     "cu_p": cu(XP, FZ, 3.1, 2.8, 0, k), "cu_p2": cu(XP, FZ, 2.8, 3.1, 0.2, k),
     "cu_a": cu(XA, FZ, 3.1, 2.8, 0, k), "cu_a2": cu(XA, FZ, 2.8, 3.1, -0.2, k),
     "cu_d": cu(XD, FZ, 3.1, 2.8, 0, k), "cu_d2": cu(XD, FZ, 2.8, 3.1, 0.2, k),
-    "two_pa": ((XP + 1.8, -8.4, 3.0), (XP + 1.8, 0, 2.0), (XP + 1.8, -7.7, 2.9), (XP + 1.8, 0, 2.0)),
+    "two_pa": ((XP + 1.8, -5.6, 2.9), (XP + 1.8, 0, 2.0), (XP + 1.8, -5.1, 2.8), (XP + 1.8, 0, 2.0)),
     "two_ad": ((0.0, -8.4, 3.0), (0.0, 0, 2.0), (0.0, -7.7, 2.9), (0.0, 0, 2.0)),
 }
 WIDEPOSE = ("wave", "shock", "cheer", "scared", "think", "point", "no", "sad")
@@ -62,7 +62,7 @@ WHO = {"p": (pappu, "pp", XP), "a": (papa, "pa", XA), "d": (didi, "pd", XD)}
 NAMES = {"pappu": "p", "papa": "a", "didi": "d", "": ""}
 for i, s in each_scene():
     _pz = [s.get(q) for q in ('pp', 'pp2', 'pa', 'pa2', 'pd', 'pd2')]
-    shot(s["shot"], make_shots(2.05 if any(q in SPREAD for q in _pz) else (1.6 if any(q in MID for q in _pz) else 1.3)))
+    shot(s["shot"], make_shots(2.05 if any(q in SPREAD for q in _pz) else (1.9 if any(q in MID for q in _pz) else 1.3)))
     cam.data.lens = 24 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for k, (d, pk, x) in WHO.items():

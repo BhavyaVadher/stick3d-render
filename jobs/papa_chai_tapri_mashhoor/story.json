@@ -186,7 +186,7 @@
    ],
    "say_by": "papa",
    "pa": "gasp",
-   "pa2": "shock"
+   "pa2": "sad"
   },
   {
    "say": "Tag karo us dost ko jo tuition bunk karta hai!",
@@ -198,7 +198,7 @@
    ],
    "say_by": "pappu",
    "pp": "brag",
-   "pp2": "cheer",
+   "pp2": "yay",
    "texts": [
     {
      "text": "TAG KARO!",
