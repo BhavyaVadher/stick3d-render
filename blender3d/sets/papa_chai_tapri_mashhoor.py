@@ -49,12 +49,13 @@ def make_shots(k):
     "two_ad": ((0.0, -8.4, 3.0), (0.0, 0, 2.0), (0.0, -7.7, 2.9), (0.0, 0, 2.0)),
 }
 WIDEPOSE = ("wave", "shock", "cheer", "scared", "think", "point", "no", "sad")
+SPREAD = ("wave", "cheer", "brave", "no", "scared", "shock", "point", "angry")
 WIDE = ("two_pa", "two_ad")
 WHO = {"p": (pappu, "pp", XP), "a": (papa, "pa", XA), "d": (didi, "pd", XD)}
 NAMES = {"pappu": "p", "papa": "a", "didi": "d", "": ""}
 for i, s in each_scene():
     _pz = [s.get(q) for q in ('pp', 'pp2', 'pa', 'pa2', 'pd', 'pd2')]
-    shot(s["shot"], make_shots(1.5 if any(q in ('brave', 'point', 'shock', 'scared') for q in _pz) else (1.3 if any(q in WIDEPOSE for q in _pz) else 1.0)))
+    shot(s["shot"], make_shots(1.75 if any(q in SPREAD for q in _pz) else 1.0))
     cam.data.lens = 24 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for k, (d, pk, x) in WHO.items():
