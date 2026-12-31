@@ -1,0 +1,2 @@
+SPOT DONE the dog's collar colour
+SPOT OK [{"area": 377, "box": [180, 627, 201, 653]}]
