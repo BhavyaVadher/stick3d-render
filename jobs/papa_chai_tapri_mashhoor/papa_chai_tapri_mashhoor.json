@@ -1,0 +1,201 @@
+{
+ "title": "Papa Ki Chai Tapri Pe Pol Khul Gayi! Pappu Ka Udhaar 😂 | Pappu Ki Duniya",
+ "slug": "papa_chai_tapri_mashhoor",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/papa_chai_tapri_mashhoor.py",
+ "premise": "Papa brags to Pappu that everyone at the chai tapri knows him; the chai didi asks if it is his first time, greets Pappu by name and reveals his 140 rupee udhaar from bunking tuition; after Papa pays, she says he is famous now as 'Pappu ke papa'.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Pappu, yahan sab mujhe jaante hain!",
+   "speak": "पप्पू, यहाँ सब मुझे जानते हैं!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "cheer",
+   "pa2": "brave",
+   "texts": [
+    {
+     "text": "CHAI TAPRI: PAPA KA RAUB",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Sach mein Papa? Toh chai order karo!",
+   "speak": "सच में पापा? तो चाय ऑर्डर करो!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "think",
+   "pp2": "point"
+  },
+  {
+   "say": "Namaste ji! Aap pehli baar aaye ho?",
+   "speak": "नमस्ते जी! आप पहली बार आए हो?",
+   "voice": "hf_alpha",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "say_by": "didi",
+   "pd": "stand",
+   "pd2": "point"
+  },
+  {
+   "say": "Pehli baar?! Main toh... main toh...",
+   "speak": "पहली बार?! मैं तो... मैं तो...",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "shock",
+   "pa2": "scared",
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Arre Pappu bhaiya! Wahi, kam cheeni?",
+   "speak": "अरे पप्पू भैया! वही, कम चीनी?",
+   "voice": "hf_alpha",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "say_by": "didi",
+   "pd": "wave",
+   "pd2": "cheer"
+  },
+  {
+   "say": "Pappu?! Tuition chhod ke chai?!",
+   "speak": "पप्पू?! ट्यूशन छोड़कर चाय?!",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "shock",
+   "pa2": "angry"
+  },
+  {
+   "say": "Roz! Aur 140 rupaye udhaar baaki hai!",
+   "speak": "रोज़! और एक सौ चालीस रुपये उधार बाकी है!",
+   "voice": "hf_alpha",
+   "shot": "cu_d2",
+   "show": [
+    "d"
+   ],
+   "say_by": "didi",
+   "pd": "point",
+   "pd2": "point",
+   "texts": [
+    {
+     "text": "UDHAAR 140",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Papa, aapne hi kaha tha sab jaante hain!",
+   "speak": "पापा, आपने ही कहा था सब जानते हैं!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "cheer",
+   "pp2": "cheer"
+  },
+  {
+   "say": "Theek hai... didi, udhaar main de dunga.",
+   "speak": "ठीक है... दीदी, उधार मैं दे दूँगा।",
+   "voice": "hm_omega",
+   "shot": "cu_a2",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "sad",
+   "pa2": "sad"
+  },
+  {
+   "say": "Waah! Ab aap bhi mashhoor hain: Pappu ke papa!",
+   "speak": "वाह! अब आप भी मशहूर हैं: पप्पू के पापा!",
+   "voice": "hf_alpha",
+   "shot": "cu_d",
+   "show": [
+    "d"
+   ],
+   "say_by": "didi",
+   "pd": "cheer",
+   "pd2": "cheer",
+   "texts": [
+    {
+     "text": "PAPPU KE PAPA!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Pappu ke papa?!",
+   "speak": "पप्पू के पापा?!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "shock",
+   "pa2": "shock"
+  },
+  {
+   "say": "Tag karo us dost ko jo tuition bunk karta hai!",
+   "speak": "टैग करो उस दोस्त को जो ट्यूशन बंक करता है!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "point",
+   "pp2": "cheer",
+   "texts": [
+    {
+     "text": "TAG KARO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  }
+ ]
+}
