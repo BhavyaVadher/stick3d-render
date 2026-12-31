@@ -63,7 +63,7 @@ NAMES = {"pappu": "p", "papa": "a", "didi": "d", "": ""}
 for i, s in each_scene():
     _pz = [s.get(q) for q in ('pp', 'pp2', 'pa', 'pa2', 'pd', 'pd2')]
     shot(s["shot"], make_shots(2.05 if any(q in SPREAD for q in _pz) else (1.9 if any(q in MID for q in _pz) else 1.3)))
-    cam.data.lens = 24 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
+    cam.data.lens = 19 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
     show_ = s.get("show", [])
     for k, (d, pk, x) in WHO.items():
         if k not in show_: hide(d); continue
