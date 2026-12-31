@@ -14,9 +14,10 @@ cube((60, 24, 0.1), (0, -4, 0.05), col((0.55, 0.5, 0.42), 0.8), st)             
 cube((40, 0.3, 20), (0, 4.0, 10), col((0.35, 0.62, 0.62), 0.9), st)                      # teal mid-tone wall
 cube((40, 0.3, 0.35), (0, 3.8, 0.18), col((0.4, 0.32, 0.25), 0.8), st)
 # chai poster behind the didi (fully inside her close-ups)
-cube((1.8, 0.1, 1.3), (1.8, 3.8, 4.6), col((0.9, 0.75, 0.3), 0.8), st)
-text("CHAI", (1.8, 3.7, 4.5), 0.55, col((0.55, 0.15, 0.1), 0.7), st)
-text("10 Rs", (1.8, 3.7, 4.1), 0.3, col((0.55, 0.15, 0.1), 0.7), st)
+poster = empty("poster", (0, 0, 0), st)
+cube((1.8, 0.1, 1.3), (1.8, 3.8, 4.6), col((0.9, 0.75, 0.3), 0.8), poster)
+text("CHAI", (1.8, 3.7, 4.5), 0.55, col((0.55, 0.15, 0.1), 0.7), poster)
+text("10 Rs", (1.8, 3.7, 4.1), 0.3, col((0.55, 0.15, 0.1), 0.7), poster)
 # bench + stools (side props, behind the speakers' sight lines)
 cube((3.0, 0.9, 0.2), (-12.5, 2.0, 1.4), col((0.5, 0.33, 0.2), 0.6), st)
 for dx in (-1.2, 1.2): cube((0.2, 0.7, 1.3), (-12.5 + dx, 2.0, 0.65), col((0.45, 0.3, 0.18), 0.7), st)
@@ -24,7 +25,7 @@ for dx in (-1.2, 1.2): cube((0.2, 0.7, 1.3), (-12.5 + dx, 2.0, 0.65), col((0.45,
 cnt = empty("counter", (1.8, -1.3, 0), st)
 cube((4.2, 1.2, 1.0), (0, 0, 0.5), col((0.75, 0.5, 0.25), 0.6), cnt)
 cube((4.4, 1.4, 0.15), (0, 0, 1.05), col((0.5, 0.33, 0.2), 0.6), cnt)
-for dx in (-0.55, 0.55): cyl(0.11, 0.22, (dx, 0.45, 1.19), col((0.95, 0.95, 0.9), 0.3), cnt)  # glasses
+for dx in (-0.3, 0.3): cyl(0.11, 0.22, (dx, 0.45, 1.19), col((0.95, 0.95, 0.9), 0.3), cnt)  # glasses
 
 didi = person("didi", col((0.9, 0.55, 0.15), 0.8), col((0.9, 0.55, 0.15), 0.8), hair=(0.08, 0.05, 0.04), bun=True, dress=True)
 papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), hair=(0.1, 0.08, 0.06), moustache=True)
@@ -48,7 +49,7 @@ def make_shots(k):
     "cu_p": cu(XP, FZ, 3.1, 2.8, 0, k), "cu_p2": cu(XP, FZ, 2.8, 3.1, 0.2, k),
     "cu_a": cu(XA, FZ, 3.1, 2.8, 0, k), "cu_a2": cu(XA, FZ, 2.8, 3.1, -0.2, k),
     "cu_d": cu(XD, FZ, 3.1, 2.8, 0, k), "cu_d2": cu(XD, FZ, 2.8, 3.1, 0.2, k),
-    "two_pa": ((XP + 1.1, -4.8, 2.8), (XP + 1.8, 0, 2.0), (XP + 1.1, -4.4, 2.7), (XP + 1.8, 0, 2.0)),
+    "two_pa": ((XP + 1.8, -4.3, 2.8), (XP + 1.8, 0, 2.0), (XP + 1.8, -3.9, 2.7), (XP + 1.8, 0, 2.0)),
     "two_ad": ((0.0, -8.4, 3.0), (0.0, 0, 2.0), (0.0, -7.7, 2.9), (0.0, 0, 2.0)),
 }
 WIDEPOSE = ("wave", "shock", "cheer", "scared", "think", "point", "no", "sad")
@@ -61,14 +62,15 @@ for i, s in each_scene():
     _pz = [s.get(q) for q in ('pp', 'pp2', 'pa', 'pa2', 'pd', 'pd2')]
     shot(s["shot"], make_shots(2.05 if any(q in SPREAD for q in _pz) else (1.9 if any(q in MID for q in _pz) else (1.55 if 'angry' in _pz else 1.3))))
     cam.data.lens = 19 if s["shot"] in WIDE else 40; cam.data.keyframe_insert("lens", frame=S.f0); cam.data.keyframe_insert("lens", frame=S.f1)
+    for _q in [poster] + list(poster.children_recursive): show(_q, S.f0, s["shot"] not in WIDE)   # poster hidden in the wide two-shot (edge sliver)
     show_ = s.get("show", [])
     for k, (d, pk, x) in WHO.items():
         if k not in show_: hide(d); continue
         y = -0.1 if k == "d" else 0.0
         if s["shot"] in WIDE and len(show_) == 2:
             _pair = [q for q in ("p", "a", "d") if q in show_]; _c = (WHO[_pair[0]][2] + WHO[_pair[1]][2]) / 2
-            x = _c - 1.4 if k == _pair[0] else _c + 1.4
-        put_person(d, (x, y), "-y", s.get(pk, "stand"), scale=0.92 if k == "p" else 1.0)
+            x = _c - 1.1 if k == _pair[0] else _c + 1.1
+        put_person(d, (x, y), (("+x-y" if k == "p" else "-x-y") if s["shot"] in WIDE else "-y"), s.get(pk, "stand"), scale=0.92 if k == "p" else 1.0)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
         if NAMES[s.get("say_by", "")] == k:
             nvoice = int(tim["voice_lens"][i] * FPS)
