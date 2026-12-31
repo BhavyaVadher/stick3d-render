@@ -1,4 +1,4 @@
-s00_25 papa         BAD cut by side edge (x 0.02-0.98)
+s00_25 papa         ok
 s00_80 papa         ok
 s01_25 pappu        ok
 s01_80 pappu        ok
@@ -6,7 +6,7 @@ s02_25 didi         ok
 s02_80 didi         ok
 s03_25 papa         ok
 s03_80 papa         ok
-s04_25 didi         BAD cut by side edge (x -0.02-0.89)
+s04_25 didi         ok
 s04_80 didi         ok
 s05_25 papa         ok
 s05_80 papa         ok
@@ -14,12 +14,12 @@ s06_25 didi         ok
 s06_80 didi         ok
 s07_25 pappu        ok
 s07_80 pappu        ok
-s08_25 papa         BAD cut by side edge (x -0.01-1.10)
-s08_80 papa         BAD cut by side edge (x 0.03-1.05)
+s08_25 papa         ok
+s08_80 papa         ok
 s09_25 didi         ok
 s09_80 didi         ok
 s10_25 papa         ok
-s10_80 papa         BAD cut by side edge (x 0.01-0.99)
-s11_25 pappu        BAD cut by side edge (x -0.01-0.97)
+s10_80 papa         ok
+s11_25 pappu        ok
 s11_80 pappu        ok
-FRAMING: 6 BAD
+FRAMING: OK
