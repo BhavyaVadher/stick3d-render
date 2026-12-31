@@ -1,2 +1,0 @@
-SPOT DONE a shirt button on one person
-SPOT OK [{"area": 296, "box": [917, 514, 938, 534]}]
