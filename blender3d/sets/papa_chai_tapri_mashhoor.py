@@ -25,11 +25,11 @@ cube((3.0, 0.9, 0.2), (-9.5, 2.0, 1.4), col((0.5, 0.33, 0.2), 0.6), st)
 for dx in (-1.2, 1.2): cube((0.2, 0.7, 1.3), (-9.5 + dx, 2.0, 0.65), col((0.45, 0.3, 0.18), 0.7), st)
 # counter in front of the chai didi
 cnt = empty("counter", (1.8, -1.3, 0), st)
-cube((4.2, 1.2, 1.5), (0, 0, 0.75), col((0.75, 0.5, 0.25), 0.6), cnt)
-cube((4.4, 1.4, 0.15), (0, 0, 1.55), col((0.5, 0.33, 0.2), 0.6), cnt)
-cube((1.0, 0.8, 0.5), (1.2, 0.0, 1.9), col((0.2, 0.2, 0.22), 0.5), cnt)              # stove
-cyl(0.35, 0.6, (1.2, 0.0, 2.35), col((0.7, 0.72, 0.75), 0.3, metal=0.6), cnt)          # kettle
-for dx in (-1.0, -0.4): cyl(0.16, 0.3, (dx, 0.1, 1.78), col((0.95, 0.95, 0.9), 0.3), cnt)  # glasses
+cube((4.2, 1.2, 1.0), (0, 0, 0.5), col((0.75, 0.5, 0.25), 0.6), cnt)
+cube((4.4, 1.4, 0.15), (0, 0, 1.05), col((0.5, 0.33, 0.2), 0.6), cnt)
+cube((1.0, 0.8, 0.5), (1.2, 0.0, 1.4), col((0.2, 0.2, 0.22), 0.5), cnt)              # stove
+cyl(0.35, 0.6, (1.2, 0.0, 1.85), col((0.7, 0.72, 0.75), 0.3, metal=0.6), cnt)          # kettle
+for dx in (-1.0, -0.4): cyl(0.16, 0.3, (dx, 0.1, 1.28), col((0.95, 0.95, 0.9), 0.3), cnt)  # glasses
 
 didi = person("didi", col((0.9, 0.55, 0.15), 0.8), col((0.9, 0.55, 0.15), 0.8), hair=(0.08, 0.05, 0.04), bun=True, dress=True)
 papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), hair=(0.1, 0.08, 0.06), moustache=True)
@@ -39,16 +39,16 @@ XP, XA, XD = -5.4, -1.8, 1.8
 def cu(x, tz, d0, d1, side=0.0, k=1.0, y=0.0):
     d0, d1 = d0 * k, d1 * k
     return ((x + side, y - d0, tz + 0.1), (x, y, tz), (x + side, y - d1, tz + 0.1), (x, y, tz))
-FZ = 1.75
+FZ = 2.1
 def make_shots(k):
     return {
-    "cu_p": cu(XP, FZ, 3.9, 3.5, 0, k), "cu_p2": cu(XP, FZ, 3.5, 3.9, 0.2, k),
-    "cu_a": cu(XA, FZ, 3.9, 3.5, 0, k), "cu_a2": cu(XA, FZ, 3.5, 3.9, -0.2, k),
-    "cu_d": cu(XD, FZ, 3.9, 3.5, 0, k), "cu_d2": cu(XD, FZ, 3.5, 3.9, 0.2, k),
+    "cu_p": cu(XP, FZ, 3.1, 2.8, 0, k), "cu_p2": cu(XP, FZ, 2.8, 3.1, 0.2, k),
+    "cu_a": cu(XA, FZ, 3.1, 2.8, 0, k), "cu_a2": cu(XA, FZ, 2.8, 3.1, -0.2, k),
+    "cu_d": cu(XD, FZ, 3.1, 2.8, 0, k), "cu_d2": cu(XD, FZ, 2.8, 3.1, 0.2, k),
     "two_pa": ((XP + 1.8, -8.4, 3.0), (XP + 1.8, 0, 2.0), (XP + 1.8, -7.7, 2.9), (XP + 1.8, 0, 2.0)),
     "two_ad": ((0.0, -8.4, 3.0), (0.0, 0, 2.0), (0.0, -7.7, 2.9), (0.0, 0, 2.0)),
 }
-WIDEPOSE = ("shock", "cheer", "scared", "think", "point", "no", "sad")
+WIDEPOSE = ("wave", "shock", "cheer", "scared", "think", "point", "no", "sad")
 WIDE = ("two_pa", "two_ad")
 WHO = {"p": (pappu, "pp", XP), "a": (papa, "pa", XA), "d": (didi, "pd", XD)}
 NAMES = {"pappu": "p", "papa": "a", "didi": "d", "": ""}
