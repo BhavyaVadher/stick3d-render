@@ -1,0 +1,2 @@
+SPOT DONE one wall tile colour
+SPOT OK [{"area": 3541, "box": [391, 379, 450, 466]}]
