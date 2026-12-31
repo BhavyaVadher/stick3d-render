@@ -45,7 +45,7 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "think",
+   "pp": "stand",
    "pp2": "brag"
   },
   {
@@ -112,13 +112,6 @@
    "say_by": "didi",
    "pd": "gasp",
    "pd2": "brag",
-   "texts": [
-    {
-     "text": "UDHAAR 140",
-     "y": 0.12,
-     "at": 0.0
-    }
-   ],
    "sfx": "pop",
    "sfx_at": 0.0
   },
@@ -166,13 +159,6 @@
    "say_by": "didi",
    "pd": "yay",
    "pd2": "yay",
-   "texts": [
-    {
-     "text": "PAPPU KE PAPA!",
-     "y": 0.12,
-     "at": 0.0
-    }
-   ],
    "sfx": "boing",
    "sfx_at": 0.0
   },
@@ -186,7 +172,14 @@
    ],
    "say_by": "papa",
    "pa": "gasp",
-   "pa2": "sad"
+   "pa2": "sad",
+   "texts": [
+    {
+     "text": "PAPPU KE PAPA!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
   },
   {
    "say": "Tag karo us dost ko jo tuition bunk karta hai!",
