@@ -28,21 +28,21 @@ papa = person("papa", col((0.95, 0.93, 0.85), 0.8), col((0.3, 0.25, 0.2), 0.8), 
 for _p in (pappu, mummy, papa):
     _p["sh"]["L"].location.x, _p["sh"]["R"].location.x = -0.36, 0.36
 # the katori in Mummy's right hand: steel bowl, halwa with a burnt edge (+ kaju/kishmish after the mohalla tour)
-kat = empty("katori", (0, -0.03, -0.78), mummy["sh"]["R"]); kat.rotation_euler = (R(180 + 35), 0, 0)
+kat = empty("katori", (0, -0.03, -0.78), mummy["sh"]["R"]); kat.rotation_euler = (R(180 + 65), 0, 0)
 cyl(0.24, 0.2, (0, 0, 0), col((0.78, 0.78, 0.82), 0.25, metal=0.6), kat, v=24)
 cyl(0.215, 0.05, (0, 0, 0.09), col((0.93, 0.62, 0.15), 0.6), kat, v=24)
-sph(0.09, (0.12, -0.08, 0.125), col((0.22, 0.1, 0.04), 0.9), kat, scale=(1.3, 1, 0.3), seg=12)         # burnt patch
+sph(0.06, (0.15, 0.04, 0.122), col((0.22, 0.1, 0.04), 0.9), kat, scale=(1.3, 0.8, 0.3), seg=12)         # burnt patch
 tops = []
-for _k, (dx, dy) in enumerate(((-0.1, -0.05), (0.02, 0.1), (-0.05, 0.11), (0.08, -0.1))):
-    tops.append(sph(0.03, (dx, dy, 0.13), col((0.3, 0.05, 0.2) if _k % 2 else (0.95, 0.9, 0.7), 0.6), kat, seg=8))
+for _k, (dx, dy) in enumerate(((-0.13, -0.02), (-0.03, 0.12), (-0.02, -0.12), (0.07, -0.09))):
+    tops.append(sph(0.024, (dx, dy, 0.125), col((0.3, 0.05, 0.2) if _k % 2 else (0.95, 0.9, 0.7), 0.6), kat, seg=8))
 POSES.update({
     "kat":      ((0, 10, 0), (-115, 55, 0), (0, 0, 0), "smile", 0, 0),
-    "katangry": ((-30, 30, 0), (-115, 55, 0), (4, 0, 0), "flat", -0.03, -14),
+    "katangry": ((-30, 30, 0), (-115, 55, 0), (4, 0, 0), "flat", -0.05, -20),
     "katshock": ((-20, 30, 0), (-115, 55, 0), (-6, 0, 0), "o", 0.08, 0),
     "katthink": ((0, 10, 0), (-115, 55, 0), (6, 0, 8), "flat", 0.02, 6),
     "katpoint": ((-95, 10, 0), (-115, 55, 0), (0, 0, 0), "o", 0.04, 0),
-    "katcheer": ((0, 40, 0), (-115, 55, 0), (-8, 0, 0), "o", 0.05, 0),
-    "katbrag":  ((0, 25, 0), (-115, 55, 0), (-5, 0, 0), "smile", 0.03, 0),
+    "katcheer": ((0, 25, 0), (-115, 55, 0), (-6, 0, 0), "smile", 0.07, 0),
+    "katbrag":  ((0, 25, 0), (-115, 55, 0), (-5, 0, 0), "smile", 0.07, 0),
     "brag": ((0, 25, 0), (0, -25, 0), (-5, 0, 0), "smile", 0.03, 0),
     "gasp": ((-15, 22, 0), (-15, -22, 0), (-6, 0, 0), "o", 0.08, 0),
     "yay": ((0, 60, 0), (0, -60, 0), (-8, 0, 0), "o", 0.05, 0),
@@ -54,7 +54,7 @@ FZ = 1.9
 SHOTS = {
     "cu_p": cu(XP, FZ, 5.0, 4.6), "cu_p2": cu(XP, FZ, 4.6, 5.0, 0.0),
     "cu_m": cu(XM + 0.12, FZ, 5.0, 4.6), "cu_m2": cu(XM + 0.12, FZ, 4.6, 5.0, 0.0),
-    "cu_a": cu(XA, FZ, 5.0, 4.6), "three": ((0, -7.6, 3.0), (0, 0, 2.0), (0, -7.1, 2.9), (0, 0, 2.0)),
+    "cu_a": cu(XA, FZ, 5.0, 4.6), "three": ((0, -6.0, 2.8), (0, 0, 2.0), (0, -5.6, 2.7), (0, 0, 2.0)),
 }
 WIDE = ("three",)
 WHO = {"p": (pappu, XP, "pp"), "m": (mummy, XM, "pm"), "a": (papa, XA, "pa")}
@@ -67,13 +67,14 @@ for i, s in each_scene():
     for _t in tops: show(_t, S.f0, i >= 7); show(_t, S.f1, i >= 7)
     for k, (d, x, pk) in WHO.items():
         if k not in show_: hide(d); continue
-        if s["shot"] in WIDE: put_person(d, (x, 0.0), "+x-y" if k == "p" else ("-x-y" if k == "a" else "-y"), s.get(pk, "stand"))
+        if s["shot"] in WIDE: put_person(d, (x * 0.7, 0.0), "+x-y" if k == "p" else ("-x-y" if k == "a" else "-y"), s.get(pk, "stand"))
         else: put_person(d, (x, 0.0), "-y", s.get(pk, "stand"))
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
         if NAMES[s.get("say_by", "")] == k:
+            endm0 = POSES[s.get(pk + '2', s.get(pk, 'stand'))][3]; endm0 = endm0 if endm0 == 'smile' else 'flat'
             nvoice = int(tim["voice_lens"][i] * FPS)
             for n, f in enumerate(range(S.f0, S.f0 + max(2, min(nvoice, S.n)), 3)):
-                for mk, o in d["mouth"].items(): show(o, f, mk == ("o" if n % 2 == 0 else "flat"))
+                for mk, o in d["mouth"].items(): show(o, f, mk == ("o" if n % 2 == 0 else endm0))
             endm = POSES[s.get(pk + "2", s.get(pk, "stand"))][3]
             for mk, o in d["mouth"].items(): show(o, min(S.f1, S.f0 + nvoice), mk == endm)
 finish(linear=("pappu", "mummy", "papa"))

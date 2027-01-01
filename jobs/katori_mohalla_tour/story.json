@@ -80,10 +80,11 @@
     "a"
    ],
    "say_by": "papa",
-   "pa": "shock",
+   "pa": "gasp",
    "pa2": "gasp",
-   "pm": "kat",
-   "pp": "shock"
+   "pm": "katthink",
+   "pp": "gasp",
+   "pm2": "katthink"
   },
   {
    "say": "Haan! Gupta ne Sharma ko diya, wapas mere paas!",
@@ -139,7 +140,7 @@
     "m"
    ],
    "say_by": "mummy",
-   "pm": "katthink",
+   "pm": "katcheer",
    "pm2": "katcheer",
    "sfx": "chime",
    "sfx_at": 0.5
@@ -175,7 +176,7 @@
    ],
    "say_by": "pappu",
    "pp": "brag",
-   "pp2": "yay",
+   "pp2": "brag",
    "texts": [
     {
      "text": "TAG KARO!",
