@@ -1,2 +1,2 @@
-SPOT DONE one crab eye
-SPOT FAIL [{"area": 509, "box": [952, 670, 978, 698]}] | touches the border
+SPOT DONE one sandcastle flag colour
+SPOT OK [{"area": 1028, "box": [207, 435, 245, 463]}]
