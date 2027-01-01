@@ -52,9 +52,9 @@ def cu(x, tz, d0, d1, side=0.0, y=0.0):
     return ((x + side, y - d0, tz + 0.1), (x, y, tz), (x + side, y - d1, tz + 0.1), (x, y, tz))
 FZ = 1.9
 SHOTS = {
-    "cu_p": cu(XP, FZ, 4.4, 4.0), "cu_p2": cu(XP, FZ, 4.0, 4.4, 0.15),
-    "cu_m": cu(XM + 0.25, FZ, 4.4, 4.0), "cu_m2": cu(XM + 0.25, FZ, 4.0, 4.4, 0.1),
-    "cu_a": cu(XA, FZ, 4.4, 4.0), "three": ((0, -7.6, 3.0), (0, 0, 2.0), (0, -7.1, 2.9), (0, 0, 2.0)),
+    "cu_p": cu(XP, FZ, 4.8, 4.4), "cu_p2": cu(XP, FZ, 4.4, 4.8, 0.0),
+    "cu_m": cu(XM + 0.2, FZ, 4.8, 4.4), "cu_m2": cu(XM + 0.2, FZ, 4.4, 4.8, 0.0),
+    "cu_a": cu(XA, FZ, 4.8, 4.4), "three": ((0, -7.6, 3.0), (0, 0, 2.0), (0, -7.1, 2.9), (0, 0, 2.0)),
 }
 WIDE = ("three",)
 WHO = {"p": (pappu, XP, "pp"), "m": (mummy, XM, "pm"), "a": (papa, XA, "pa")}
