@@ -1,0 +1,190 @@
+{
+ "title": "Mummy Ka Halwa Poore Mohalle Ka Chakkar Laga Ke Aaya! 😂 | Pappu Ki Duniya",
+ "slug": "katori_mohalla_tour",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/katori_mohalla_tour.py",
+ "premise": "Pappu brings back Sharma aunty's katori full of halwa; Mummy recognises her own burnt-edge halwa, which she gave Gupta aunty - it toured the whole mohalla and came back with extra kaju-kishmish. She says it will return tomorrow with Verma ji's laddu.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Pappu! Ye halwa kahan se laya?!",
+   "speak": "पप्पू! ये हलवा कहाँ से लाया?!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "katangry",
+   "pm2": "kat",
+   "texts": [
+    {
+     "text": "YE HALWA KISKA?",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Sharma aunty ne diya! Katori khaali nahi lautate!",
+   "speak": "शर्मा आंटी ने दिया! कटोरी खाली नहीं लौटाते!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "point",
+   "pp2": "brag"
+  },
+  {
+   "say": "Ye jala kinara... ye toh mera hi halwa hai!",
+   "speak": "ये जला किनारा... ये तो मेरा ही हलवा है!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "katshock",
+   "pm2": "katshock",
+   "texts": [
+    {
+     "text": "JALA KINARA!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Kya? Tumne toh ye Gupta aunty ko diya tha!",
+   "speak": "क्या? तुमने तो ये गुप्ता आंटी को दिया था!",
+   "voice": "hm_omega",
+   "shot": "three",
+   "show": [
+    "p",
+    "m",
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "shock",
+   "pa2": "gasp",
+   "pm": "kat",
+   "pp": "shock"
+  },
+  {
+   "say": "Haan! Gupta ne Sharma ko diya, wapas mere paas!",
+   "speak": "हाँ! गुप्ता ने शर्मा को दिया, वापस मेरे पास!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "katpoint",
+   "pm2": "kat"
+  },
+  {
+   "say": "Matlab halwa poore mohalle ki sair karke aaya!",
+   "speak": "मतलब हलवा पूरे मोहल्ले की सैर करके आया!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "yay",
+   "texts": [
+    {
+     "text": "HALWA KA TOUR",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Meri morning walk se zyada ghooma!",
+   "speak": "मेरी मॉर्निंग वॉक से ज़्यादा घूमा!",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "brag",
+   "pa2": "yay"
+  },
+  {
+   "say": "Isme kaju kishmish bhi hain... waah, aur swaadisht!",
+   "speak": "इसमें काजू किशमिश भी हैं... वाह, और स्वादिष्ट!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "katthink",
+   "pm2": "katcheer",
+   "sfx": "chime",
+   "sfx_at": 0.5
+  },
+  {
+   "say": "Kal ye phir aayega... Verma ji ke laddu ke saath!",
+   "speak": "कल ये फिर आएगा... वर्मा जी के लड्डू के साथ!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "katbrag",
+   "pm2": "kat",
+   "texts": [
+    {
+     "text": "AGLA NUMBER: VERMA JI",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Tag karo us padosi ko jo katori nahi lautata!",
+   "speak": "टैग करो उस पड़ोसी को जो कटोरी नहीं लौटाता!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "brag",
+   "pp2": "yay",
+   "texts": [
+    {
+     "text": "TAG KARO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  }
+ ]
+}
