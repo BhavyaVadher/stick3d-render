@@ -1,0 +1,2 @@
+SPOT DONE one fridge magnet
+SPOT FAIL [{"area": 326, "box": [0, 273, 15, 300]}] | touches the border
