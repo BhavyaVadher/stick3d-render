@@ -106,8 +106,8 @@
     "p"
    ],
    "say_by": "pappu",
-   "pp": "shock",
-   "pp2": "yay",
+   "pp": "gasp",
+   "pp2": "gasp",
    "texts": [
     {
      "text": "HALWA KA TOUR",
@@ -128,7 +128,7 @@
    ],
    "say_by": "papa",
    "pa": "brag",
-   "pa2": "yay"
+   "pa2": "gasp"
   },
   {
    "say": "Isme kaju kishmish bhi hain... waah, aur swaadisht!",
