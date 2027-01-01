@@ -1,7 +1,7 @@
 {
- "label": "a drawer knob",
- "kind": "missing",
- "pick": 4,
+ "label": "one hanging cup colour",
+ "kind": "colour",
+ "pick": 12,
  "n_candidates": 25,
  "all": [
   "one wall tile colour",
