@@ -1,2 +1,2 @@
-SPOT DONE one coconut on the palm tree
-SPOT FAIL [{"area": 561, "box": [6, 237, 35, 265]}] | touches the border
+SPOT DONE one crab eye
+SPOT FAIL [{"area": 509, "box": [952, 670, 978, 698]}] | touches the border
