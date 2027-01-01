@@ -1,2 +1,2 @@
-SPOT DONE one hanging cup colour
-SPOT OK [{"area": 1115, "box": [317, 212, 352, 249]}]
+SPOT DONE one fruit in the bowl
+SPOT OK [{"area": 462, "box": [556, 415, 581, 444]}]
