@@ -50,12 +50,12 @@ def cu(x, tz, d0, d1, side=0.0, y=0.0):
     return ((x + side, y - d0, tz + 0.1), (x, y, tz), (x + side, y - d1, tz + 0.1), (x, y, tz))
 FZ = 1.9; CZ = 1.55
 SHOTS = {
-    "cu_p": cu(XP, FZ, 5.0, 4.6), "cu_p2": cu(XP + 0.15, FZ, 4.6, 5.0),
+    "cu_p": cu(XP, FZ, 5.2, 4.8), "cu_p2": cu(XP, FZ, 5.6, 5.2),
     "cu_m": cu(XM + 0.12, FZ, 5.0, 4.6), "cu_m2": cu(XM + 0.12, FZ, 4.6, 5.0),
     "cu_a": cu(XA, FZ, 5.0, 4.6), "cu_a2": cu(XA - 0.1, FZ, 4.6, 5.0),
     "cu_c": cu(XC, CZ, 3.9, 3.5), "cu_c2": cu(XC, CZ, 3.5, 3.9),
     "two": ((-0.3, -6.2, 2.7), (-0.3, 0, 2.0), (-0.3, -5.8, 2.65), (-0.3, 0, 2.0)),
-    "three": ((0, -6.0, 2.8), (0, 0, 2.0), (0, -5.6, 2.7), (0, 0, 2.0)),
+    "three": ((0, -7.4, 3.0), (0, 0, 2.0), (0, -7.0, 2.9), (0, 0, 2.0)),
 }
 WIDE = ("two", "three")
 WHO = {"p": (pappu, XP, "pp", 1.0), "m": (mummy, XM, "pm", 1.0), "a": (papa, XA, "pa", 1.0), "c": (chintu, XC, "pc", 0.75)}
@@ -69,7 +69,7 @@ for i, s in each_scene():
     for k, (d, x, pk, sc_) in WHO.items():
         if k not in show_: hide(d); continue
         if s["shot"] in WIDE:
-            xs = {"two": {"p": -1.6, "m": 1.4}, "three": {"p": -3.0, "m": 0.0, "a": 3.0}}[s["shot"]]
+            xs = {"two": {"p": -1.6, "m": 1.4}, "three": {"p": -2.6, "m": 0.0, "a": 2.6}}[s["shot"]]
             put_person(d, (xs[k], 0.0), "+x-y" if k == "p" and s["shot"] == "two" else "-y", s.get(pk, "stand"), scale=sc_)
         else: put_person(d, (x, 0.0), "-y", s.get(pk, "stand"), scale=sc_)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
