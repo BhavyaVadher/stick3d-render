@@ -1,0 +1,282 @@
+{
+ "title": "Mummy Ka WiFi Password: Pehle Kamra Saaf Karo 😂 | Pappu Ki Duniya",
+ "slug": "wifi_password_kamra",
+ "format_kind": "hindi_comedy_3d",
+ "lang": "hi",
+ "voice": "hm_psi",
+ "speed": 1.12,
+ "pause": 0.25,
+ "tail": 0.15,
+ "min_scene": 1.4,
+ "caption_style": "word",
+ "style": "clay",
+ "text_style": "sticker",
+ "set": "blender3d/sets/wifi_password_kamra.py",
+ "premise": "Pappu asks Mummy the WiFi password; she says clean the room first; when he is done the password literally is 'kamrasaafkaro'. Papa's is 'chhatsaafkaro', Chintu's 'homeworkkarlo'; finally the router's plug was pulled out all along.",
+ "lesson": "",
+ "scenes": [
+  {
+   "say": "Mummy, WiFi ka password kya hai?!",
+   "speak": "मम्मी, वाईफाई का पासवर्ड क्या है?!",
+   "voice": "hm_psi",
+   "shot": "cu_p",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "angry",
+   "pp2": "sad",
+   "texts": [
+    {
+     "text": "WIFI PASSWORD?",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Pehle kamra saaf karo!",
+   "speak": "पहले कमरा साफ करो!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "angry",
+   "pm2": "point",
+   "texts": [
+    {
+     "text": "PEHLE KAMRA SAAF!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "say": "Kamra?! Bas password chahiye!",
+   "speak": "कमरा?! बस पासवर्ड चाहिए!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "no"
+  },
+  {
+   "say": "Ho gaya Mummy! Ab toh bata do!",
+   "speak": "हो गया मम्मी! अब तो बता दो!",
+   "voice": "hm_psi",
+   "shot": "two",
+   "show": [
+    "p",
+    "m"
+   ],
+   "say_by": "pappu",
+   "pp": "sad",
+   "pp2": "brag",
+   "pm": "brag",
+   "pm2": "brag",
+   "texts": [
+    {
+     "text": "KAMRA SAAF!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "whoosh",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Hmm... password hai...",
+   "speak": "हम्म... पासवर्ड है...",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "think",
+   "pm2": "brag"
+  },
+  {
+   "say": "kamrasaafkaro!",
+   "speak": "कमरा साफ करो!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "brag",
+   "pm2": "brag",
+   "texts": [
+    {
+     "text": "KAMRASAAFKARO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Matlab password hi kamra saaf karo tha?!",
+   "speak": "मतलब पासवर्ड ही कमरा साफ करो था?!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "shock",
+   "pp2": "shock",
+   "texts": [
+    {
+     "text": "PASSWORD = CHORE?!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "say": "Mummy, mera password kya hai?",
+   "speak": "मम्मी, मेरा पासवर्ड क्या है?",
+   "voice": "hm_omega",
+   "shot": "cu_a",
+   "show": [
+    "a"
+   ],
+   "say_by": "papa",
+   "pa": "brag",
+   "pa2": "stand",
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Aapka? Chhatsaafkaro!",
+   "speak": "आपका? छत साफ करो!",
+   "voice": "hf_alpha",
+   "shot": "cu_m2",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "brag",
+   "pm2": "point",
+   "texts": [
+    {
+     "text": "CHHATSAAFKARO",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Mummy, mera? Mujhe bhi chahiye!",
+   "speak": "मम्मी, मेरा? मुझे भी चाहिए!",
+   "voice": "hf_beta",
+   "shot": "cu_c",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "cheer",
+   "pc2": "brag"
+  },
+  {
+   "say": "Tera? homeworkkarlo! Sab kaam pe!",
+   "speak": "तेरा? होमवर्क कर लो! सब काम पे!",
+   "voice": "hf_alpha",
+   "shot": "three",
+   "show": [
+    "p",
+    "m",
+    "a"
+   ],
+   "say_by": "mummy",
+   "pm": "point",
+   "pm2": "angry",
+   "pp": "sad",
+   "pp2": "sad",
+   "pa": "sad",
+   "pa2": "sad",
+   "texts": [
+    {
+     "text": "SAB KAAM PE!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Sab kar diya! Internet nahi chal raha!",
+   "speak": "सब कर दिया! इंटरनेट नहीं चल रहा!",
+   "voice": "hm_psi",
+   "shot": "cu_p2",
+   "show": [
+    "p"
+   ],
+   "say_by": "pappu",
+   "pp": "angry",
+   "pp2": "no",
+   "texts": [
+    {
+     "text": "INTERNET NAHI?!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "say": "Plug toh maine nikaal diya tha!",
+   "speak": "प्लग तो मैंने निकाल दिया था!",
+   "voice": "hf_alpha",
+   "shot": "cu_m",
+   "show": [
+    "m"
+   ],
+   "say_by": "mummy",
+   "pm": "plug",
+   "pm2": "plug",
+   "texts": [
+    {
+     "text": "PLUG NIKAL DIYA!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "boing",
+   "sfx_at": 0.0
+  },
+  {
+   "say": "Aapke ghar mein bhi? Comment karo!",
+   "speak": "आपके घर में भी? कमेंट करो!",
+   "voice": "hf_beta",
+   "shot": "cu_c2",
+   "show": [
+    "c"
+   ],
+   "say_by": "chintu",
+   "pc": "yay",
+   "pc2": "yay",
+   "texts": [
+    {
+     "text": "COMMENT KARO!",
+     "y": 0.12,
+     "at": 0.0
+    }
+   ],
+   "sfx": "pop",
+   "sfx_at": 0.0
+  }
+ ]
+}
