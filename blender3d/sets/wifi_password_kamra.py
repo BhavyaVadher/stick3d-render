@@ -36,9 +36,9 @@ for _p in (pappu, mummy, papa, chintu):
     _p["sh"]["L"].location.x, _p["sh"]["R"].location.x = -0.36, 0.36
 # plug in Mummy's right hand (scene "plug" pose)
 plug = empty("plug", (0, -0.03, -0.78), mummy["sh"]["R"]); plug.rotation_euler = (R(180 + 65), 0, 0)
-cube((0.32, 0.2, 0.22), (0, 0, 0), col((0.92, 0.92, 0.9), 0.4), plug)
-for _dx in (-0.07, 0.07): cube((0.04, 0.04, 0.16), (_dx, 0, 0.17), col((0.7, 0.7, 0.72), 0.3, metal=0.6), plug)
-cyl(0.025, 0.7, (0, 0, -0.45), col((0.1, 0.1, 0.1), 0.6), plug)
+cube((0.42, 0.26, 0.3), (0, 0, 0), col((0.92, 0.92, 0.9), 0.4), plug)
+for _dx in (-0.09, 0.09): cube((0.05, 0.05, 0.22), (_dx, 0, 0.25), col((0.75, 0.75, 0.78), 0.3, metal=0.6), plug)
+cyl(0.035, 0.9, (0, 0, -0.6), col((0.08, 0.08, 0.08), 0.6), plug)
 POSES.update({
     "plug":  ((-30, 30, 0), (-115, 55, 0), (4, 0, 0), "smile", 0.03, 0),
     "brag": ((0, 25, 0), (0, -25, 0), (-5, 0, 0), "smile", 0.03, 0),
@@ -54,7 +54,7 @@ SHOTS = {
     "cu_m": cu(XM + 0.12, FZ, 5.0, 4.6), "cu_m2": cu(XM + 0.12, FZ, 4.6, 5.0),
     "cu_a": cu(XA, FZ, 5.0, 4.6), "cu_a2": cu(XA - 0.1, FZ, 4.6, 5.0),
     "cu_c": cu(XC, CZ, 3.9, 3.5), "cu_c2": cu(XC, CZ, 3.5, 3.9),
-    "two": ((-0.3, -6.2, 2.7), (-0.3, 0, 2.0), (-0.3, -5.8, 2.65), (-0.3, 0, 2.0)),
+    "two": ((0, -5.0, 2.6), (0, 0, 1.9), (0, -4.6, 2.5), (0, 0, 1.9)),
     "three": ((0, -7.4, 3.0), (0, 0, 2.0), (0, -7.0, 2.9), (0, 0, 2.0)),
 }
 WIDE = ("two", "three")
@@ -69,7 +69,7 @@ for i, s in each_scene():
     for k, (d, x, pk, sc_) in WHO.items():
         if k not in show_: hide(d); continue
         if s["shot"] in WIDE:
-            xs = {"two": {"p": -1.6, "m": 1.4}, "three": {"p": -2.6, "m": 0.0, "a": 2.6}}[s["shot"]]
+            xs = {"two": {"p": -1.3, "m": 1.3}, "three": {"p": -2.6, "m": 0.0, "a": 2.6}}[s["shot"]]
             put_person(d, (xs[k], 0.0), "+x-y" if k == "p" and s["shot"] == "two" else "-y", s.get(pk, "stand"), scale=sc_)
         else: put_person(d, (x, 0.0), "-y", s.get(pk, "stand"), scale=sc_)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])
