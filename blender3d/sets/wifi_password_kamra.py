@@ -16,7 +16,7 @@ cube((40, 0.3, 0.35), (0, 5.8, 0.18), col((0.55, 0.36, 0.28), 0.8), room)       
 cube((40, 0.2, 0.3), (0, 5.78, 3.6), col((0.7, 0.45, 0.36), 0.8), room)                # wall border stripe (above CU heads)
 # window, wall clock, framed picture (all high on the wall, above the close-ups), plant + side table at the edges
 cube((2.2, 0.1, 2.2), (-3.0, 5.7, 5.2), col((0.6, 0.8, 0.95), 0.2, emit=0.4), room)
-cube((0.08, 0.12, 2.3), (-3.0, 5.62, 5.2), col((0.9, 0.9, 0.9)), room); cube((2.3, 0.12, 0.08), (-3.0, 5.62, 5.2), col((0.9, 0.9, 0.9)), room)
+cube((0.08, 0.12, 2.3), (-3.0, 5.60, 5.2), col((0.9, 0.9, 0.9)), room); cube((2.3, 0.12, 0.08), (-3.0, 5.62, 5.2), col((0.9, 0.9, 0.9)), room)
 cyl(0.55, 0.1, (3.2, 5.6, 5.3), col((0.95, 0.95, 0.9), 0.5), room, rot=(R(90), 0, 0)); cube((0.06, 0.05, 0.4), (3.2, 5.5, 5.4), col((0.1, 0.1, 0.1)), room); cube((0.3, 0.05, 0.05), (3.32, 5.5, 5.3), col((0.1, 0.1, 0.1)), room)
 cube((1.4, 0.08, 1.0), (0.2, 5.7, 5.3), col((0.55, 0.35, 0.2), 0.7), room); cube((1.2, 0.1, 0.8), (0.2, 5.66, 5.3), col((0.95, 0.85, 0.45), 0.6), room)
 cyl(0.45, 0.6, (6.0, 4.8, 0.3), col((0.75, 0.4, 0.3), 0.7), room); sph(0.7, (6.0, 4.8, 1.2), col((0.3, 0.55, 0.3), 0.9), room, scale=(1, 1, 1.2))
@@ -35,10 +35,15 @@ chintu = person("chintu", col((0.95, 0.75, 0.1), 0.8), col((0.2, 0.3, 0.55), 0.8
 for _p in (pappu, mummy, papa, chintu):
     _p["sh"]["L"].location.x, _p["sh"]["R"].location.x = -0.36, 0.36
 # plug in Mummy's right hand (scene "plug" pose)
-plug = empty("plug", (0.46, -0.8, 1.62), mummy["root"])
-cube((0.3, 0.22, 0.2), (0, 0, 0), col((0.92, 0.92, 0.9), 0.4), plug)
-for _dx in (-0.07, 0.07): cube((0.05, 0.05, 0.22), (_dx, 0, 0.2), col((0.75, 0.75, 0.78), 0.3, metal=0.6), plug)
-cyl(0.035, 0.9, (0, 0, -0.5), col((0.08, 0.08, 0.08), 0.6), plug)
+plug = empty("plug", (0.42, -0.76, 1.6), mummy["root"])
+cube((0.34, 0.26, 0.24), (0, 0, 0), col((0.62, 0.64, 0.68), 0.5), plug)
+for _dx in (-0.08, 0.08): cube((0.05, 0.05, 0.22), (_dx, 0, 0.22), col((0.55, 0.55, 0.58), 0.3, metal=0.7), plug)
+_pts = [(0, 0, -0.12), (0.04, -0.08, -0.5), (0.14, -0.2, -0.85), (0.32, -0.36, -1.15), (0.6, -0.5, -1.4), (0.95, -0.55, -1.55)]
+_cm = col((0.08, 0.08, 0.08), 0.6)
+for _a, _b in zip(_pts, _pts[1:]):
+    _va, _vb = Vector(_a), Vector(_b); _d = _vb - _va
+    _c = cyl(0.04, _d.length + 0.03, tuple((_va + _vb) / 2), _cm, plug, v=10)
+    _c.rotation_euler = _d.to_track_quat("Z", "Y").to_euler()
 POSES.update({
     "plug":  ((-30, 30, 0), (-95, -10, 0), (4, 0, 0), "smile", 0.03, 0),
     "brag": ((0, 25, 0), (0, -25, 0), (-5, 0, 0), "smile", 0.03, 0),
@@ -53,8 +58,8 @@ SHOTS = {
     "cu_p": cu(XP, FZ, 5.2, 4.8), "cu_p2": cu(XP, FZ, 5.6, 5.2),
     "cu_m": cu(XM + 0.12, FZ, 5.0, 4.6), "cu_m2": cu(XM + 0.12, FZ, 4.6, 5.0),
     "cu_a": cu(XA, FZ, 5.0, 4.6), "cu_a2": cu(XA - 0.1, FZ, 4.6, 5.0),
-    "cu_c": cu(XC, CZ, 3.9, 3.5), "cu_c2": cu(XC, CZ, 3.5, 3.9),
-    "two": ((0, -5.0, 2.6), (0, 0, 1.9), (0, -4.6, 2.5), (0, 0, 1.9)),
+    "cu_c": cu(XC, CZ, 5.0, 4.6), "cu_c2": cu(XC, CZ, 4.6, 5.0),
+    "two": ((0, -4.6, 2.5), (0, 0, 1.9), (0, -4.3, 2.45), (0, 0, 1.9)),
     "three": ((0, -7.4, 3.0), (0, 0, 2.0), (0, -7.0, 2.9), (0, 0, 2.0)),
 }
 WIDE = ("two", "three")
@@ -69,7 +74,7 @@ for i, s in each_scene():
     for k, (d, x, pk, sc_) in WHO.items():
         if k not in show_: hide(d); continue
         if s["shot"] in WIDE:
-            xs = {"two": {"p": -1.3, "m": 1.3}, "three": {"p": -2.6, "m": 0.0, "a": 2.6}}[s["shot"]]
+            xs = {"two": {"p": -1.25, "m": 1.25}, "three": {"p": -2.6, "m": 0.0, "a": 2.6, "c": 2.6}}[s["shot"]]
             put_person(d, (xs[k], 0.0), "+x-y" if k == "p" and s["shot"] == "two" else "-y", s.get(pk, "stand"), scale=sc_)
         else: put_person(d, (x, 0.0), "-y", s.get(pk, "stand"), scale=sc_)
         if s.get(pk + "2"): pose_at(d, S.at(0.5), s[pk + "2"]); pose_at(d, S.f1, s[pk + "2"])

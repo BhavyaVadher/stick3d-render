@@ -46,7 +46,7 @@
    ],
    "say_by": "mummy",
    "pm": "angry",
-   "pm2": "point",
+   "pm2": "no",
    "texts": [
     {
      "text": "PEHLE KAMRA SAAF!",
@@ -167,7 +167,7 @@
    ],
    "say_by": "mummy",
    "pm": "brag",
-   "pm2": "point",
+   "pm2": "brag",
    "texts": [
     {
      "text": "CHHATSAAFKARO",
@@ -198,15 +198,13 @@
    "show": [
     "p",
     "m",
-    "a"
+    "c"
    ],
    "say_by": "mummy",
    "pm": "point",
    "pm2": "angry",
    "pp": "sad",
    "pp2": "sad",
-   "pa": "sad",
-   "pa2": "sad",
    "texts": [
     {
      "text": "SAB KAAM PE!",
@@ -215,7 +213,9 @@
     }
    ],
    "sfx": "boing",
-   "sfx_at": 0.0
+   "sfx_at": 0.0,
+   "pc": "sad",
+   "pc2": "sad"
   },
   {
    "say": "Sab kar diya! Internet nahi chal raha!",
